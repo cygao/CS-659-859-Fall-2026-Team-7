@@ -166,8 +166,8 @@ Each owner should coordinate the shared job fields and status names before imple
 
 ## Current Status And Next Step
 
-**Status:** Product requirements and the stack-neutral data and agent-workflow foundation are in place. Six screen mockups are saved under `mockups/`. No frontend screens or runnable app have been created. The app stack remains open.
+**Status:** The checkpoint app has a SwiftUI job editor and board, a local JSON job store, and a resume review flow. The SQLite migration is not connected. The Apple on-device model path and live UI still need checks on a compatible Mac.
 
 **Mockups:** `applications-board-a.png` and `applications-board-b.png` show the Kanban view. `resume-customizer-a.png` and `resume-customizer-b.png` show resume review. `job-form-a.png` shows add mode, and `job-form-b.png` shows edit mode.
 
-**Next step:** Review the requirements, data contract, schema, and mockups with the team. Validate the SQLite migration and sample data. Confirm the platform and storage/model adapter after the build spike. Feature owners implement their own screens against the shared data contract.
+**Next step:** Launch the app, complete the end-to-end workflow, and confirm persistence after restart. Test the Apple model on a compatible Mac. Record any remaining checkpoint limits. Revisit the platform and storage choices after the checkpoint.

@@ -1,25 +1,35 @@
 # CS-659-859-Fall-2026-Team-7
 
-This repository contains the team's local job application and resume project.
+This repository contains a local job application tracker and resume tailoring app.
 
-## Project status
+## Current checkpoint
 
-The product requirements are in [project.md](project.md). The app framework is still open. This repository has shared data contracts, a SQLite schema, JSON interchange, and agent guidance. It has no app interface or runnable app yet.
+The Swift package includes job entry and editing, a Kanban board, and a resume review flow. It stores jobs and resume data as local JSON files. The SQLite migration is not connected to the app.
 
-## Repository map
+The resume screen offers two choices. The mock uses fixed formatting rules and does not call a model. The Apple option uses the on-device Foundation Models framework when Apple Intelligence is available on macOS 26 or newer. The real model path has not been verified on another machine.
 
-- `docs/` explains the data model, architecture, platform decision, evaluation plan, and AI use log.
-- `schemas/` defines the JSON interchange format.
-- `migrations/` contains ordered SQLite schema changes.
-- `examples/` contains synthetic sample data.
-- `app/` is reserved for the app shell and feature screens after the platform and visual direction are approved.
-- `evaluation/` separates data, scripts, and results from app data.
+## Requirements
 
-## Start here
+- macOS 13 or newer to build and run the app
+- A compatible Swift toolchain; the package requires Swift 5.9 or newer
+- macOS 26 or newer with Apple Intelligence available to use the on-device model
 
-1. Read [project.md](project.md) and [AGENTS.md](AGENTS.md).
-2. Review [the shared application model](docs/application-model.md).
-3. Review [the platform decision](docs/decisions/ADR-0001-platform.md) with the team.
-4. Keep sample and demo data synthetic.
+## Build and launch
 
-No build command is available yet because the app framework is not selected. Record the selected framework and build steps here after the team completes the platform spike.
+From the repository root, run:
+
+```sh
+./scripts/run-fieldnote-macos.sh
+```
+
+This script builds and opens the demo app. To run the tests, use:
+
+```sh
+swift test
+```
+
+## Local data
+
+The app stores job data at `~/Library/Application Support/Fieldnote/jobs-demo.json` and resume data at `~/Library/Application Support/Fieldnote/resumes.json`. The first launch creates synthetic job examples. Do not put real resume data in sample files or commit local data.
+
+Read [project.md](project.md), [AGENTS.md](AGENTS.md), and [the application model](docs/application-model.md) before changing shared behavior. The app and model remain checkpoint work. See [the platform decision](docs/decisions/ADR-0001-platform.md) for open choices and validation needs.

@@ -14,8 +14,7 @@ let package = Package(
         .target(
             name: "FieldnoteJobsUI",
             dependencies: ["FieldnoteCore"],
-            path: "app/features/AddEditJobs",
-            exclude: ["README.md"]
+            path: "app/features/AddEditJobs"
         ),
         .executableTarget(
             name: "FieldnoteDemo",

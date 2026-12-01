@@ -1,36 +1,36 @@
-# ADR-0001: App Platform
+# ADR-0001: Checkpoint Platform And Storage
 
-- **Status:** Open; provisional recommendation only
-- **Date:** 2026-11-09
+- **Status:** Provisional for the checkpoint
+- **Date:** 2026-11-30
 - **Decision owner:** Team
 
 ## Context
 
-The approved proposal calls for a local, Apple-powered job application and resume tool. The team has not confirmed the app framework, member hardware, or local model support. This ADR records options and the checks required before a final choice.
+The team has two days to show a working app path. A collaborator has supplied a SwiftUI job editor. The checkpoint adds a board and resume review flow.
 
 ## Options
 
 | Option | Benefits | Costs and risks |
 | --- | --- | --- |
-| SwiftUI, SwiftData, and Apple Foundation Models | Direct access to Apple platform features; few runtime parts | Requires suitable Macs and shared Swift skills; local model support depends on each device and OS |
-| Tauri, React, SQLite, and Ollama | Familiar web UI; local model choice is flexible | Adds Rust and local service setup; more parts to install and support |
-| Tauri, React, and Apple Foundation Models | Web UI with Apple's model | Requires a custom native bridge and adds integration work |
+| SwiftUI package with local JSON files | Builds on the existing feature and needs no database service | JSON does not use the proposed SQLite constraints or migration path |
+| SwiftUI with SQLite | Matches the proposed local schema and supports relational checks | Needs an adapter and integration work during the short checkpoint |
+| Tauri, React, SQLite, and Ollama | Offers a web UI and a choice of local models | Requires a new app shell, Rust setup, and a model service |
 
-## Provisional direction
+## Checkpoint decision
 
-SwiftUI with a local persistence layer and an injected tailoring service is the provisional first choice. It fits the local Mac goal and limits infrastructure. The team has not locked this choice. SwiftData is also not selected; the shared persistence contract uses SQLite migrations so the team can compare a platform API with a direct SQLite library.
+Use the current Swift package and local JSON files for the checkpoint. Keep the SQLite migration for later review. Do not treat this choice as the final platform decision.
 
-## Validation before lock
+Offer the Apple Foundation Models path only when the system reports that its on-device model is available. This requires macOS 26 or newer and Apple Intelligence. Keep the labeled deterministic mock as a separate user choice. Do not claim that the real model works until the team runs it on a compatible Mac.
 
-1. Ask each member to clone the repository and build a small Swift package.
-2. Record each member's Mac, macOS, and Xcode availability.
-3. On a supported machine, make a small app call the on-device Foundation Models API and return structured output.
-4. Save, load, and update one record in SQLite from the same prototype.
-5. Compare the time and setup burden with a Tauri and Ollama spike.
-6. Record the team decision and update `project.md` and this ADR.
+## Validation
 
-Do not start app UI work until the team selects one visual direction from the approved mockups. A platform decision does not approve a visual direction.
+1. Build and launch with `./scripts/run-fieldnote-macos.sh` on a clean Mac.
+2. Add, edit, and move a job. Restart the app and confirm that the data remains.
+3. Save a master resume, review suggestions, and save accepted edits for one job.
+4. Confirm that the master resume does not change.
+5. Test Apple model availability and output on a compatible Mac.
+6. Decide whether to keep JSON or connect SQLite after the checkpoint.
 
 ## Consequences
 
-The current repository stays framework-neutral. It defines shared records, a SQLite schema, JSON interchange, and service boundaries. The team can change the app framework without changing these contracts by default.
+The app can show one workflow with the current SwiftUI feature. Local JSON files are the live store for this checkpoint. The SQLite schema is not connected. The team must revisit platform and storage choices after the checkpoint.
