@@ -166,8 +166,8 @@ Each owner should coordinate the shared job fields and status names before imple
 
 ## Current Status And Next Step
 
-**Status:** The checkpoint app has a SwiftUI job editor and board, a local JSON job store, and a resume review flow. The SQLite migration is not connected. The Apple on-device model path and live UI still need checks on a compatible Mac.
+**Status:** The checkpoint app has a SwiftUI job editor and board, a local JSON job store, and a resume review flow. The SQLite migration is not connected. A synthetic integration test passed with the Apple on-device model and reopened local stores. The live UI workflow still needs a manual check.
 
 **Mockups:** `applications-board-a.png` and `applications-board-b.png` show the Kanban view. `resume-customizer-a.png` and `resume-customizer-b.png` show resume review. `job-form-a.png` shows add mode, and `job-form-b.png` shows edit mode.
 
-**Next step:** Launch the app, complete the end-to-end workflow, and confirm persistence after restart. Test the Apple model on a compatible Mac. Record any remaining checkpoint limits. Revisit the platform and storage choices after the checkpoint.
+**Next step:** Complete the workflow in the live app and confirm persistence after restart. Check the model on the checkpoint Mac. Record any remaining checkpoint limits. Revisit the platform and storage choices after the checkpoint.
