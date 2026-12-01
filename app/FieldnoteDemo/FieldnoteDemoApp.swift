@@ -175,10 +175,6 @@ private struct DemoSidebar: View {
                 .buttonStyle(.plain)
                 .foregroundStyle(Color(red: 0.09, green: 0.32, blue: 0.18))
 
-                Label("Home", systemImage: "house")
-                Label("Saved jobs", systemImage: "bookmark")
-                Label("Notes", systemImage: "note.text")
-                Label("Settings", systemImage: "gearshape")
             }
             .font(.system(size: 15))
             .foregroundStyle(.black)

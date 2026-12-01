@@ -68,6 +68,32 @@ final class ResumeWorkflowTests: XCTestCase {
         XCTAssertEqual(try repository.loadTailoredResumes(applicationID: job.id), [saved])
     }
 
+    func testDuplicateVersionIsRejectedAcrossRepositoryInstances() throws {
+        let (firstWindow, folder) = try temporaryRepository()
+        defer { try? FileManager.default.removeItem(at: folder) }
+        try firstWindow.saveMasterResume(name: "Source", content: "Python project", expectedMasterResume: nil)
+        let job = JobApplication(company: "Example", title: "Developer", description: "Python")
+        let initial = try firstWindow.generateSuggestions(for: job)
+        try firstWindow.decideSuggestion(id: initial[0].id, decision: .accepted)
+        let reviewed = try firstWindow.listSuggestions(applicationID: job.id)
+        let secondWindow = try LocalJSONResumeRepository(fileURL: firstWindow.fileURL)
+        let saved = try firstWindow.saveTailoredResume(applicationID: job.id, expectedSuggestions: reviewed)
+
+        XCTAssertThrowsError(try secondWindow.saveTailoredResume(applicationID: job.id, expectedSuggestions: reviewed)) { error in
+            guard case ResumeWorkflowError.duplicateVersion = error else {
+                return XCTFail("Expected duplicateVersion, got \(error)")
+            }
+        }
+        XCTAssertEqual(try secondWindow.loadTailoredResumes(applicationID: job.id), [saved])
+
+        let newReview = try secondWindow.generateSuggestions(for: job)
+        try secondWindow.decideSuggestion(id: newReview[0].id, decision: .accepted)
+        let secondSaved = try secondWindow.saveTailoredResume(
+            applicationID: job.id, expectedSuggestions: try secondWindow.listSuggestions(applicationID: job.id))
+        XCTAssertNotEqual(secondSaved.id, saved.id)
+        XCTAssertEqual(try firstWindow.loadTailoredResumes(applicationID: job.id).count, 2)
+    }
+
     func testInvalidProviderOutputDoesNotEraseReview() throws {
         struct InvalidService: ResumeTailoringService {
             func suggest(resume: Resume, job: JobApplication) throws -> [ResumeSuggestion] {

@@ -96,7 +96,13 @@ public final class LocalJSONApplicationRepository: ApplicationRepository {
             jobs.append(saved)
         }
         try write(jobs)
-        return saved
+        // Date's reference epoch can retain precision that Unix seconds cannot.
+        // Return the persisted representation, including both dates, so callers
+        // receive the exact revision and record that a later read will produce.
+        guard let persisted = try read().first(where: { $0.id == saved.id }) else {
+            throw CocoaError(.fileReadCorruptFile)
+        }
+        return persisted
     }
 
     private func write(_ jobs: [JobApplication]) throws {

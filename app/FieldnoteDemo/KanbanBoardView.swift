@@ -86,13 +86,26 @@ struct KanbanBoardView: View {
                     action: { search = "" }
                 )
             } else {
-                ScrollView([.horizontal, .vertical]) {
-                    HStack(alignment: .top, spacing: 14) {
-                        ForEach(ApplicationStatus.allCases) { status in
-                            column(status)
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Scroll horizontally to see all stages.")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    ScrollViewReader { proxy in
+                        ScrollView([.horizontal, .vertical]) {
+                            HStack(alignment: .top, spacing: 14) {
+                                ForEach(ApplicationStatus.allCases) { status in
+                                    column(status).id(status)
+                                }
+                            }
+                            .padding(.bottom, 12)
+                        }
+                        .onAppear {
+                            // Wait for layout before aligning the first column.
+                            DispatchQueue.main.async {
+                                proxy.scrollTo(ApplicationStatus.interested, anchor: .leading)
+                            }
                         }
                     }
-                    .padding(.bottom, 12)
                 }
             }
         }

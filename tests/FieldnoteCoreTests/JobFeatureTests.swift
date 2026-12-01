@@ -119,6 +119,25 @@ final class JobFeatureTests: XCTestCase {
         XCTAssertTrue(try repository.listApplications().isEmpty)
     }
 
+    func testSavedRecordMatchesReopenedRecordAtSubsecondPrecision() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let file = directory.appendingPathComponent("jobs.json")
+        let repository = try LocalJSONApplicationRepository(fileURL: file, seedExamples: false)
+        // This value cannot retain all of its precision when converted to Unix seconds.
+        let date = Date(timeIntervalSinceReferenceDate: 800_000_000.0000001)
+        let job = JobApplication(company: "Acorn", title: "Developer", description: "Build features",
+                                 createdAt: date, updatedAt: date)
+        let created = try repository.saveApplication(job, expectedUpdatedAt: nil)
+        let reloaded = try LocalJSONApplicationRepository(fileURL: file, seedExamples: false)
+        XCTAssertEqual(try reloaded.listApplications(), [created])
+
+        var edited = created
+        edited.status = .applied
+        let updated = try reloaded.saveApplication(edited, expectedUpdatedAt: created.updatedAt)
+        XCTAssertEqual(try repository.listApplications(), [updated])
+    }
+
     func testStaleSaveCannotOverwriteNewerWindowChanges() throws {
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
         defer { try? FileManager.default.removeItem(at: directory) }

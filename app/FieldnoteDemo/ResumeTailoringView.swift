@@ -22,6 +22,8 @@ struct ResumeTailoringView: View {
     @State private var isGenerating = false
     @State private var useAppleModel = true
     @State private var modelUnavailableReason: String?
+    @State private var selectedSource = ""
+    @State private var expandedVersions: Set<UUID> = []
     private let green = Color(red: 0.14, green: 0.37, blue: 0.24)
 
     init(job: JobApplication, repository: LocalJSONResumeRepository? = nil,
@@ -37,8 +39,25 @@ struct ResumeTailoringView: View {
 
     private var hasUnsavedEdits: Bool { content != savedContent || name != savedName }
     private var pendingCount: Int { suggestions.filter { $0.decision == .pending }.count }
+    private var sourceLines: [String] {
+        let lines = savedContent.components(separatedBy: .newlines)
+        return lines.filter { line in
+            !line.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty &&
+            lines.filter { $0 == line }.count == 1
+        }
+    }
+    private var hasDuplicateLines: Bool {
+        let lines = savedContent.components(separatedBy: .newlines)
+            .filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+        return Set(lines).count != lines.count
+    }
+    private var reviewAlreadySaved: Bool {
+        let accepted = Set(suggestions.filter { $0.decision == .accepted }.map(\.id))
+        return !accepted.isEmpty && versions.contains { Set($0.acceptedSuggestionIDs) == accepted }
+    }
 
     var body: some View {
+        ScrollViewReader { proxy in
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 Button(action: onBack) { Label("Applications", systemImage: "chevron.left") }
@@ -74,8 +93,28 @@ struct ResumeTailoringView: View {
                         if let modelUnavailableReason {
                             Text(modelUnavailableReason).font(.callout).foregroundStyle(.secondary)
                         }
-                        Text("The model revises the first unique, nonempty line of the saved master resume. Review its claims before accepting.")
+                        if useAppleModel {
+                            Text("Choose one line from your saved resume. The model can add unsupported claims. Check every detail before accepting.")
+                                .font(.caption).foregroundStyle(.secondary)
+                            if !sourceLines.isEmpty {
+                                Picker("Resume line to tailor", selection: $selectedSource) {
+                                    ForEach(sourceLines, id: \.self) { line in
+                                        Text(line).tag(line)
+                                    }
+                                }
+                                .disabled(isGenerating || hasUnsavedEdits)
+                            } else {
+                                Text("Save a resume with a unique, nonempty line to generate a suggestion.")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                            if hasDuplicateLines {
+                                Text("Repeated lines are unavailable. Make the line unique in the master resume to select it.")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                        } else {
+                            Text("The mock formats existing lines and does not use an AI model.")
                             .font(.caption).foregroundStyle(.secondary)
+                        }
                     }
                 }
                 HStack {
@@ -85,34 +124,43 @@ struct ResumeTailoringView: View {
                             .foregroundStyle(.secondary)
                     }
                     Spacer()
-                    Button(isGenerating ? "Generating…" : (generateAction == nil && !useAppleModel ? "Generate mock suggestions" : "Generate suggestions")) { generate() }
+                    Button(isGenerating ? "Generating…" : (generateAction == nil && !useAppleModel ? "Generate mock suggestions" : "Generate suggestions")) { generate(proxy: proxy) }
                         .buttonStyle(.borderedProminent).tint(green)
-                        .disabled(isGenerating || hasUnsavedEdits || content.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || job.description.isEmpty || (generateAction == nil && useAppleModel && modelUnavailableReason != nil))
+                        .disabled(isGenerating || hasUnsavedEdits || content.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || job.description.isEmpty || (generateAction == nil && useAppleModel && (modelUnavailableReason != nil || !sourceLines.contains(selectedSource))))
                 }
                 if isGenerating { ProgressView("Preparing suggestions…") }
+                Color.clear.frame(height: 0).id("review-results")
                 ForEach(suggestions) { suggestion in suggestionCard(suggestion) }
                 if !suggestions.isEmpty {
-                    Button("Save reviewed version") {
+                    Button(reviewAlreadySaved ? "Version already saved" : "Save reviewed version") {
                         perform {
-                            _ = try store().saveTailoredResume(applicationID: job.id, expectedSuggestions: suggestions)
+                            let saved = try store().saveTailoredResume(applicationID: job.id, expectedSuggestions: suggestions)
                             try reloadReview()
+                            expandedVersions.insert(saved.id)
                             notice = "Tailored version saved. The master resume is unchanged."
+                            DispatchQueue.main.async { withAnimation { proxy.scrollTo(saved.id, anchor: .center) } }
                         }
                     }.buttonStyle(.borderedProminent).tint(green)
-                        .disabled(pendingCount > 0 || !suggestions.contains { $0.decision == .accepted })
+                        .disabled(pendingCount > 0 || !suggestions.contains { $0.decision == .accepted } || reviewAlreadySaved)
                 }
                 Divider()
                 Text("Saved versions").font(.title2.bold())
                 if versions.isEmpty { Text("No tailored version saved for this job yet.").foregroundStyle(.secondary) }
                 ForEach(versions.reversed()) { version in
-                    DisclosureGroup("Saved \(version.savedAt.formatted(date: .abbreviated, time: .shortened))") {
+                    DisclosureGroup("Saved \(version.savedAt.formatted(date: .abbreviated, time: .shortened))", isExpanded: Binding(
+                        get: { expandedVersions.contains(version.id) },
+                        set: { expanded in
+                            if expanded { expandedVersions.insert(version.id) } else { expandedVersions.remove(version.id) }
+                        }
+                    )) {
                         Text(version.content).textSelection(.enabled)
                             .frame(maxWidth: .infinity, alignment: .leading).padding(.vertical, 12)
-                    }.padding(16).background(Color.white).clipShape(RoundedRectangle(cornerRadius: 10))
+                    }.padding(16).background(Color.white).clipShape(RoundedRectangle(cornerRadius: 10)).id(version.id)
                 }
             }.padding(32).frame(maxWidth: 1200, alignment: .leading)
         }.background(Color(red: 0.99, green: 0.99, blue: 0.98))
             .onAppear(perform: load)
+        }
     }
 
     private var masterEditor: some View {
@@ -130,6 +178,7 @@ struct ResumeTailoringView: View {
                         loadedMasterResume = master
                         savedName = master.name
                         savedContent = master.content
+                        selectedSource = sourceLines.first ?? ""
                         notice = "Master resume saved. Generate suggestions when ready."
                     }
                 }.buttonStyle(.bordered)
@@ -178,6 +227,7 @@ struct ResumeTailoringView: View {
                 name = resume.name; content = resume.content
                 savedName = resume.name; savedContent = resume.content
                 loadedMasterResume = resume
+                selectedSource = sourceLines.first ?? ""
             }
             try reloadReview()
         }
@@ -195,7 +245,7 @@ struct ResumeTailoringView: View {
         }
     }
 
-    private func generate() {
+    private func generate(proxy: ScrollViewProxy) {
         isGenerating = true
         Task { @MainActor in
             defer { isGenerating = false }
@@ -208,9 +258,9 @@ struct ResumeTailoringView: View {
                     guard let master = try repository.loadMasterResume() else { throw ResumeWorkflowError.missingResume }
                     guard master == loadedMasterResume else { throw ResumeWorkflowError.staleRevision }
                     let lines = master.content.components(separatedBy: .newlines)
-                    guard let source = lines.first(where: { line in
-                        !line.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && lines.filter { $0 == line }.count == 1
-                    }) else { throw ResumeWorkflowError.invalidSource }
+                    let source = selectedSource
+                    guard !source.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+                          lines.filter({ $0 == source }).count == 1 else { throw ResumeWorkflowError.invalidSource }
                     let result = try await AppleResumeSuggestionService().suggest(sourceText: source, jobContext: job.description)
                     guard try repository.loadMasterResume() == master else { throw ResumeWorkflowError.invalidSource }
                     suggestions = try repository.generateSuggestions(for: job, using: CapturedAppleSuggestion(
@@ -220,6 +270,7 @@ struct ResumeTailoringView: View {
                     suggestions = try store().generateSuggestions(for: job, using: CapturedMockSuggestion(master: master))
                 }
                 notice = "Suggestions ready. Review each change before saving."
+                DispatchQueue.main.async { withAnimation { proxy.scrollTo("review-results", anchor: .top) } }
             } catch {
                 self.error = error.localizedDescription
             }

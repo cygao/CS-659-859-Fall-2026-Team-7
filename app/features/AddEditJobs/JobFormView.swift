@@ -49,27 +49,45 @@ public struct JobFormView: View {
     }
 
     public var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 26) {
-                breadcrumb
-                titleArea
-                Rectangle().fill(JobColors.line).frame(height: 1)
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 26) {
+                    breadcrumb
+                    titleArea
+                    Rectangle().fill(JobColors.line).frame(height: 1)
 
-                HStack(alignment: .top, spacing: 34) {
-                    formFields
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                    if isEditing {
-                        trackingCard
-                            .frame(width: 280)
+                    HStack(alignment: .top, spacing: 34) {
+                        formFields
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        if isEditing {
+                            trackingCard
+                                .frame(width: 280)
+                        }
                     }
                 }
-
-                Rectangle().fill(JobColors.line).frame(height: 1)
+                .frame(maxWidth: 1160, alignment: .leading)
+                .padding(.horizontal, 48)
+                .padding(.vertical, 36)
+            }
+            Divider()
+            VStack(alignment: .leading, spacing: 8) {
+                if attemptedSave && !formInput.validationErrors().isEmpty {
+                    Text("Correct the highlighted fields before saving.")
+                        .font(.system(size: 13))
+                        .foregroundStyle(JobColors.error)
+                }
+                if let saveError {
+                    Text("Could not save your changes: \(saveError)")
+                        .font(.system(size: 13))
+                        .foregroundStyle(JobColors.error)
+                        .textSelection(.enabled)
+                }
                 bottomActions
             }
             .frame(maxWidth: 1160, alignment: .leading)
             .padding(.horizontal, 48)
-            .padding(.vertical, 36)
+            .padding(.vertical, 14)
+            .background(JobColors.page)
         }
         .background(JobColors.page)
     }
@@ -171,18 +189,6 @@ public struct JobFormView: View {
                     .foregroundStyle(JobColors.muted)
             }
 
-            if let saveError {
-                HStack(alignment: .top, spacing: 8) {
-                    Image(systemName: "exclamationmark.triangle.fill")
-                    Text("Could not save your changes: \(saveError)")
-                }
-                .font(.system(size: 13))
-                .foregroundStyle(JobColors.error)
-                .padding(12)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .background(JobColors.error.opacity(0.08))
-                .clipShape(RoundedRectangle(cornerRadius: 8))
-            }
         }
     }
 

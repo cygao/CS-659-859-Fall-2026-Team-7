@@ -49,11 +49,12 @@ public struct TailoredResume: Codable, Identifiable, Equatable, Sendable {
 }
 
 public enum ResumeWorkflowError: LocalizedError {
-    case missingResume, missingJobDescription, emptyName, emptyContent, missingSuggestion, pendingDecisions, noAcceptedChanges, invalidSource, savedReview, staleRevision
+    case missingResume, missingJobDescription, emptyName, emptyContent, missingSuggestion, pendingDecisions, noAcceptedChanges, invalidSource, savedReview, staleRevision, duplicateVersion
 
     public var errorDescription: String? {
         switch self {
         case .staleRevision: return "Another window changed this resume or review. Reload the saved data before saving again."
+        case .duplicateVersion: return "This reviewed version is already saved. Open it under Saved versions."
         case .missingResume: return "Add a master resume before requesting suggestions."
         case .missingJobDescription: return "Add a job description before requesting suggestions."
         case .emptyName: return "Resume name is required."
@@ -199,6 +200,10 @@ public final class LocalJSONResumeRepository {
             guard !suggestions.contains(where: { $0.decision == .pending }) else { throw ResumeWorkflowError.pendingDecisions }
             let accepted = suggestions.filter { $0.decision == .accepted }
             guard let first = accepted.first else { throw ResumeWorkflowError.noAcceptedChanges }
+            let acceptedIDs = Set(accepted.map(\.id))
+            guard !document.tailoredResumes.contains(where: {
+                $0.applicationID == applicationID && Set($0.acceptedSuggestionIDs) == acceptedIDs
+            }) else { throw ResumeWorkflowError.duplicateVersion }
             var lines = first.sourceResumeContent.components(separatedBy: .newlines)
             for suggestion in accepted {
                 guard suggestion.sourceResumeID == first.sourceResumeID,
