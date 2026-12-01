@@ -104,6 +104,61 @@ final class JobFeatureTests: XCTestCase {
         XCTAssertEqual(jobs[0].status, .applied)
     }
 
+    func testRepositoryRejectsBlankRequiredFieldsWithoutChangingStore() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let repository = try LocalJSONApplicationRepository(fileURL: directory.appendingPathComponent("jobs.json"), seedExamples: false)
+        let valid = JobApplication(company: "Acorn", title: "Developer", description: "Build features")
+        for field in 0..<3 {
+            var invalid = valid
+            if field == 0 { invalid.company = " \n\t" }
+            if field == 1 { invalid.title = " \n\t" }
+            if field == 2 { invalid.description = " \n\t" }
+            XCTAssertThrowsError(try repository.saveApplication(invalid))
+        }
+        XCTAssertTrue(try repository.listApplications().isEmpty)
+    }
+
+    func testStaleSaveCannotOverwriteNewerWindowChanges() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let file = directory.appendingPathComponent("jobs.json")
+        let first = try LocalJSONApplicationRepository(fileURL: file, seedExamples: false)
+        let second = try LocalJSONApplicationRepository(fileURL: file, seedExamples: false)
+        let initial = try first.saveApplication(JobApplication(company: "Acorn", title: "Developer", description: "Build features"))
+        var current = try XCTUnwrap(second.listApplications().first)
+        current.status = .applied
+        let saved = try second.saveApplication(current, expectedUpdatedAt: current.updatedAt)
+        var stale = initial
+        stale.title = "Outdated title"
+        XCTAssertThrowsError(try first.saveApplication(stale, expectedUpdatedAt: initial.updatedAt)) { error in
+            XCTAssertEqual(error as? ApplicationRepositoryError, .staleApplication)
+        }
+        let reloaded = try XCTUnwrap(first.listApplications().first)
+        XCTAssertEqual(reloaded.status, .applied)
+        XCTAssertEqual(reloaded.title, "Developer")
+        XCTAssertEqual(reloaded.updatedAt.timeIntervalSince1970, saved.updatedAt.timeIntervalSince1970)
+        var next = reloaded
+        next.title = "New title"
+        XCTAssertNoThrow(try first.saveApplication(next, expectedUpdatedAt: reloaded.updatedAt))
+    }
+
+    func testLegacyISOStoreCanBeLoadedAndUpdated() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        let file = directory.appendingPathComponent("jobs.json")
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        try encoder.encode([JobApplication(company: "Acorn", title: "Developer", description: "Build features")]).write(to: file)
+        let repository = try LocalJSONApplicationRepository(fileURL: file)
+        var job = try XCTUnwrap(repository.listApplications().first)
+        let revision = job.updatedAt
+        job.status = .applied
+        XCTAssertNoThrow(try repository.saveApplication(job, expectedUpdatedAt: revision))
+        XCTAssertEqual(try repository.listApplications().first?.status, .applied)
+    }
+
     func testFirstLaunchSeedsSyntheticJobs() throws {
         let directory = FileManager.default.temporaryDirectory
             .appendingPathComponent(UUID().uuidString, isDirectory: true)
