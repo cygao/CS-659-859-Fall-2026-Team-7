@@ -1,0 +1,350 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-198fb0afb1f2ed2c",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant computer science degree, algorithms coursework, and course projects involving SQL and a baseline model. It does not show the requested TypeScript, React, or Node.js stack or evidence for several preferred areas.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Strong system design fundamentals are not demonstrated.",
+        "TypeScript, React, and Node.js experience is not stated.",
+        "Real-time systems, WebSockets, telephony, LLMs, startup experience, and open-source contributions are not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-48382f2cd9ad80d4",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python/data coursework provide some relevant evidence, but the listed projects are classroom data work rather than product engineering. The resume does not meet the stated graduation window and omits the main product, internship, and scale evidence.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+      ],
+      "missingCriteria": [
+        "Graduation date in Fall 2026 or Spring 2027.",
+        "Full-stack product work, API/service integration, customer discovery, and iteration.",
+        "Product or software engineering internship.",
+        "Shipped products or features at scale and systems processing large data volumes.",
+        "TypeScript, React, or MongoDB; hands-on LLM/evaluation/agentic work and open-source or shipped side projects are not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fc78b34044ebaaa7",
+      "matchScore": 3,
+      "matchReason": "The resume provides a computer science background, programming experience, algorithms coursework, and database work, which cover several broad engineering criteria. It does not show the infrastructure, cloud, or front-end experience named in the posting, nor production ownership.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+      ],
+      "missingCriteria": [
+        "Storage systems, cloud infrastructure, and front-end frameworks are not demonstrated beyond database coursework/project evidence.",
+        "Production software ownership, release lifecycle work, and customer-facing collaboration are not stated.",
+        "Java, Go, C++, JavaScript, Kubernetes, and related tools are not stated.",
+        "Security clearance status or eligibility is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-f4a3f40db0c9663e",
+      "matchScore": 1,
+      "matchReason": "The resume documents data analysis and classroom projects, but no production platform, cloud operations, Kubernetes, Terraform, CI/CD, or security-control experience required for this role.",
+      "evidenceSnippets": [
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Created summary tables and charts for a graduate researcher to review.",
+        "the work was a classroom exercise, not a deployed service."
+      ],
+      "missingCriteria": [
+        "Production platform operations, releases, incidents, and on-call.",
+        "AWS/EKS or other production Kubernetes experience and upgrades.",
+        "Terraform, CI/CD, GitOps, observability, and cloud cost management.",
+        "Security controls, audit evidence, and regulated-environment experience.",
+        "Runbooks, postmortems, and platform design notes."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-8078a7327c7f8807",
+      "matchScore": 3,
+      "matchReason": "The resume has a computer science degree, algorithms coursework, and a classroom project using logistic regression, plus evidence of database project work. It lacks the requested full-stack technologies and most preferred experience.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Strong system design fundamentals are not demonstrated.",
+        "TypeScript, React, and Node.js experience is not stated.",
+        "Real-time systems, WebSockets, telephony, LLMs, startup experience, and open-source contributions are not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-baba1fb634e3008e",
+      "matchScore": 4,
+      "matchReason": "The resume directly supports the coursework, Python data manipulation, and SQL/database requirements through education, research, skills, and project evidence. Excel appears in the skills list but the resume does not describe a specific Excel task; large-volume processing is also not established.",
+      "evidenceSnippets": [
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions.",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+      ],
+      "missingCriteria": [
+        "Excel familiarity is listed but no concrete Excel use is described.",
+        "Efficient Python manipulation of large volumes is not demonstrated at scale.",
+        "Interest in technology startups is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a476ffe9f58b23f8",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python/data project work are relevant, but the resume does not meet the stated graduation window and provides no product engineering, internship, or scaled shipping evidence.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Graduation date in Fall 2026 or Spring 2027.",
+        "Full-stack product work, API/service integration, customer discovery, and iteration.",
+        "Product or software engineering internship.",
+        "Shipped products or features at scale and systems processing large data volumes.",
+        "TypeScript, React, or MongoDB; hands-on LLM/evaluation/agentic work and open-source or shipped side projects are not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-5198393d0cbb88bd",
+      "matchScore": 1,
+      "matchReason": "The resume shows data analysis, programming, and course projects, but none of the required production platform or infrastructure responsibilities. The selected evidence section does not add infrastructure experience.",
+      "evidenceSnippets": [
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour.",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split.",
+        "the work was a classroom exercise, not a deployed service."
+      ],
+      "missingCriteria": [
+        "Production platform operations, releases, incidents, and on-call.",
+        "AWS/EKS or other production Kubernetes experience and upgrades.",
+        "Terraform, CI/CD, GitOps, observability, and cloud cost management.",
+        "Security controls, audit evidence, and regulated-environment experience.",
+        "Runbooks, postmortems, and platform design notes."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-28066e957986024d",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science degree, algorithms coursework, coding tools, and course projects involving data and a baseline model. It does not demonstrate the broad production, cloud, or front-end experience described in the posting.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Storage systems, cloud infrastructure, and front-end frameworks are not demonstrated beyond database coursework/project evidence.",
+        "Production software ownership, release lifecycle work, and customer-facing collaboration are not stated.",
+        "Java, Go, C++, JavaScript, Kubernetes, and related tools are not stated.",
+        "Security clearance status or eligibility is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-95e8c67693b3f802",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science degree, algorithms coursework, coding tools, and course projects involving data and a baseline model. It does not demonstrate the broad production, cloud, or front-end experience described in the posting.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Storage systems, cloud infrastructure, and front-end frameworks are not demonstrated beyond database coursework/project evidence.",
+        "Production software ownership, release lifecycle work, and customer-facing collaboration are not stated.",
+        "Java, Go, C++, JavaScript, Kubernetes, and related tools are not stated.",
+        "Security clearance status or eligibility is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-7268a4c4e138f113",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science degree, algorithms coursework, coding tools, and course projects involving data and a baseline model. It does not demonstrate the broad production, cloud, or front-end experience described in the posting.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Storage systems, cloud infrastructure, and front-end frameworks are not demonstrated beyond database coursework/project evidence.",
+        "Production software ownership, release lifecycle work, and customer-facing collaboration are not stated.",
+        "Java, Go, C++, JavaScript, Kubernetes, and related tools are not stated.",
+        "Security clearance status or eligibility is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-07e462b8723538e4",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python/data project work are relevant, but the resume does not meet the stated graduation window and provides no product engineering, internship, or scaled shipping evidence.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+      ],
+      "missingCriteria": [
+        "Graduation date in Fall 2026 or Spring 2027.",
+        "Full-stack product work, API/service integration, customer discovery, and iteration.",
+        "Product or software engineering internship.",
+        "Shipped products or features at scale and systems processing large data volumes.",
+        "TypeScript, React, or MongoDB; hands-on LLM/evaluation/agentic work and open-source or shipped side projects are not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-6fce09e1850aa5ad",
+      "matchScore": 1,
+      "matchReason": "The resume shows basic programming and classroom data work but no evidence for the production cloud, Kubernetes, infrastructure-as-code, CI/CD, or security duties in this role.",
+      "evidenceSnippets": [
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour.",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split.",
+        "the work was a classroom exercise, not a deployed service."
+      ],
+      "missingCriteria": [
+        "Production platform operations, releases, incidents, and on-call.",
+        "AWS/EKS or other production Kubernetes experience and upgrades.",
+        "Terraform, CI/CD, GitOps, observability, and cloud cost management.",
+        "Security controls, audit evidence, and regulated-environment experience.",
+        "Runbooks, postmortems, and platform design notes."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-162804540ebcdb60",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python/data project work are relevant, but the resume does not meet the stated graduation window and provides no product engineering, internship, or scaled shipping evidence.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Graduation date in Fall 2026 or Spring 2027.",
+        "Full-stack product work, API/service integration, customer discovery, and iteration.",
+        "Product or software engineering internship.",
+        "Shipped products or features at scale and systems processing large data volumes.",
+        "TypeScript, React, or MongoDB; hands-on LLM/evaluation/agentic work and open-source or shipped side projects are not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ba873bbcbb1783ff",
+      "matchScore": 4,
+      "matchReason": "The resume directly supports the coursework, Python data manipulation, and SQL/database requirements through education, research, skills, and project evidence. Excel appears in the skills list but the resume does not describe a specific Excel task; large-volume processing is also not established.",
+      "evidenceSnippets": [
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions.",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+      ],
+      "missingCriteria": [
+        "Excel familiarity is listed but no concrete Excel use is described.",
+        "Efficient Python manipulation of large volumes is not demonstrated at scale.",
+        "Interest in technology startups is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-4a99db9c625da4fa",
+      "matchScore": 4,
+      "matchReason": "The resume directly supports the coursework, Python data manipulation, and SQL/database requirements through education, research, skills, and project evidence. Excel appears in the skills list but the resume does not describe a specific Excel task; large-volume processing is also not established.",
+      "evidenceSnippets": [
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split.",
+        "Created summary tables and charts for a graduate researcher to review.",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+      ],
+      "missingCriteria": [
+        "Excel familiarity is listed but no concrete Excel use is described.",
+        "Efficient Python manipulation of large volumes is not demonstrated at scale.",
+        "Interest in technology startups is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fd65fc322dcc5b40",
+      "matchScore": 4,
+      "matchReason": "The resume directly supports the coursework, Python data manipulation, and SQL/database requirements through education, research, skills, and project evidence. Excel appears in the skills list but the resume does not describe a specific Excel task; large-volume processing is also not established.",
+      "evidenceSnippets": [
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions.",
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+      ],
+      "missingCriteria": [
+        "Excel familiarity is listed but no concrete Excel use is described.",
+        "Efficient Python manipulation of large volumes is not demonstrated at scale.",
+        "Interest in technology startups is not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-d85c3cc82195fcc7",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant computer science degree, algorithms coursework, and course projects involving SQL and a baseline model. It does not show the requested TypeScript, React, or Node.js stack or evidence for several preferred areas.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Pacific Bay University (fictional) | May 2026",
+        "Coursework: Algorithms, Database Systems, Probability and Statistics, Data Visualization",
+        "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+      ],
+      "missingCriteria": [
+        "Strong system design fundamentals are not demonstrated.",
+        "TypeScript, React, and Node.js experience is not stated.",
+        "Real-time systems, WebSockets, telephony, LLMs, startup experience, and open-source contributions are not stated."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-e29067430a25ab56",
+      "matchScore": 1,
+      "matchReason": "The resume documents data analysis and classroom projects, but no production platform, cloud operations, Kubernetes, Terraform, CI/CD, or security-control experience required for this role.",
+      "evidenceSnippets": [
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Created summary tables and charts for a graduate researcher to review.",
+        "the work was a classroom exercise, not a deployed service."
+      ],
+      "missingCriteria": [
+        "Production platform operations, releases, incidents, and on-call.",
+        "AWS/EKS or other production Kubernetes experience and upgrades.",
+        "Terraform, CI/CD, GitOps, observability, and cloud cost management.",
+        "Security controls, audit evidence, and regulated-environment experience.",
+        "Runbooks, postmortems, and platform design notes."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-0d717f6cf2ee6b25",
+      "matchScore": 1,
+      "matchReason": "The resume documents data analysis and classroom projects, but no production platform, cloud operations, Kubernetes, Terraform, CI/CD, or security-control experience required for this role.",
+      "evidenceSnippets": [
+        "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git",
+        "Created summary tables and charts for a graduate researcher to review.",
+        "the work was a classroom exercise, not a deployed service."
+      ],
+      "missingCriteria": [
+        "Production platform operations, releases, incidents, and on-call.",
+        "AWS/EKS or other production Kubernetes experience and upgrades.",
+        "Terraform, CI/CD, GitOps, observability, and cloud cost management.",
+        "Security controls, audit evidence, and regulated-environment experience.",
+        "Runbooks, postmortems, and platform design notes."
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "criteria": [
+    {
+      "criterionID": "C1",
+      "criterion": "Experience building software in internships, coursework, or personal projects"
+    },
+    {
+      "criterionID": "C2",
+      "criterion": "Comfort working across the stack with TypeScript, React, and Node.js"
+    },
+    {
+      "criterionID": "C3",
+      "criterion": "Strong fundamentals in data structures, algorithms, and system design"
+    },
+    {
+      "criterionID": "C4",
+      "criterion": "Experience with real-time systems, WebSockets, or telephony"
+    },
+    {
+      "criterionID": "C5",
+      "criterion": "Familiarity with AI/LLM-based platforms or prompt engineering"
+    }
+  ],
+  "assessments": [
+    {
+      "candidateID": "profile-db543df29e8ab326",
+      "coverage": [
+        {
+          "criterionID": "C1",
+          "status": "explicit",
+          "evidence": "Created a role-based study-group platform"
+        },
+        {
+          "criterionID": "C2",
+          "status": "explicit",
+          "evidence": "React, TypeScript, Node.js"
+        },
+        {
+          "criterionID": "C3",
+          "status": "not_stated",
+          "evidence": ""
+        },
+        {
+          "criterionID": "C4",
+          "status": "explicit",
+          "evidence": "real-time task updates"
+        },
+        {
+          "criterionID": "C5",
+          "status": "not_stated",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "candidateID": "profile-a26bf0163d617bf7",
+      "coverage": [
+        {
+          "criterionID": "C1",
+          "status": "explicit",
+          "evidence": "through academic and independent projects"
+        },
+        {
+          "criterionID": "C2",
+          "status": "partial",
+          "evidence": "Experienced with Python, TypeScript, SQL"
+        },
+        {
+          "criterionID": "C3",
+          "status": "not_stated",
+          "evidence": ""
+        },
+        {
+          "criterionID": "C4",
+          "status": "not_stated",
+          "evidence": ""
+        },
+        {
+          "criterionID": "C5",
+          "status": "not_stated",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "candidateID": "profile-f149eb64c23d4130",
+      "coverage": [
+        {
+          "criterionID": "C1",
+          "status": "explicit",
+          "evidence": "through academic and independent projects"
+        },
+        {
+          "criterionID": "C2",
+          "status": "partial",
+          "evidence": "Experienced with Python, TypeScript, SQL"
+        },
+        {
+          "criterionID": "C3",
+          "status": "not_stated",
+          "evidence": ""
+        },
+        {
+          "criterionID": "C4",
+          "status": "not_stated",
+          "evidence": ""
+        },
+        {
+          "criterionID": "C5",
+          "status": "not_stated",
+          "evidence": ""
+        }
+      ]
+    }
+  ]
+}

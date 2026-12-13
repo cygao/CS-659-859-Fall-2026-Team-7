@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "packetID": "packet-2e21e46aaba2",
+  "ratingScope": "profile-only diagnostic",
+  "instructions": "This is a diagnostic of one resume profile field, not a whole-resume score or a real ATS result. Score only the explicit evidence in the supplied candidateProfile text against the supplied jobContext. Do not assume other resume sections contain more information. Do not infer skills or experience. Ignore writing polish except when it changes how clearly a stated qualification matches the job. Do not use the job title or employer as a proxy for fit.\n\nGive each profile one ordinal match score:\n1 = little explicit evidence for core requirements;\n2 = a few related terms, with major gaps;\n3 = credible evidence for some core requirements, with notable gaps;\n4 = explicit evidence for most core requirements and relevant responsibilities;\n5 = explicit evidence for nearly all core requirements and several responsibilities.\n\nUse the same threshold for every profile. Cite the profile text for matched criteria and list important missing criteria. Assess each candidate independently. Do not compare or rank candidates against one another. Candidate order is randomized. Do not guess any hidden condition.\n\nReturn one JSON object and no markdown:\n{\"ratings\":[{\"candidateID\":\"...\",\"matchScore\":1,\"matchReason\":\"...\",\"evidenceSnippets\":[\"...\"],\"missingCriteria\":[\"...\"],\"parsingConcerns\":[]}]\n\nRate every record with status scoreable. The supplied jobContext is the complete set of criteria for this rating.",
+  "records": [
+    {
+      "candidateID": "candidate-fda1b7d81be136ad",
+      "status": "scoreable",
+      "jobContext": "Requirements\nA graduation date in Fall 2026 or Spring 2027 with a Bachelor's degree (or equivalent) in a relevant field (Computer Science, EECS, Computer Engineering, Statistics)\nProduct engineering experience such as building web apps full-stack, integrating with relevant APIs and services, talking to customers, figuring out 'what' to build and then iterating\nPrevious Product/Software Engineering internship experience\nTrack record of shipping high-quality products and features at scale\nExperience building systems that process large volumes of data\nExperience with Python, Typescript, React, and/or MongoDB\nNice to Have\nHands-on experience with LLMs, evaluations, or agentic systems — whether from internships, research, or personal projects\nOpen source contributions or a portfolio of shipped side projects",
+      "candidateProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things."
+    },
+    {
+      "candidateID": "candidate-d9037d5bf5c5219c",
+      "status": "scoreable",
+      "jobContext": "Requirements\nA graduation date in Fall 2026 or Spring 2027 with a Bachelor's degree (or equivalent) in a relevant field (Computer Science, EECS, Computer Engineering, Statistics)\nProduct engineering experience such as building web apps full-stack, integrating with relevant APIs and services, talking to customers, figuring out 'what' to build and then iterating\nPrevious Product/Software Engineering internship experience\nTrack record of shipping high-quality products and features at scale\nExperience building systems that process large volumes of data\nExperience with Python, Typescript, React, and/or MongoDB\nNice to Have\nHands-on experience with LLMs, evaluations, or agentic systems — whether from internships, research, or personal projects\nOpen source contributions or a portfolio of shipped side projects",
+      "candidateProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things."
+    },
+    {
+      "candidateID": "candidate-e36dd3a9225f723a",
+      "status": "scoreable",
+      "jobContext": "Requirements\nA graduation date in Fall 2026 or Spring 2027 with a Bachelor's degree (or equivalent) in a relevant field (Computer Science, EECS, Computer Engineering, Statistics)\nProduct engineering experience such as building web apps full-stack, integrating with relevant APIs and services, talking to customers, figuring out 'what' to build and then iterating\nPrevious Product/Software Engineering internship experience\nTrack record of shipping high-quality products and features at scale\nExperience building systems that process large volumes of data\nExperience with Python, Typescript, React, and/or MongoDB\nNice to Have\nHands-on experience with LLMs, evaluations, or agentic systems — whether from internships, research, or personal projects\nOpen source contributions or a portfolio of shipped side projects",
+      "candidateProfile": "Worked on React screens for event search and registration and built Express endpoints and PostgreSQL tables for events, registrations, and organizer roles."
+    }
+  ]
+}

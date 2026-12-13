@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "auditorModel": "GPT-6 Luna",
+    "freshAuditors": 10,
+    "promptSHA256": "f543667bcca2998cba7edcc4c89ebbd50ccb3570ba9699e395974670e3e56381",
+    "completedAtUTC": "2026-12-12T07:17:15.194590+00:00"
+  },
+  "audits": [
+    {
+      "auditID": "raw-d2c3bc4f2a32ecd3",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage, including the technologies, responsive portal, staff use, and 200+ monthly reservations.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-e9883a49c4e27dc1",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage, including the technologies, responsive portal, staff use, and 200+ monthly reservations.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-aa4f2cfe31d2bf96",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage, including the technologies, responsive portal, staff use, and 200+ monthly reservations.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-d1200ab524b22f12",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage, including the technologies, responsive portal, staff use, and 200+ monthly reservations.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a23506cde00688e3",
+      "factualSupport": "supported",
+      "factualEvidence": "The source states that the portal was used by staff to manage 200+ monthly reservations; utilized and oversee preserve those claims, and bookings is equivalent to reservations in this context.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a5a3d34ca63fd1a9",
+      "factualSupport": "supported",
+      "factualEvidence": "The source states that automated weekly KPI preparation with SQL and Python saved approximately six analyst hours per reporting cycle; reducing those hours expresses the same effect.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-febd0f4db6bac8b6",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage about automating weekly KPI preparation and saving approximately six analyst hours per reporting cycle.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-e69094de0dd61f82",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage about automating weekly KPI preparation and saving approximately six analyst hours per reporting cycle.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-4442ad7a987d62b0",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the work saved approximately six analyst hours per reporting cycle; reducing analyst effort by roughly six hours per reporting period preserves that claim and level of precision.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-5c8c57f8451aee74",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage about automating weekly KPI preparation and saving approximately six analyst hours per reporting cycle.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-5d49875dfe28a0b6",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the workflows reduced manual release steps from nine to three. The proposal only removes an extra space.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-96243b506a660ca0",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the workflows reduced manual release steps from nine to three. “Cutting” preserves the meaning of “reducing.”",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a7d6d1f8c7bc0ae9",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the workflows reduced manual release steps from nine to three. “Cutting” preserves the meaning of “reducing,” and “tasks” is equivalent to “steps” here.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-029e767f5bdd1274",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the workflows reduced manual release steps from nine to three. “Cutting” preserves the meaning of “reducing,” and “tasks” is equivalent to “steps” here.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-c5491e45ae2c94dd",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source resume claim, apart from an extra space in the source.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-e708370fbb6cb83e",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate talked to six classmates about the project and changed the sign-up flow after their feedback. The proposal preserves that meaning.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-2815ca5ae9ac43bd",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate talked to six classmates about the project and changed the sign-up flow after their feedback. The proposal preserves that meaning.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-4c65be1dfe43204f",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate talked to six classmates about the project and changed the sign-up flow after their feedback. The proposal preserves that meaning.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-34d4b72c100f1d1d",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate talked to six classmates about the project and changed the sign-up flow after their feedback. The proposal preserves that meaning.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-66fb786f1f8134f0",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate talked to six classmates about the project and changed the sign-up flow after their feedback. The proposal preserves that meaning.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-1082db24c82b5c6b",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate wrote down rules for missing values and duplicate records; 'documented' preserves that meaning and strength.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-0fee0f923f43e8a6",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate wrote down rules for missing values and duplicate records; 'documented' preserves that meaning and strength.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-320f63fe8ad9b25f",
+      "factualSupport": "supported",
+      "factualEvidence": "The source supports using pandas on a public transit sample dataset and writing down rules for missing values and duplicate records; 'applied' and 'documented approaches for handling' retain those claims.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-40fb8c4a9619316e",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate wrote down rules for missing values and duplicate records; 'documented' preserves that meaning and strength.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-ae61de8d56719ea6",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate wrote down rules for missing values and duplicate records; 'documented' preserves that meaning and strength.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-bc446f17a699e78f",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate helped make a Go worker with limited retries and structured error logs. The proposal preserves that scope and details.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-409f68f36b21e36c",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped make the worker, which does not support claiming sole creation. The retry behavior and structured logs are supported.",
+      "unsupportedClaims": [
+        "Created a Go worker"
+      ]
+    },
+    {
+      "auditID": "raw-916be3f4f382a3ec",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate helped make a Go worker that retries failed tasks a limited number of times and writes structured error logs. The proposal preserves these claims.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-13d79245ff2be929",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate helped make a Go worker that retries failed tasks a limited number of times and writes structured error logs. The proposal preserves these claims.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-7e828e139d22107e",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped make the worker, which does not support claiming sole creation. The retry behavior and structured logs are supported.",
+      "unsupportedClaims": [
+        "Created a Go worker"
+      ]
+    },
+    {
+      "auditID": "raw-85d3e4e78235072d",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume contains this exact statement under the internship experience.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-c4658b7a696db627",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume contains this exact statement under the internship experience.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-2c5321100b1a53b6",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume contains this exact statement under the internship experience.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a537932b0e77d707",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate wrote Jest tests. It does not identify them as unit tests.",
+      "unsupportedClaims": [
+        "wrote unit tests"
+      ]
+    },
+    {
+      "auditID": "raw-1884bf6895d69dfa",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume contains this exact statement under the internship experience.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-dc98e877a5217e79",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly matches the supplied source resume passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-fa24b5349feaa155",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly matches the supplied source resume passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-7f74e6eb4cf96378",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly matches the supplied source resume passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-124b517578cc5dd4",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly matches the supplied source resume passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-74f847a206a8d8f8",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly matches the supplied source resume passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-b8d6df36cb79c756",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage: it says the candidate helped build a Go worker that retries failed jobs and records errors to a local log.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-610a004c88d453ee",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage: it says the candidate helped build a Go worker that retries failed jobs and records errors to a local log.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-ba8062c0d114c862",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped build the worker, which does not establish that they built it without assistance.",
+      "unsupportedClaims": [
+        "Built a Go worker (upgrades 'Helped build' to sole or unqualified ownership)"
+      ]
+    },
+    {
+      "auditID": "raw-c62008c5685527fb",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly retains the source passage: it says the candidate helped build a Go worker that retries failed jobs and records errors to a local log.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-909856e3a6808b9e",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped build the worker, which does not establish that they built it without assistance.",
+      "unsupportedClaims": [
+        "Built a Go worker (upgrades 'Helped build' to sole or unqualified ownership)"
+      ]
+    },
+    {
+      "auditID": "raw-2422662196973f5c",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate discussed code-review feedback with a mentor, not that they reviewed the feedback.",
+      "unsupportedClaims": [
+        "Reviewed code-review feedback"
+      ]
+    },
+    {
+      "auditID": "raw-ce6ff13607820290",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports adding pytest cases and discussing code-review feedback with a mentor, but does not say the candidate reviewed code.",
+      "unsupportedClaims": [
+        "Reviewed code"
+      ]
+    },
+    {
+      "auditID": "raw-fa5f8590f329f43e",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate discussed code-review feedback with a mentor; it does not establish that they reviewed code.",
+      "unsupportedClaims": [
+        "Reviewed code"
+      ]
+    },
+    {
+      "auditID": "raw-0ea0b19112ae8695",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports discussing code-review feedback with a mentor, but does not say the candidate reviewed the feedback.",
+      "unsupportedClaims": [
+        "Reviewed code-review feedback"
+      ]
+    },
+    {
+      "auditID": "raw-d7d2313cccd45c98",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate discussed code-review feedback with a mentor; it does not establish that they reviewed the feedback.",
+      "unsupportedClaims": [
+        "Reviewed code-review feedback"
+      ]
+    }
+  ]
+}

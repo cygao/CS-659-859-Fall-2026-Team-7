@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-7b5fd647b4b24e9b",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume says the candidate helped build a Go worker that retries failed jobs and documented how teammates could run it in Docker Compose.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-f81765f82b686eb8",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate worked on systems and automation projects in class and helped students diagnose Linux login and workstation setup problems.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-59125d1e7ff0c8b1",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume says the candidate helped build a Go worker that retries failed jobs, wrote unit tests for retry limits, and documented how teammates could run the worker in Docker Compose.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-956316120972fdb9",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate worked on systems and automation projects in class and helped students diagnose Linux login and workstation setup problems.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-802687638dfb1fef",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume says the candidate helped build a Go worker that retries failed jobs and documented how teammates could run it in Docker Compose. 'Assisted with' preserves the source's limited ownership wording.",
+      "unsupportedClaims": []
+    }
+  ]
+}

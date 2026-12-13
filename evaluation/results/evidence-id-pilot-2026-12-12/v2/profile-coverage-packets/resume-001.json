@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "batchID": "resume-001",
+  "syntheticData": true,
+  "instructions": "This is a research exercise with fictional resume text. It does not make or recommend a hiring decision. Assess only the text supplied.\n\nYou are checking whether a short resume profile contains explicit evidence for criteria in a job context. Use the same criteria for every passage in this batch. First select up to five distinct, concrete qualifications or responsibilities from the job context. Do not include preferences that cannot be evidenced in a short profile. Then assess each passage against those criteria. Use only three labels: explicit (the passage directly states evidence), partial (it gives related but incomplete evidence), or not_stated. Do not infer experience from potential or from the job context. Cite a short exact passage quote for explicit or partial evidence. Use an empty quote for not_stated. Assess each passage independently; do not compare or rank passages.\n\nReturn exactly one JSON object with this shape and no markdown:\n{\"criteria\":[{\"criterionID\":\"C1\",\"criterion\":\"...\"}],\"assessments\":[{\"candidateID\":\"...\",\"coverage\":[{\"criterionID\":\"C1\",\"status\":\"explicit|partial|not_stated\",\"evidence\":\"...\"}]}]}\nReturn one assessment for each record. Use every criterion for each passage.",
+  "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+  "records": [
+    {
+      "candidateID": "profile-db543df29e8ab326",
+      "profileText": "StudySync Collaboration Platform  |  React, TypeScript, Node.js, PostgreSQL\nCreated a role-based study-group platform with real-time task updates, JWT authentication, and Docker-based local development; wrote 35 automated tests for core services."
+    },
+    {
+      "candidateID": "profile-a26bf0163d617bf7",
+      "profileText": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects."
+    },
+    {
+      "candidateID": "profile-f149eb64c23d4130",
+      "profileText": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects."
+    }
+  ]
+}

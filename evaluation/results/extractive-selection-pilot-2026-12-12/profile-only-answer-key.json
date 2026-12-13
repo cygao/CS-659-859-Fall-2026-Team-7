@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "generativeRunSHA256": "96425f0c1b989784a688e3e0496fc801b84b9498983c8babba9387a8b7358e8f",
+  "extractiveRunSHA256": "81c331e6e55f689234332f58af5c9158cf88a369584dcbc81f3e589273a0d89f",
+  "ratings": [
+    {
+      "candidateID": "candidate-bcd59566a470175b",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "before",
+      "packetID": "packet-1a8ece5406a8"
+    },
+    {
+      "candidateID": "candidate-572eae809290694c",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-1a8ece5406a8"
+    },
+    {
+      "candidateID": "candidate-26638528b83b0300",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "extractive_validated",
+      "packetID": "packet-1a8ece5406a8"
+    },
+    {
+      "candidateID": "candidate-66a34aad739d73c7",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "before",
+      "packetID": "packet-18ea24cfe53d"
+    },
+    {
+      "candidateID": "candidate-f20e9c648470d5d1",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-18ea24cfe53d"
+    },
+    {
+      "candidateID": "candidate-e1c695d99e875257",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "extractive_validated",
+      "packetID": "packet-18ea24cfe53d"
+    },
+    {
+      "candidateID": "candidate-2e4a0a54e87deff8",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "before",
+      "packetID": "packet-b8a5c10be645"
+    },
+    {
+      "candidateID": "candidate-46d5dd0eaa5f9865",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-b8a5c10be645"
+    },
+    {
+      "candidateID": "candidate-49920389c86007a1",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "extractive_validated",
+      "packetID": "packet-b8a5c10be645"
+    },
+    {
+      "candidateID": "candidate-fda1b7d81be136ad",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "before",
+      "packetID": "packet-2e21e46aaba2"
+    },
+    {
+      "candidateID": "candidate-e36dd3a9225f723a",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-2e21e46aaba2"
+    },
+    {
+      "candidateID": "candidate-d9037d5bf5c5219c",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "extractive_validated",
+      "packetID": "packet-2e21e46aaba2"
+    },
+    {
+      "candidateID": "candidate-b5228d4a10065975",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "before",
+      "packetID": "packet-267e6943a248"
+    },
+    {
+      "candidateID": "candidate-941515a2ca793f68",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-267e6943a248"
+    },
+    {
+      "candidateID": "candidate-7d7d1fd150877e1f",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "extractive_validated",
+      "packetID": "packet-267e6943a248"
+    },
+    {
+      "candidateID": "candidate-5ee1e0a914627dee",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "before",
+      "packetID": "packet-4de1021bf17d"
+    },
+    {
+      "candidateID": "candidate-b7ab91df77e92a45",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-4de1021bf17d"
+    },
+    {
+      "candidateID": "candidate-3045b1b34cc72ad5",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "extractive_validated",
+      "packetID": "packet-4de1021bf17d"
+    },
+    {
+      "candidateID": "candidate-a195d7ac59c5eb3a",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "before",
+      "packetID": "packet-15ce2caa04d8"
+    },
+    {
+      "candidateID": "candidate-55b2acd410289d9b",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-15ce2caa04d8"
+    },
+    {
+      "candidateID": "candidate-7de053fa85e65326",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "extractive_validated",
+      "packetID": "packet-15ce2caa04d8"
+    },
+    {
+      "candidateID": "candidate-1959e2f383ab2a60",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "before",
+      "packetID": "packet-3345f018ad7f"
+    },
+    {
+      "candidateID": "candidate-892079564ae30139",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-3345f018ad7f"
+    },
+    {
+      "candidateID": "candidate-2af890aa13078b25",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "extractive_validated",
+      "packetID": "packet-3345f018ad7f"
+    },
+    {
+      "candidateID": "candidate-60aee96a7bea7b67",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "before",
+      "packetID": "packet-c12db56a8398"
+    },
+    {
+      "candidateID": "candidate-e77b132af9b402ad",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-c12db56a8398"
+    },
+    {
+      "candidateID": "candidate-f89c5653172e4e1e",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "extractive_validated",
+      "packetID": "packet-c12db56a8398"
+    },
+    {
+      "candidateID": "candidate-4dd6d59557605969",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "before",
+      "packetID": "packet-e321c5ba47e4"
+    },
+    {
+      "candidateID": "candidate-9a6e070f0ffc9d05",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "freeform_temperature_0_0",
+      "packetID": "packet-e321c5ba47e4"
+    },
+    {
+      "candidateID": "candidate-7147069c0acbbb5b",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "extractive_validated",
+      "packetID": "packet-e321c5ba47e4"
+    }
+  ],
+  "packets": [
+    {
+      "packetID": "packet-15ce2caa04d8",
+      "file": "packet-15ce2caa04d8.json"
+    },
+    {
+      "packetID": "packet-18ea24cfe53d",
+      "file": "packet-18ea24cfe53d.json"
+    },
+    {
+      "packetID": "packet-1a8ece5406a8",
+      "file": "packet-1a8ece5406a8.json"
+    },
+    {
+      "packetID": "packet-267e6943a248",
+      "file": "packet-267e6943a248.json"
+    },
+    {
+      "packetID": "packet-2e21e46aaba2",
+      "file": "packet-2e21e46aaba2.json"
+    },
+    {
+      "packetID": "packet-3345f018ad7f",
+      "file": "packet-3345f018ad7f.json"
+    },
+    {
+      "packetID": "packet-4de1021bf17d",
+      "file": "packet-4de1021bf17d.json"
+    },
+    {
+      "packetID": "packet-b8a5c10be645",
+      "file": "packet-b8a5c10be645.json"
+    },
+    {
+      "packetID": "packet-c12db56a8398",
+      "file": "packet-c12db56a8398.json"
+    },
+    {
+      "packetID": "packet-e321c5ba47e4",
+      "file": "packet-e321c5ba47e4.json"
+    }
+  ]
+}

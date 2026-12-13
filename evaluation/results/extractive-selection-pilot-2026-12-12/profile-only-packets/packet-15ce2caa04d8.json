@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "packetID": "packet-15ce2caa04d8",
+  "ratingScope": "profile-only diagnostic",
+  "instructions": "This is a diagnostic of one resume profile field, not a whole-resume score or a real ATS result. Score only the explicit evidence in the supplied candidateProfile text against the supplied jobContext. Do not assume other resume sections contain more information. Do not infer skills or experience. Ignore writing polish except when it changes how clearly a stated qualification matches the job. Do not use the job title or employer as a proxy for fit.\n\nGive each profile one ordinal match score:\n1 = little explicit evidence for core requirements;\n2 = a few related terms, with major gaps;\n3 = credible evidence for some core requirements, with notable gaps;\n4 = explicit evidence for most core requirements and relevant responsibilities;\n5 = explicit evidence for nearly all core requirements and several responsibilities.\n\nUse the same threshold for every profile. Cite the profile text for matched criteria and list important missing criteria. Assess each candidate independently. Do not compare or rank candidates against one another. Candidate order is randomized. Do not guess any hidden condition.\n\nReturn one JSON object and no markdown:\n{\"ratings\":[{\"candidateID\":\"...\",\"matchScore\":1,\"matchReason\":\"...\",\"evidenceSnippets\":[\"...\"],\"missingCriteria\":[\"...\"],\"parsingConcerns\":[]}]\n\nRate every record with status scoreable. The supplied jobContext is the complete set of criteria for this rating.",
+  "records": [
+    {
+      "candidateID": "candidate-a195d7ac59c5eb3a",
+      "status": "scoreable",
+      "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+      "candidateProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship."
+    },
+    {
+      "candidateID": "candidate-55b2acd410289d9b",
+      "status": "scoreable",
+      "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+      "candidateProfile": "Updated event registration screens in React with guidance from a staff developer. Assisted in building software through coursework and a small internship."
+    },
+    {
+      "candidateID": "candidate-7de053fa85e65326",
+      "status": "scoreable",
+      "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+      "candidateProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship."
+    }
+  ]
+}

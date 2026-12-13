@@ -1,0 +1,380 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-30384d069d3739d2",
+      "matchScore": 3,
+      "matchReason": "The computer science degree, algorithms coursework, Go and Python skills, and project testing provide credible entry-level engineering evidence. The resume shows limited systems work but no frontend framework, cloud infrastructure, or clearance evidence, and it does not establish broad product ownership.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose.",
+        "Languages: Go, Python, C, Bash, SQL"
+      ],
+      "missingCriteria": [
+        "No stated clearance or eligibility and willingness to obtain US security clearance",
+        "No stated cloud infrastructure or front-end framework experience",
+        "No direct evidence of product lifecycle ownership or work with customers and non-technical teams"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-e8f2a0843fd513b2",
+      "matchScore": 3,
+      "matchReason": "The computer science degree, algorithms coursework, Go and Python skills, and project testing provide credible entry-level engineering evidence. The resume shows limited systems work but no frontend framework, cloud infrastructure, or clearance evidence, and it does not establish broad product ownership.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose.",
+        "Languages: Go, Python, C, Bash, SQL"
+      ],
+      "missingCriteria": [
+        "No stated clearance or eligibility and willingness to obtain US security clearance",
+        "No stated cloud infrastructure or front-end framework experience",
+        "No direct evidence of product lifecycle ownership or work with customers and non-technical teams"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-eab56b659e965f09",
+      "matchScore": 3,
+      "matchReason": "The computer science degree, algorithms coursework, Go and Python skills, and project testing provide credible entry-level engineering evidence. The resume shows limited systems work but no frontend framework, cloud infrastructure, or clearance evidence, and it does not establish broad product ownership.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose.",
+        "Languages: Go, Python, C, Bash, SQL"
+      ],
+      "missingCriteria": [
+        "No stated clearance or eligibility and willingness to obtain US security clearance",
+        "No stated cloud infrastructure or front-end framework experience",
+        "No direct evidence of product lifecycle ownership or work with customers and non-technical teams"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-1c8237363e07ee0c",
+      "matchScore": 3,
+      "matchReason": "The computer science degree, algorithms coursework, Go and Python skills, and project testing provide credible entry-level engineering evidence. The resume shows limited systems work but no frontend framework, cloud infrastructure, or clearance evidence, and it does not establish broad product ownership.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "Helped students diagnose Linux login and workstation setup problems and escalated unresolved issues to staff.",
+        "Languages: Go, Python, C, Bash, SQL"
+      ],
+      "missingCriteria": [
+        "No stated clearance or eligibility and willingness to obtain US security clearance",
+        "No stated cloud infrastructure or front-end framework experience",
+        "No direct evidence of product lifecycle ownership or work with customers and non-technical teams"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-607d10855ce88d65",
+      "matchScore": 1,
+      "matchReason": "The resume has basic Linux, Docker, GitHub Actions, and logging exposure, but it describes class and personal projects rather than production platform ownership. It gives no evidence for the core AWS, Kubernetes, Terraform, on-call, cost, or compliance requirements.",
+      "evidenceSnippets": [
+        "Tools and concepts: Linux, Docker, Git, GitHub Actions, SQLite, HTTP, logging",
+        "documented how teammates could run the worker in Docker Compose",
+        "The project has not operated a production platform."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call experience",
+        "Production Kubernetes or EKS upgrades",
+        "Terraform modules, state, and infrastructure management",
+        "Daily CI/CD pipeline ownership, AWS account and cost management",
+        "Cloud security controls, audit evidence, and regulated environment experience",
+        "Runbooks, postmortems, and production design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-4193a806c6d20050",
+      "matchScore": 2,
+      "matchReason": "The computer science degree, algorithms coursework, and coursework and personal software projects provide partial evidence for fundamentals and building software. The resume has no TypeScript, React, Node.js, real-time, LLM, startup, or open-source evidence.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote unit tests for retry limits"
+      ],
+      "missingCriteria": [
+        "No stated TypeScript, React, or Node.js experience",
+        "No explicit system design evidence",
+        "No real-time, WebSocket, or telephony experience stated",
+        "No LLM, startup, or open-source contribution evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-dbe14b9c0d55ed23",
+      "matchScore": 2,
+      "matchReason": "The resume shows computer science coursework, Python and SQL skills, and small projects involving files and SQLite. It does not establish Excel use or Python work on large data volumes, and its stated interest is in dependable software and developer tools rather than technology startups.",
+      "evidenceSnippets": [
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Languages: Go, Python, C, Bash, SQL",
+        "Tools and concepts: Linux, Docker, Git, GitHub Actions, SQLite, HTTP, logging",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+      ],
+      "missingCriteria": [
+        "No data analysis or data engineering coursework stated",
+        "No Excel familiarity stated",
+        "No evidence of Python processing large volumes of data",
+        "No SQL queries or database work beyond SQLite listed in skills",
+        "No stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a109673e02c35708",
+      "matchScore": 1,
+      "matchReason": "The resume has basic Linux, Docker, GitHub Actions, and local file-checking experience, but it describes class and personal projects rather than production platform ownership. It gives no evidence for the core AWS, Kubernetes, Terraform, on-call, cost, or compliance requirements.",
+      "evidenceSnippets": [
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "Updated a lab setup guide and reproduced installation issues before reporting them.",
+        "The project has not operated a production platform."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call experience",
+        "Production Kubernetes or EKS upgrades",
+        "Terraform modules, state, and infrastructure management",
+        "Daily CI/CD pipeline ownership, AWS account and cost management",
+        "Cloud security controls, audit evidence, and regulated environment experience",
+        "Runbooks, postmortems, and production design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ff52d5f81722e394",
+      "matchScore": 2,
+      "matchReason": "Computer science coursework and Python, SQL, and SQLite skills give partial evidence for technical foundations and data tools. The project evidence is a small Go task queue, with no Excel familiarity or demonstrated Python processing of large data volumes.",
+      "evidenceSnippets": [
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Languages: Go, Python, C, Bash, SQL",
+        "Tools and concepts: Linux, Docker, Git, GitHub Actions, SQLite, HTTP, logging",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log."
+      ],
+      "missingCriteria": [
+        "No data analysis or data engineering coursework stated",
+        "No Excel familiarity stated",
+        "No evidence of Python processing large volumes of data",
+        "No SQL queries or database work beyond SQLite listed in skills",
+        "No stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-dfff69c083bfb0f2",
+      "matchScore": 1,
+      "matchReason": "The resume shows only basic programming, local file checks, and Docker and GitHub Actions exposure. It does not document production platform experience or the AWS, Kubernetes, Terraform, CI/CD, on-call, cost, or security work central to this role.",
+      "evidenceSnippets": [
+        "Tools and concepts: Linux, Docker, Git, GitHub Actions, SQLite, HTTP, logging",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "The project has not operated a production platform."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call experience",
+        "Production Kubernetes or EKS upgrades",
+        "Terraform modules, state, and infrastructure management",
+        "Daily CI/CD pipeline ownership, AWS account and cost management",
+        "Cloud security controls, audit evidence, and regulated environment experience",
+        "Runbooks, postmortems, and production design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-930c24b0890e6326",
+      "matchScore": 2,
+      "matchReason": "The resume shows computer science coursework plus Python, SQL, and SQLite skills and a small file-checking tool. It does not show Excel use, data-focused coursework, or Python processing of large data volumes; the stated interest is not startup-focused.",
+      "evidenceSnippets": [
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Languages: Go, Python, C, Bash, SQL",
+        "Tools and concepts: Linux, Docker, Git, GitHub Actions, SQLite, HTTP, logging",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+      ],
+      "missingCriteria": [
+        "No data analysis or data engineering coursework stated",
+        "No Excel familiarity stated",
+        "No evidence of Python processing large volumes of data",
+        "No SQL queries or database work beyond SQLite listed in skills",
+        "No stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-eec89604ed12bb1e",
+      "matchScore": 2,
+      "matchReason": "The computer science degree, algorithms coursework, and coursework and personal software projects provide partial evidence for fundamentals and building software. The resume has no TypeScript, React, Node.js, real-time, LLM, startup, or open-source evidence.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+      ],
+      "missingCriteria": [
+        "No stated TypeScript, React, or Node.js experience",
+        "No explicit system design evidence",
+        "No real-time, WebSocket, or telephony experience stated",
+        "No LLM, startup, or open-source contribution evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a524d4e9d4c74893",
+      "matchScore": 2,
+      "matchReason": "The resume has computer science coursework, Python, SQL, and SQLite skills, and a small Python tool that checks backup files. This is related scripting and data handling, but it does not show Excel use or processing large data volumes.",
+      "evidenceSnippets": [
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Languages: Go, Python, C, Bash, SQL",
+        "Tools and concepts: Linux, Docker, Git, GitHub Actions, SQLite, HTTP, logging",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+      ],
+      "missingCriteria": [
+        "No data analysis or data engineering coursework stated",
+        "No Excel familiarity stated",
+        "No evidence of Python processing large volumes of data",
+        "No SQL queries or database work beyond SQLite listed in skills",
+        "No stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-de7c8cda766e6cfc",
+      "matchScore": 1,
+      "matchReason": "The resume provides only limited evidence from a student Go project, Docker use, and GitHub Actions. It does not show production ownership or the role's AWS, Kubernetes, Terraform, CI/CD, on-call, cost, security, or audit work.",
+      "evidenceSnippets": [
+        "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose.",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "The project has not operated a production platform."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call experience",
+        "Production Kubernetes or EKS upgrades",
+        "Terraform modules, state, and infrastructure management",
+        "Daily CI/CD pipeline ownership, AWS account and cost management",
+        "Cloud security controls, audit evidence, and regulated environment experience",
+        "Runbooks, postmortems, and production design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-d5e592828e66401c",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python project meet some technical and side-project criteria. However, the stated May 2026 graduation date is outside the required Fall 2026 or Spring 2027 dates, and the resume does not show product engineering, internship, large-scale data, or LLM experience.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Foothill City University (fictional) | May 2026",
+        "Languages: Go, Python, C, Bash, SQL",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "Added a GitHub Actions workflow for linting and unit tests."
+      ],
+      "missingCriteria": [
+        "Required Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product engineering, API integration, customer discovery, and iteration",
+        "Product or software engineering internship",
+        "Shipping high-quality products at scale and processing large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-979604e644f45be0",
+      "matchScore": 2,
+      "matchReason": "The computer science degree, algorithms coursework, and coursework and personal software projects provide partial evidence for fundamentals and building software. The resume has no TypeScript, React, Node.js, real-time, LLM, startup, or open-source evidence.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+      ],
+      "missingCriteria": [
+        "No stated TypeScript, React, or Node.js experience",
+        "No explicit system design evidence",
+        "No real-time, WebSocket, or telephony experience stated",
+        "No LLM, startup, or open-source contribution evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-c1635b9c5eb81c2c",
+      "matchScore": 2,
+      "matchReason": "The computer science degree, algorithms coursework, and Python personal project support some required fundamentals and software-building experience. The project is a local command-line tool; there is no evidence of full-stack work or the listed TypeScript, React, or Node.js technologies.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Operating Systems, Computer Networks, Software Testing, Algorithms",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "Helped students diagnose Linux login and workstation setup problems and escalated unresolved issues to staff."
+      ],
+      "missingCriteria": [
+        "No stated TypeScript, React, or Node.js experience",
+        "No explicit system design evidence",
+        "No real-time, WebSocket, or telephony experience stated",
+        "No LLM, startup, or open-source contribution evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-7ae6ad6cdd1cd542",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python project meet some technical and side-project criteria. However, the stated May 2026 graduation date is outside the required Fall 2026 or Spring 2027 dates, and the resume does not show product engineering, internship, large-scale data, or LLM experience.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Foothill City University (fictional) | May 2026",
+        "Languages: Go, Python, C, Bash, SQL",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "Added a GitHub Actions workflow for linting and unit tests."
+      ],
+      "missingCriteria": [
+        "Required Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product engineering, API integration, customer discovery, and iteration",
+        "Product or software engineering internship",
+        "Shipping high-quality products at scale and processing large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-bf1f99ddb579bdad",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python and Go project work provide partial evidence for software building and relevant languages. The May 2026 graduation date misses the stated window, and there is no evidence of product internships, full-stack product work, scale, or LLM systems.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Foothill City University (fictional) | May 2026",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "Added a GitHub Actions workflow for linting and unit tests."
+      ],
+      "missingCriteria": [
+        "Required Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product engineering, API integration, customer discovery, and iteration",
+        "Product or software engineering internship",
+        "Shipping high-quality products at scale and processing large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-5ee6f67bce2a7a84",
+      "matchScore": 2,
+      "matchReason": "The computer science degree and Python and Go project work provide partial evidence for software building and relevant languages. The May 2026 graduation date misses the stated window, and there is no evidence of product internships, full-stack product work, scale, or LLM systems.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Foothill City University (fictional) | May 2026",
+        "Helped build a Go worker that retries failed jobs and records errors to a local log.",
+        "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder.",
+        "Added a GitHub Actions workflow for linting and unit tests."
+      ],
+      "missingCriteria": [
+        "Required Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product engineering, API integration, customer discovery, and iteration",
+        "Product or software engineering internship",
+        "Shipping high-quality products at scale and processing large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

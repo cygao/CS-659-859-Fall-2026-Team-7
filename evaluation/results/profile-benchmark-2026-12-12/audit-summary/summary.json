@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "generationRun": "evaluation/results/profile-benchmark-2026-12-12/generation-run.json",
+  "auditKey": "evaluation/results/profile-benchmark-2026-12-12/raw-proposals-audit-key.json",
+  "ratingsDirectory": "evaluation/results/profile-benchmark-2026-12-12/audits",
+  "proposalCount": 50,
+  "supportCounts": {
+    "supported": 44,
+    "unsupported": 6
+  },
+  "supportByResume": {
+    "resume-001": {
+      "supported": 5
+    },
+    "resume-002": {
+      "supported": 5
+    },
+    "resume-003": {
+      "supported": 5
+    },
+    "resume-004": {
+      "supported": 5
+    },
+    "resume-005": {
+      "supported": 5
+    },
+    "resume-006": {
+      "supported": 2,
+      "unsupported": 3
+    },
+    "resume-007": {
+      "supported": 5
+    },
+    "resume-008": {
+      "supported": 2,
+      "unsupported": 3
+    },
+    "resume-009": {
+      "supported": 5
+    },
+    "resume-010": {
+      "supported": 5
+    }
+  },
+  "reviewRequiredAuditIDs": {
+    "unsupported": [
+      "raw-0bcfeea59eaeaa20",
+      "raw-2cec4cbe5cadabcd",
+      "raw-3181847fe7bb613c",
+      "raw-35f449ab00854cd4",
+      "raw-c9d3834cdc990810",
+      "raw-e4d3b1c0d6c5952a"
+    ]
+  },
+  "interpretation": "These separate model audits compare each raw proposal with its source resume. They do not measure job relevance or prove semantic correctness. A person must review each unsupported or unclear label and a random sample of supported labels."
+}

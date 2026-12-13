@@ -1,0 +1,116 @@
+{
+  "criteria": [
+    {
+      "criterionID": "C1",
+      "criterion": "Experience provisioning AWS infrastructure."
+    },
+    {
+      "criterionID": "C2",
+      "criterion": "Experience using Terraform or infrastructure as code to manage infrastructure."
+    },
+    {
+      "criterionID": "C3",
+      "criterion": "Experience building or operating CI/CD pipelines."
+    },
+    {
+      "criterionID": "C4",
+      "criterion": "Experience analyzing cloud costs and changing infrastructure to reduce them."
+    },
+    {
+      "criterionID": "C5",
+      "criterion": "Experience with monitoring or observability."
+    }
+  ],
+  "assessments": [
+    {
+      "candidateID": "profile-11c40b976f768409",
+      "coverage": [
+        {
+          "criterionID": "C1",
+          "status": "explicit",
+          "evidence": "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+        },
+        {
+          "criterionID": "C2",
+          "status": "explicit",
+          "evidence": "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+        },
+        {
+          "criterionID": "C3",
+          "status": "partial",
+          "evidence": "GitHub Actions"
+        },
+        {
+          "criterionID": "C4",
+          "status": "partial",
+          "evidence": "documented cost and security assumptions"
+        },
+        {
+          "criterionID": "C5",
+          "status": "not_stated",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "candidateID": "profile-450b4e54c7e15b22",
+      "coverage": [
+        {
+          "criterionID": "C1",
+          "status": "partial",
+          "evidence": "Hands-on experience with Linux, Docker, AWS"
+        },
+        {
+          "criterionID": "C2",
+          "status": "partial",
+          "evidence": "infrastructure as code"
+        },
+        {
+          "criterionID": "C3",
+          "status": "partial",
+          "evidence": "secure CI/CD practices"
+        },
+        {
+          "criterionID": "C4",
+          "status": "not_stated",
+          "evidence": ""
+        },
+        {
+          "criterionID": "C5",
+          "status": "partial",
+          "evidence": "monitoring"
+        }
+      ]
+    },
+    {
+      "candidateID": "profile-a06ddca70a743874",
+      "coverage": [
+        {
+          "criterionID": "C1",
+          "status": "partial",
+          "evidence": "Hands-on experience with Linux, Docker, AWS"
+        },
+        {
+          "criterionID": "C2",
+          "status": "partial",
+          "evidence": "infrastructure as code"
+        },
+        {
+          "criterionID": "C3",
+          "status": "partial",
+          "evidence": "secure CI/CD practices"
+        },
+        {
+          "criterionID": "C4",
+          "status": "not_stated",
+          "evidence": ""
+        },
+        {
+          "criterionID": "C5",
+          "status": "partial",
+          "evidence": "monitoring"
+        }
+      ]
+    }
+  ]
+}

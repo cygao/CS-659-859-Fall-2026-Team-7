@@ -127,6 +127,7 @@ The main demo should take 3–5 minutes. It should start with a master resume an
 - The team has not confirmed the app framework or local model. Do not present a framework as a settled choice.
 - Local model limits may affect how much resume and job text the app can process at once.
 - The app must handle missing input and model failures without losing user edits.
+- The course evaluation may use a separate AI evaluator to simulate keyword and qualification matching. Its scores are research judgments, not real ATS scores or hiring predictions.
 - UI implementation belongs to the assigned feature owners. Shared setup work must not create screens or choose a visual direction for them.
 - The team must confirm whether **Closed** means rejected, withdrawn, or both.
 - The team must confirm whether a tailored version is saved as text, a file, or both.
@@ -141,6 +142,10 @@ The main demo should take 3–5 minutes. It should start with a master resume an
 | Treat **Mark as applied** as tracking only. | The project does not include automatic application submission. | Review the form and board labels with a teammate who did not design them. |
 | Assume a local Mac desktop app for early requirements. | The proposal describes a local, Apple-powered app, but the stack is not settled. | Confirm the target platform and team setup before producing detailed visual mockups. |
 | Keep the shared data contract and SQLite schema independent of the UI framework. | This gives all feature owners one data shape while the team tests its platform choices. | Apply the schema to a new local database and validate the sample data. Then confirm the framework and model adapter with a team build and local-inference spike. |
+| Screen model revisions against the selected source line. Return the original when the screen fails. | A live model response added unsupported tools. The screen reduces changes that add or remove claims. It also blocks most useful rewrites and cannot prove factual support. | Run synthetic cases and inspect each output. Keep the verification cases separate from development. |
+| Keep prompt experiments separate from the production suggestion flow. | The ordered-token guard blocks supported paraphrases. Freeform profile proposals can also raise claim strength or combine facts from separate projects. | Test exact evidence selection by source-line ID. Validate each ID in code and keep the source role or project heading. Do not save model paraphrases without user review. |
+| Use a separate temporary workspace for demo data and resets. | A shared reset could erase real job and resume data. A separate workspace protects local data but does not persist as the active workspace after restart. | Switch between local and demo data, reset the demo workspace, and confirm that local data remains unchanged. |
+| Keep model experiments separate from the production suggestion flow. | The production claim guard is conservative. Evidence-ID selection can preserve exact source text, but source matching does not prove meaning. | Run a small pilot first. Record exact source checks separately from claim-guard results. Do not save experimental text as a resume without user review. |
 
 ## Team Ownership
 
@@ -166,8 +171,16 @@ Each owner should coordinate the shared job fields and status names before imple
 
 ## Current Status And Next Step
 
-**Status:** Product requirements and the stack-neutral data and agent-workflow foundation are in place. Six screen mockups are saved under `mockups/`. No frontend screens or runnable app have been created. The app stack remains open.
+**Status:** The checkpoint app has a SwiftUI job editor and board, a local JSON job store, and a resume review flow. The board has stage colors, icons, drag controls, and a Move to menu. A temporary demo workspace can load synthetic data or start empty. The SQLite migration is not connected. A live synthetic workflow passed with the Apple on-device model and an app restart. A later response added tools that the source line did not support. The user rejected it. A conservative screen returned the original text for six development cases and ten separate verification cases. It blocks most rewrites and does not prove factual support. Users must review all model output.
+
+**Evaluation status:** The full profile benchmark completed 50 Apple on-device generations at temperature 0.0 with no errors. The raw condition increased scores in 3 pairs, stayed the same in 47, and decreased in none. A separate source audit marked 44 proposals supported and 6 unsupported. The production claim guard blocked all 50, so the app-visible text did not change. See `evaluation/results/profile-benchmark-2026-12-12/STUDY-SUMMARY.md`.
+
+The evidence-ID highlight benchmark completed all 50 Apple on-device calls and 200 blinded ratings. All 50 pairs selected valid source IDs. Code kept the full resume and added exact source quotes near the profile. Against a length-matched control, selected text had more exact job-context terms in 31 pairs, fewer in 10, and the same in 9. The whole-resume evaluator scored the selected version above the original in 0 pairs, the same in 49, and below it in 1. Duplicate original scores agreed in all 50 pairs. The one score decrease came from weakly matched coursework highlights for a production-infrastructure role. This is a keyword-overlap and model-rating result, not a real ATS outcome. See `evaluation/results/evidence-id-benchmark-2026-12-13/RESULTS.md`.
+
+The first 50-call collection wrote all records but returned a test failure because the test still expected 10 pairs. I fixed the count assertion after the run. The saved 50 records contain no generation errors, and the independent variant builder checked all source IDs and insertions. The run preserves the hash of the test file that collected the data.
 
 **Mockups:** `applications-board-a.png` and `applications-board-b.png` show the Kanban view. `resume-customizer-a.png` and `resume-customizer-b.png` show resume review. `job-form-a.png` shows add mode, and `job-form-b.png` shows edit mode.
 
-**Next step:** Review the requirements, data contract, schema, and mockups with the team. Validate the SQLite migration and sample data. Confirm the platform and storage/model adapter after the build spike. Feature owners implement their own screens against the shared data contract.
+**Study synthesis:** `evaluation/results/STUDY-SYNTHESIS-2026-12.md` summarizes the pilots, full runs, evidence, limits, and six proposed follow-up studies. The current recommendation is to test reordering without duplication, then test source-grounded paraphrasing with human review. Keep exact-token overlap separate from ATS-style scores.
+
+**Next step:** Use the synthesis to agree on one follow-up question with the instructor. For a first test, reorder selected existing resume blocks without repeating them. Use a length-matched random reorder as the control. Measure score changes, criterion evidence, and context preservation. Check native card dragging and keyboard navigation on the checkpoint Mac. Revisit the platform and storage choices after the checkpoint.

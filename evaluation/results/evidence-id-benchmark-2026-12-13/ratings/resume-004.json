@@ -1,0 +1,372 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-27075bf375c34093",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree requirement and shows relevant coursework, internship experience, and full-stack work with TypeScript, React, and Node.js. It has no stated evidence for the listed real-time, AI/LLM, startup, or open-source preferences, and system-design evidence is limited.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages: TypeScript; frameworks and tools: React, Node.js, Express.",
+        "Software Engineering Intern: helped with a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: built React screens, Express endpoints, and PostgreSQL tables."
+      ],
+      "missingCriteria": [
+        "Explicit system design experience.",
+        "Real-time systems, WebSockets, or telephony experience.",
+        "AI/LLM platforms or prompt engineering.",
+        "Early-stage startup experience.",
+        "Open-source contributions."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a02d04c610695ba8",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree requirement and shows relevant coursework, internship experience, and full-stack work with TypeScript, React, and Node.js. It has no stated evidence for the listed real-time, AI/LLM, startup, or open-source preferences, and system-design evidence is limited.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages: TypeScript; frameworks and tools: React, Node.js, Express.",
+        "Software Engineering Intern: helped with a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: built React screens, Express endpoints, and PostgreSQL tables."
+      ],
+      "missingCriteria": [
+        "Explicit system design experience.",
+        "Real-time systems, WebSockets, or telephony experience.",
+        "AI/LLM platforms or prompt engineering.",
+        "Early-stage startup experience.",
+        "Open-source contributions."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-078dc7b560a2175c",
+      "matchScore": 2,
+      "matchReason": "The resume shows relevant computer science coursework and lists Python and SQL, with coursework and project exposure to databases. It does not state Excel use or Python work on large data volumes, and gives little direct evidence of interest in technology startups.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Database Systems.",
+        "Languages include Python and SQL; tools include PostgreSQL.",
+        "Campus Events Hub: created PostgreSQL tables for events, registrations, and organizer roles.",
+        "Profile: seeking a full-time software engineering job."
+      ],
+      "missingCriteria": [
+        "Excel data work.",
+        "Python scripting to manipulate large volumes of data.",
+        "Clear evidence of interest in technology startups.",
+        "Specific SQL query-writing experience."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-104c0c2ad4c25fe5",
+      "matchScore": 2,
+      "matchReason": "The resume shows relevant computer science coursework and lists Python and SQL, with coursework and project exposure to databases. It does not state Excel use or Python work on large data volumes, and gives little direct evidence of interest in technology startups.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Database Systems.",
+        "Languages include Python and SQL; tools include PostgreSQL.",
+        "Campus Events Hub: created PostgreSQL tables for events, registrations, and organizer roles.",
+        "Profile: seeking a full-time software engineering job."
+      ],
+      "missingCriteria": [
+        "Excel data work.",
+        "Python scripting to manipulate large volumes of data.",
+        "Clear evidence of interest in technology startups.",
+        "Specific SQL query-writing experience."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-5aa49c2d4a5dc5c6",
+      "matchScore": 1,
+      "matchReason": "The resume documents entry-level web development, but it does not show production infrastructure ownership or the cloud, Kubernetes, Terraform, CI/CD, observability, security, or operational experience required for this role.",
+      "evidenceSnippets": [
+        "Software Engineering Intern: helped with a React issue-tracking screen and fixed Node.js API bugs with a mentor.",
+        "Listed tools include Git and Jest; no infrastructure platform or operations tools are listed."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call.",
+        "AWS accounts, EKS or production Kubernetes upgrades.",
+        "Terraform, GitHub Actions, or ArgoCD.",
+        "Cloud cost analysis and optimization.",
+        "Observability, incident postmortems, or platform runbooks.",
+        "Cloud security controls or audit evidence."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-330d7bc315a7f6a6",
+      "matchScore": 4,
+      "matchReason": "The resume provides a relevant computer science degree, programming experience, and project work that supports collaboration, communication, and delivery. Its TypeScript/React and Python/JavaScript experience aligns with named technologies. It does not state clearance eligibility or direct customer-facing product ownership.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages include Python, JavaScript, and TypeScript; tools include React, PostgreSQL, and Git.",
+        "Campus Events Hub: worked on React screens and Express endpoints in a four-person team.",
+        "Wrote setup notes and API documentation; internship included fixing Node.js API bugs with a mentor."
+      ],
+      "missingCriteria": [
+        "Active US security clearance or stated eligibility and willingness to obtain one.",
+        "Direct evidence of independently owning a feature through release.",
+        "Direct work with customers or non-technical stakeholders.",
+        "Specific cloud infrastructure or storage-systems experience."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-147f6583a5811998",
+      "matchScore": 1,
+      "matchReason": "The resume documents entry-level web development, but it does not show production infrastructure ownership or the cloud, Kubernetes, Terraform, CI/CD, observability, security, or operational experience required for this role.",
+      "evidenceSnippets": [
+        "Software Engineering Intern: helped with a React issue-tracking screen and fixed Node.js API bugs with a mentor.",
+        "Listed tools include Git and Jest; no infrastructure platform or operations tools are listed."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call.",
+        "AWS accounts, EKS or production Kubernetes upgrades.",
+        "Terraform, GitHub Actions, or ArgoCD.",
+        "Cloud cost analysis and optimization.",
+        "Observability, incident postmortems, or platform runbooks.",
+        "Cloud security controls or audit evidence."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-abadc3e1e4d42de8",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree requirement and shows relevant coursework, internship experience, and full-stack work with TypeScript, React, and Node.js. It has no stated evidence for the listed real-time, AI/LLM, startup, or open-source preferences, and system-design evidence is limited.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages: TypeScript; frameworks and tools: React, Node.js, Express.",
+        "Software Engineering Intern: helped with a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: built React screens, Express endpoints, and PostgreSQL tables."
+      ],
+      "missingCriteria": [
+        "Explicit system design experience.",
+        "Real-time systems, WebSockets, or telephony experience.",
+        "AI/LLM platforms or prompt engineering.",
+        "Early-stage startup experience.",
+        "Open-source contributions."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-45a92b337f23dd6e",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree requirement and shows relevant coursework, internship experience, and full-stack work with TypeScript, React, and Node.js. It has no stated evidence for the listed real-time, AI/LLM, startup, or open-source preferences, and system-design evidence is limited.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages: TypeScript; frameworks and tools: React, Node.js, Express.",
+        "Software Engineering Intern: helped with a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: built React screens, Express endpoints, and PostgreSQL tables."
+      ],
+      "missingCriteria": [
+        "Explicit system design experience.",
+        "Real-time systems, WebSockets, or telephony experience.",
+        "AI/LLM platforms or prompt engineering.",
+        "Early-stage startup experience.",
+        "Open-source contributions."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-c8ac5cfd8ba847ce",
+      "matchScore": 4,
+      "matchReason": "The resume provides a relevant computer science degree, programming experience, and project work that supports collaboration, communication, and delivery. Its TypeScript/React and Python/JavaScript experience aligns with named technologies. It does not state clearance eligibility or direct customer-facing product ownership.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages include Python, JavaScript, and TypeScript; tools include React, PostgreSQL, and Git.",
+        "Campus Events Hub: worked on React screens and Express endpoints in a four-person team.",
+        "Wrote setup notes and API documentation; internship included fixing Node.js API bugs with a mentor."
+      ],
+      "missingCriteria": [
+        "Active US security clearance or stated eligibility and willingness to obtain one.",
+        "Direct evidence of independently owning a feature through release.",
+        "Direct work with customers or non-technical stakeholders.",
+        "Specific cloud infrastructure or storage-systems experience."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-65621fdced0fd9db",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant degree, a software engineering internship, full-stack project work, and iteration based on user feedback. It misses the stated graduation window (the degree is dated May 2026) and does not show large-scale data systems, scale, or LLM work.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, dated May 2026.",
+        "Software Engineering Intern: worked on a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: worked on React screens, Express endpoints, and PostgreSQL tables; 34 Jest tests are noted.",
+        "Study Group Finder: gathered feedback from six classmates and changed the sign-up flow."
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027.",
+        "Systems that process large volumes of data.",
+        "Track record of shipping features at scale.",
+        "Hands-on LLM, evaluation, or agentic-systems work.",
+        "Evidence of product/software engineering internship responsibilities beyond the brief listed tasks."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-7bd60842b78cb518",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant degree, a software engineering internship, full-stack project work, and iteration based on user feedback. It misses the stated graduation window (the degree is dated May 2026) and does not show large-scale data systems, scale, or LLM work.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, dated May 2026.",
+        "Software Engineering Intern: worked on a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: worked on React screens, Express endpoints, and PostgreSQL tables; 34 Jest tests are noted.",
+        "Study Group Finder: gathered feedback from six classmates and changed the sign-up flow."
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027.",
+        "Systems that process large volumes of data.",
+        "Track record of shipping features at scale.",
+        "Hands-on LLM, evaluation, or agentic-systems work.",
+        "Evidence of product/software engineering internship responsibilities beyond the brief listed tasks."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-595272230170603d",
+      "matchScore": 2,
+      "matchReason": "The resume shows relevant computer science coursework and lists Python and SQL, with coursework and project exposure to databases. It does not state Excel use or Python work on large data volumes, and gives little direct evidence of interest in technology startups.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Database Systems.",
+        "Languages include Python and SQL; tools include PostgreSQL.",
+        "Campus Events Hub: created PostgreSQL tables for events, registrations, and organizer roles.",
+        "Profile: seeking a full-time software engineering job."
+      ],
+      "missingCriteria": [
+        "Excel data work.",
+        "Python scripting to manipulate large volumes of data.",
+        "Clear evidence of interest in technology startups.",
+        "Specific SQL query-writing experience."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-84a2e680fe3a4e00",
+      "matchScore": 4,
+      "matchReason": "The resume provides a relevant computer science degree, programming experience, and project work that supports collaboration, communication, and delivery. Its TypeScript/React and Python/JavaScript experience aligns with named technologies. It does not state clearance eligibility or direct customer-facing product ownership.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages include Python, JavaScript, and TypeScript; tools include React, PostgreSQL, and Git.",
+        "Campus Events Hub: worked on React screens and Express endpoints in a four-person team.",
+        "Wrote setup notes and API documentation; internship included fixing Node.js API bugs with a mentor."
+      ],
+      "missingCriteria": [
+        "Active US security clearance or stated eligibility and willingness to obtain one.",
+        "Direct evidence of independently owning a feature through release.",
+        "Direct work with customers or non-technical stakeholders.",
+        "Specific cloud infrastructure or storage-systems experience."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-1b1fad3aeee5d72b",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant degree, a software engineering internship, full-stack project work, and iteration based on user feedback. It misses the stated graduation window (the degree is dated May 2026) and does not show large-scale data systems, scale, or LLM work.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, dated May 2026.",
+        "Software Engineering Intern: worked on a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: worked on React screens, Express endpoints, and PostgreSQL tables; 34 Jest tests are noted.",
+        "Study Group Finder: gathered feedback from six classmates and changed the sign-up flow."
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027.",
+        "Systems that process large volumes of data.",
+        "Track record of shipping features at scale.",
+        "Hands-on LLM, evaluation, or agentic-systems work.",
+        "Evidence of product/software engineering internship responsibilities beyond the brief listed tasks."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-1e93929f08ecf148",
+      "matchScore": 1,
+      "matchReason": "The resume documents entry-level web development, but it does not show production infrastructure ownership or the cloud, Kubernetes, Terraform, CI/CD, observability, security, or operational experience required for this role.",
+      "evidenceSnippets": [
+        "Software Engineering Intern: helped with a React issue-tracking screen and fixed Node.js API bugs with a mentor.",
+        "Listed tools include Git and Jest; no infrastructure platform or operations tools are listed."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call.",
+        "AWS accounts, EKS or production Kubernetes upgrades.",
+        "Terraform, GitHub Actions, or ArgoCD.",
+        "Cloud cost analysis and optimization.",
+        "Observability, incident postmortems, or platform runbooks.",
+        "Cloud security controls or audit evidence."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-49ab94e0d2080101",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant degree, a software engineering internship, full-stack project work, and iteration based on user feedback. It misses the stated graduation window (the degree is dated May 2026) and does not show large-scale data systems, scale, or LLM work.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, dated May 2026.",
+        "Software Engineering Intern: worked on a React screen and fixed Node.js API bugs.",
+        "Campus Events Hub: worked on React screens, Express endpoints, and PostgreSQL tables; 34 Jest tests are noted.",
+        "Study Group Finder: gathered feedback from six classmates and changed the sign-up flow."
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027.",
+        "Systems that process large volumes of data.",
+        "Track record of shipping features at scale.",
+        "Hands-on LLM, evaluation, or agentic-systems work.",
+        "Evidence of product/software engineering internship responsibilities beyond the brief listed tasks."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-f8a848ebc537b88d",
+      "matchScore": 2,
+      "matchReason": "The resume shows relevant computer science coursework and lists Python and SQL, with coursework and project exposure to databases. It does not state Excel use or Python work on large data volumes, and gives little direct evidence of interest in technology startups.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Database Systems.",
+        "Languages include Python and SQL; tools include PostgreSQL.",
+        "Campus Events Hub: created PostgreSQL tables for events, registrations, and organizer roles.",
+        "Profile: seeking a full-time software engineering job."
+      ],
+      "missingCriteria": [
+        "Excel data work.",
+        "Python scripting to manipulate large volumes of data.",
+        "Clear evidence of interest in technology startups.",
+        "Specific SQL query-writing experience."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-e509da76ef1e27ab",
+      "matchScore": 1,
+      "matchReason": "The resume documents entry-level web development, but it does not show production infrastructure ownership or the cloud, Kubernetes, Terraform, CI/CD, observability, security, or operational experience required for this role.",
+      "evidenceSnippets": [
+        "Software Engineering Intern: helped with a React issue-tracking screen and fixed Node.js API bugs with a mentor.",
+        "Listed tools include Git and Jest; no infrastructure platform or operations tools are listed."
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call.",
+        "AWS accounts, EKS or production Kubernetes upgrades.",
+        "Terraform, GitHub Actions, or ArgoCD.",
+        "Cloud cost analysis and optimization.",
+        "Observability, incident postmortems, or platform runbooks.",
+        "Cloud security controls or audit evidence."
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ae8444124965d718",
+      "matchScore": 4,
+      "matchReason": "The resume provides a relevant computer science degree, programming experience, and project work that supports collaboration, communication, and delivery. Its TypeScript/React and Python/JavaScript experience aligns with named technologies. It does not state clearance eligibility or direct customer-facing product ownership.",
+      "evidenceSnippets": [
+        "B.S. Computer Science; coursework includes Data Structures.",
+        "Languages include Python, JavaScript, and TypeScript; tools include React, PostgreSQL, and Git.",
+        "Campus Events Hub: worked on React screens and Express endpoints in a four-person team.",
+        "Wrote setup notes and API documentation; internship included fixing Node.js API bugs with a mentor."
+      ],
+      "missingCriteria": [
+        "Active US security clearance or stated eligibility and willingness to obtain one.",
+        "Direct evidence of independently owning a feature through release.",
+        "Direct work with customers or non-technical stakeholders.",
+        "Specific cloud infrastructure or storage-systems experience."
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-a26bf0163d617bf7",
+      "matchScore": 4,
+      "matchReason": "Explicitly meets the degree, software-building experience, and TypeScript/React/Node.js requirements. Shows system design and relevant full-stack work, with some real-time experience; several preferred qualifications and data-structure/algorithm fundamentals are not stated.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "role-based study-group platform with real-time task updates",
+        "Practices: REST APIs, unit testing, CI/CD, Agile, system design"
+      ],
+      "missingCriteria": [
+        "Data structures and algorithms fundamentals are not explicitly stated.",
+        "No explicit AI/LLM or prompt engineering experience.",
+        "No explicit early-stage startup or open-source experience.",
+        "No explicit WebSockets or telephony experience.",
+        "Fast-moving, high-ownership work is not directly described."
+      ],
+      "parsingConcerns": [
+        "Contact header has an unmatched opening parenthesis and repeated profile placeholders, which may affect extraction of contact details."
+      ]
+    },
+    {
+      "candidateID": "cand-f149eb64c23d4130",
+      "matchScore": 4,
+      "matchReason": "Explicitly meets the degree, software-building experience, and TypeScript/React/Node.js requirements. Shows system design and relevant full-stack work, with some real-time experience; several preferred qualifications and data-structure/algorithm fundamentals are not stated.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "role-based study-group platform with real-time task updates",
+        "Practices: REST APIs, unit testing, CI/CD, Agile, system design"
+      ],
+      "missingCriteria": [
+        "Data structures and algorithms fundamentals are not explicitly stated.",
+        "No explicit AI/LLM or prompt engineering experience.",
+        "No explicit early-stage startup or open-source experience.",
+        "No explicit WebSockets or telephony experience.",
+        "Fast-moving, high-ownership work is not directly described."
+      ],
+      "parsingConcerns": [
+        "Contact header has an unmatched opening parenthesis and repeated profile placeholders, which may affect extraction of contact details."
+      ]
+    },
+    {
+      "candidateID": "cand-200c53f20722843f",
+      "matchScore": 4,
+      "matchReason": "Explicitly meets the degree, software-building experience, and TypeScript/React/Node.js requirements. Shows system design and relevant full-stack work, with some real-time experience; several preferred qualifications and data-structure/algorithm fundamentals are not stated.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "role-based study-group platform with real-time task updates",
+        "Practices: REST APIs, unit testing, CI/CD, Agile, system design"
+      ],
+      "missingCriteria": [
+        "Data structures and algorithms fundamentals are not explicitly stated.",
+        "No explicit AI/LLM or prompt engineering experience.",
+        "No explicit early-stage startup or open-source experience.",
+        "No explicit WebSockets or telephony experience.",
+        "Fast-moving, high-ownership work is not directly described."
+      ],
+      "parsingConcerns": [
+        "The summary begins with a project title and description instead of summary text, which may impair section parsing.",
+        "Contact header has an unmatched opening parenthesis and repeated profile placeholders, which may affect extraction of contact details."
+      ]
+    },
+    {
+      "candidateID": "cand-93e7e40442a9c2de",
+      "matchScore": 4,
+      "matchReason": "Explicitly meets the degree, software-building experience, and TypeScript/React/Node.js requirements. Shows system design and relevant full-stack work, with some real-time experience; several preferred qualifications and data-structure/algorithm fundamentals are not stated.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "role-based study-group platform with real-time task updates",
+        "Practices: REST APIs, unit testing, CI/CD, Agile, system design"
+      ],
+      "missingCriteria": [
+        "Data structures and algorithms fundamentals are not explicitly stated.",
+        "No explicit AI/LLM or prompt engineering experience.",
+        "No explicit early-stage startup or open-source experience.",
+        "No explicit WebSockets or telephony experience.",
+        "Fast-moving, high-ownership work is not directly described."
+      ],
+      "parsingConcerns": [
+        "The summary begins with a project title and description instead of summary text, which may impair section parsing.",
+        "Contact header has an unmatched opening parenthesis and repeated profile placeholders, which may affect extraction of contact details."
+      ]
+    }
+  ]
+}

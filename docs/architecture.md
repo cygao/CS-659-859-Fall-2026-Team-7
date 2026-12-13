@@ -1,6 +1,6 @@
 # Architecture
 
-The project has a local app, local persistence, and a replaceable resume tailoring service. The framework is not selected. Keep these boundaries when the team selects a platform.
+The checkpoint uses a SwiftUI Swift package with local JSON stores. These are provisional choices for the two-day checkpoint. The SQLite migration is not connected to the app. Keep persistence and resume tailoring behind service boundaries.
 
 ## Components
 
@@ -9,8 +9,8 @@ The project has a local app, local persistence, and a replaceable resume tailori
 | Features | Collect user input and show application data and suggestions |
 | Application repository | Save, load, update, and delete local records |
 | Tailoring service | Return structured suggestions for a resume and a job |
-| SQLite storage | Persist application, resume, suggestion, and tailored resume records |
-| Local model adapter | Call an approved on-device model through the tailoring service |
+| Local JSON storage | Persist jobs, the master resume, suggestions, and tailored versions for the checkpoint |
+| Apple model adapter | Offer on-device suggestions when Apple Intelligence is available |
 
 The feature layer must not issue SQL or call a model directly. The repository must not format screens. The model adapter must not save accepted content.
 
@@ -34,31 +34,32 @@ ResumeTailoringService
   suggest(resume: Resume, job: JobApplication) -> [ResumeSuggestion]
 ```
 
-Use a deterministic mock tailoring service while the app UI and persistence work proceeds. The mock must return fixed, synthetic suggestions. It must not claim that a language model produced them.
+The app offers an explicitly labeled deterministic mock. It returns formatting suggestions and does not call a language model.
 
-Put the real local model behind the same tailoring service. The feature layer must work with either service. Do not add an external model service to the MVP.
+The optional Apple model path requires macOS 26 or newer and Apple Intelligence availability. The app must show when the model is unavailable. It must not switch to the mock without the user's choice. Do not add a remote model service.
 
 ## Persistence
 
-Use SQLite with ordered schema migrations. For an approved schema change, add a new numbered migration after a migration has been shared. Never revise a migration after it is used. Store date-time values in UTC ISO 8601 form.
+The checkpoint app uses atomic local JSON writes. The SQLite schema in `migrations/` is a future option and is not connected. The team must choose the persistence adapter after the checkpoint.
 
-Enable SQLite foreign keys when a connection opens. A job delete must also remove its suggestions, tailored resumes, and accepted-suggestion links. A job delete must not remove the master resume.
+Jobs use the shared `JobApplication` record across the editor and board. The app must reject blank company, role, or description values and must reject stale edits.
 
-Each suggestion and tailored resume stores the exact source resume text and its update time. These source fields cannot change after record creation. The snapshots keep the source clear when the user edits the master resume later. SQLite links each accepted suggestion to a tailored resume through a join table. Composite foreign keys require the same job and source revision. A trigger requires matching source text and an accepted decision.
+Each suggestion and tailored resume stores the exact source resume text and its update time. The snapshot keeps the source clear when the user edits the master resume later. The user must accept each change before the app saves a tailored version.
 
 An interchange importer must check that each accepted suggestion ID exists, has decision `Accepted`, and belongs to the same job as the tailored resume.
 
-`migrations/001_initial.sql` defines the first schema. `schemas/application-data.schema.json` defines the JSON interchange contract. Keep both aligned with `docs/application-model.md`.
+`migrations/001_initial.sql` defines a proposed schema. `schemas/application-data.schema.json` defines JSON interchange. Neither file is the live app store.
 
 ## Local data and privacy
 
 Keep user data on the user's computer. Do not log resume or job description text. Use synthetic data in tests, screenshots, and demos. Do not add cloud sync, accounts, or remote storage without a new team decision.
 
-## Open implementation choices
+## Validation still required
 
-- App framework and minimum operating system
-- SQLite library or platform API
-- Local model provider and hardware requirements
-- How the app imports the master resume
-- Whether tailored text later gains file export
-- Meaning and required fields for `Closed`
+- Launch the app with `./scripts/run-fieldnote-macos.sh` on a clean Mac.
+- Add, edit, and move a job. Restart the app and confirm the job remains.
+- Save the master resume, accept and reject suggestions, and save a tailored version.
+- Confirm that the master resume remains unchanged.
+- Test the Apple model on a compatible Mac. Its behavior has not been verified.
+- Decide if the team will keep JSON storage or connect the SQLite schema.
+- Decide how to define `Closed` and whether to add file export.

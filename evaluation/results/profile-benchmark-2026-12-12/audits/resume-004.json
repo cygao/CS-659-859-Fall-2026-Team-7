@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-b81bceb39a46f12e",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-4da5c55359e67316",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-8ec4ec9697421163",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-f5ca3c1fa0eeaa0d",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-b9f2180d6b5773b3",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    }
+  ]
+}

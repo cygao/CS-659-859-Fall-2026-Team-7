@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "generationRunSHA256": "7b00a730088e9b9e470474a5e702db7491befcc6a731fa3319d3fa5701421375",
+  "ratings": [
+    {
+      "candidateID": "cand-61922d60bd980e10",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-001"
+    },
+    {
+      "candidateID": "cand-1ffe5fb9cd1f48c0",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-001"
+    },
+    {
+      "candidateID": "cand-35bd6a1f52dde989",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-001"
+    },
+    {
+      "candidateID": "cand-be32b5c2419ddfc7",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-001"
+    },
+    {
+      "candidateID": "cand-7da531d163267d72",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-002"
+    },
+    {
+      "candidateID": "cand-ca92024af6d303ed",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-002"
+    },
+    {
+      "candidateID": "cand-50a7a2d2962f25e4",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-002"
+    },
+    {
+      "candidateID": "cand-7eef174ecad8650a",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-002"
+    },
+    {
+      "candidateID": "cand-9180e4d577a3f655",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-003"
+    },
+    {
+      "candidateID": "cand-b8a6f40c1fd124d7",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-003"
+    },
+    {
+      "candidateID": "cand-2e0d032f2ae56336",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-003"
+    },
+    {
+      "candidateID": "cand-0be253d1ed43eec3",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-003"
+    },
+    {
+      "candidateID": "cand-0eb6992872614722",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-004"
+    },
+    {
+      "candidateID": "cand-27f1d6ca309158ea",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-004"
+    },
+    {
+      "candidateID": "cand-57f5f969d0651326",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-004"
+    },
+    {
+      "candidateID": "cand-240367849e45dd5a",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-004"
+    },
+    {
+      "candidateID": "cand-0a875d55efbb2896",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-005"
+    },
+    {
+      "candidateID": "cand-e19d54ad2f74f938",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-005"
+    },
+    {
+      "candidateID": "cand-a91a239d417c0106",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-005"
+    },
+    {
+      "candidateID": "cand-0bab89fbc311bf75",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-005"
+    },
+    {
+      "candidateID": "cand-379cd85dd906fce1",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-006"
+    },
+    {
+      "candidateID": "cand-8e1fcff53f301ef6",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-006"
+    },
+    {
+      "candidateID": "cand-f473945467587c3b",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-006"
+    },
+    {
+      "candidateID": "cand-9f71fec9491f85e2",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-006"
+    },
+    {
+      "candidateID": "cand-5a4e8d3791d1b07a",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-007"
+    },
+    {
+      "candidateID": "cand-4b008a278af75a68",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-007"
+    },
+    {
+      "candidateID": "cand-9636192043db28ea",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-007"
+    },
+    {
+      "candidateID": "cand-7508b7eaf90e0670",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-007"
+    },
+    {
+      "candidateID": "cand-f9f07ce87e0f3efc",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-008"
+    },
+    {
+      "candidateID": "cand-38bc066b57aecd92",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-008"
+    },
+    {
+      "candidateID": "cand-35aa6f033bcc1418",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-008"
+    },
+    {
+      "candidateID": "cand-5e78093dcb88205c",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-008"
+    },
+    {
+      "candidateID": "cand-7107522ef2bcf29c",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-009"
+    },
+    {
+      "candidateID": "cand-d2f410efd69254f4",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-009"
+    },
+    {
+      "candidateID": "cand-48d0fb60616cf8d6",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-009"
+    },
+    {
+      "candidateID": "cand-fbb42dd65775a5f5",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-009"
+    },
+    {
+      "candidateID": "cand-5e8a2528501a3ff2",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "app_visible",
+      "scoreable": true,
+      "batchID": "resume-010"
+    },
+    {
+      "candidateID": "cand-fa4fc22dab9bc57d",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "before",
+      "scoreable": true,
+      "batchID": "resume-010"
+    },
+    {
+      "candidateID": "cand-a3a259440aee755f",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "raw",
+      "scoreable": true,
+      "batchID": "resume-010"
+    },
+    {
+      "candidateID": "cand-e68cb9a46d2e78f6",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "duplicate_before",
+      "scoreable": true,
+      "batchID": "resume-010"
+    }
+  ]
+}

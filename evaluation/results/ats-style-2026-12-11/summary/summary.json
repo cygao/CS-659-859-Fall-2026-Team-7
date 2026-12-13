@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatorRun": "evaluation/results/ats-style-2026-12-11/generation-run.json",
+  "ratingsFile": "evaluation/results/ats-style-2026-12-11/combined-ratings.json",
+  "rawAuditRatingsFile": "evaluation/results/ats-style-2026-12-11/combined-raw-audits.json",
+  "counts": {
+    "pairs": 50,
+    "unchangedFinalText": 48,
+    "guardBlocked": 29,
+    "generationErrors": 0,
+    "finalResumeFactualSupport": {
+      "before": {
+        "supported": 50
+      },
+      "after": {
+        "supported": 50
+      }
+    },
+    "rawProposalFactualSupport": {
+      "overall": {
+        "supported": 40,
+        "unsupported": 10
+      },
+      "byGuardOutcome": {
+        "blocked": {
+          "supported": 19,
+          "unsupported": 10
+        },
+        "passed": {
+          "supported": 21
+        }
+      },
+      "generationErrorsNotAudited": 0
+    }
+  },
+  "matrixNotes": "Scores are ordinal ATS-simulation ratings. Delta is after minus before; blank cells mean a generation error prevented scoring. Final-resume factual support is derived from the independent raw-proposal audit and guard outcome. The ATS evaluator received the source only as the baseline candidate, with no separate source copy or factuality labels."
+}

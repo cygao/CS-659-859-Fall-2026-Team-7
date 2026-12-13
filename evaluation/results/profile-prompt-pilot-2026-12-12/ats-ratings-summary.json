@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "study": "profile_tailoring_prompt_pilot",
+  "generationRunSHA256": "96425f0c1b989784a688e3e0496fc801b84b9498983c8babba9387a8b7358e8f",
+  "evaluatorPrompt": "embedded in ats-packets/*.json",
+  "evaluatorModel": "gpt-6-luna",
+  "evaluatorDesign": "One fresh evaluator per resume. Each evaluator scored three blinded whole resumes for the same role, in randomized order. Evaluators did not see conditions, evidence quotes, or rationales.",
+  "ratings": [
+    {
+      "candidateID": "candidate-78d86d2d5893c449",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "before",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_01",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-baf6813d2468aaad",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "temperature_0_2",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_01",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-baf010e71a9468cc",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "temperature_0_0",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_01",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-770d2b58405ed182",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "before",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_02",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-7bf98b4028cd1fe7",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "temperature_0_2",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_02",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-9a12a67545d662ba",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "temperature_0_0",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_02",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-1e4883481f526d51",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "before",
+      "matchScore": 2,
+      "evaluatorTask": "profile_pilot_judge_03",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-6f2d3e58122969ea",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "temperature_0_2",
+      "matchScore": 2,
+      "evaluatorTask": "profile_pilot_judge_03",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-abd9ca588d8a7781",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "temperature_0_0",
+      "matchScore": 2,
+      "evaluatorTask": "profile_pilot_judge_03",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-fff3ee6df138fa94",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "before",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_07",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-8d82d4b8c7537fde",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "temperature_0_2",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_07",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-f8bae487433b40b2",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "temperature_0_0",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_07",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-64ef6f9a144149f6",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "before",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_05",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-cdecb25b21934599",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "temperature_0_2",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_05",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-02c1260814a52136",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "temperature_0_0",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_05",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-aa029cc01d7947f7",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "before",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_06",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-1056ecde08a8e5be",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "temperature_0_2",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_06",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-f06b361b9acb74e4",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "temperature_0_0",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_06",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-eb7cba9847af7838",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "before",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_08",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-1947a63c19a8a5cd",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "temperature_0_2",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_08",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-4e9c42172dbdf97b",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "temperature_0_0",
+      "matchScore": 3,
+      "evaluatorTask": "profile_pilot_judge_08",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-795f6bb50d6c16c0",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "before",
+      "matchScore": 2,
+      "evaluatorTask": "profile_pilot_judge_11",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-cfd5e45315a03bbf",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "temperature_0_2",
+      "matchScore": 2,
+      "evaluatorTask": "profile_pilot_judge_11",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-fa390a77e1f7b9df",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "temperature_0_0",
+      "matchScore": 2,
+      "evaluatorTask": "profile_pilot_judge_11",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-681ed129d0ad1eea",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "before",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_09",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-116af092300e971d",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "temperature_0_2",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_09",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-391cd8da21b1d5a4",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "temperature_0_0",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_09",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-4c86e62b77054a98",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "before",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_10",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-f97386625dfcaf31",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "temperature_0_2",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_10",
+      "evaluatorModel": "gpt-6-luna"
+    },
+    {
+      "candidateID": "candidate-c7b4cf9601e0c872",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "temperature_0_0",
+      "matchScore": 4,
+      "evaluatorTask": "profile_pilot_judge_10",
+      "evaluatorModel": "gpt-6-luna"
+    }
+  ],
+  "matrices": {
+    "before": {
+      "resume-001": 4,
+      "resume-002": 4,
+      "resume-003": 2,
+      "resume-004": 3,
+      "resume-005": 3,
+      "resume-006": 3,
+      "resume-007": 3,
+      "resume-008": 2,
+      "resume-009": 4,
+      "resume-010": 4
+    },
+    "temperature_0_2": {
+      "resume-001": 4,
+      "resume-002": 4,
+      "resume-003": 2,
+      "resume-004": 3,
+      "resume-005": 3,
+      "resume-006": 3,
+      "resume-007": 3,
+      "resume-008": 2,
+      "resume-009": 4,
+      "resume-010": 4
+    },
+    "temperature_0_0": {
+      "resume-001": 4,
+      "resume-002": 4,
+      "resume-003": 2,
+      "resume-004": 3,
+      "resume-005": 3,
+      "resume-006": 3,
+      "resume-007": 3,
+      "resume-008": 2,
+      "resume-009": 4,
+      "resume-010": 4
+    }
+  },
+  "deltas": {
+    "temperature_0_2": {
+      "resume-001": 0,
+      "resume-002": 0,
+      "resume-003": 0,
+      "resume-004": 0,
+      "resume-005": 0,
+      "resume-006": 0,
+      "resume-007": 0,
+      "resume-008": 0,
+      "resume-009": 0,
+      "resume-010": 0
+    },
+    "temperature_0_0": {
+      "resume-001": 0,
+      "resume-002": 0,
+      "resume-003": 0,
+      "resume-004": 0,
+      "resume-005": 0,
+      "resume-006": 0,
+      "resume-007": 0,
+      "resume-008": 0,
+      "resume-009": 0,
+      "resume-010": 0
+    }
+  },
+  "countsByCondition": {
+    "temperature_0_2": {
+      "increased": 0,
+      "unchanged": 10,
+      "decreased": 0
+    },
+    "temperature_0_0": {
+      "increased": 0,
+      "unchanged": 10,
+      "decreased": 0
+    }
+  },
+  "limitations": [
+    "Ten selected resume-job pairs; not a random sample of the 50 pairs.",
+    "Scores are ordinal model judgments from one evaluator per resume.",
+    "All three variants retained the same resume body outside the profile; other evidence may dominate the score.",
+    "This is a simulated ATS-style rating, not a commercial ATS result."
+  ]
+}

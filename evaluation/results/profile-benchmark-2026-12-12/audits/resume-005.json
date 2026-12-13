@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-8fcc7e0b458f6fe5",
+      "factualSupport": "supported",
+      "factualEvidence": "The profile says the candidate worked on data and backend projects. The source lists Transit Delay Explorer and Library Checkout Simulator as projects.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-9ed0e25a8f1745ed",
+      "factualSupport": "supported",
+      "factualEvidence": "The source lists SQL and pandas among the candidate's skills and describes PostgreSQL work and pandas use in the Transit Delay Explorer. It also says the candidate helped with weekly practice sessions for descriptive statistics and reading charts.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-cfa06a32d0a68627",
+      "factualSupport": "supported",
+      "factualEvidence": "The Transit Delay Explorer entry says the candidate did PostgreSQL queries for route summaries and put aggregated results in FastAPI endpoints.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-6af3470a95536954",
+      "factualSupport": "supported",
+      "factualEvidence": "The Transit Delay Explorer entry says the candidate did PostgreSQL queries for route summaries and put aggregated results in FastAPI endpoints. 'Assisted with' does not strengthen the stated level of ownership.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a5163a78d0deec14",
+      "factualSupport": "supported",
+      "factualEvidence": "The Statistics Course Assistant entry says the candidate helped with weekly practice sessions for descriptive statistics and reading charts.",
+      "unsupportedClaims": []
+    }
+  ]
+}

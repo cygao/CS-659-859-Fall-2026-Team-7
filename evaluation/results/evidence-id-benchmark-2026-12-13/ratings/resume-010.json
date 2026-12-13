@@ -1,0 +1,388 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-9fdd491c35bc829d",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science degree, data structures coursework, internship and project software work, and Java, JavaScript, and React fundamentals; it lacks evidence for several preferred technologies and deeper systems experience.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface."
+      ],
+      "missingCriteria": [
+        "Algorithms and system design evidence",
+        "TypeScript and Node.js experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platform or prompt engineering experience",
+        "Startup or open-source experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-5235c70dc949821b",
+      "matchScore": 1,
+      "matchReason": "The resume shows software coursework, API work, tests, and basic Docker familiarity, but it gives no evidence for the core production cloud platform requirements.",
+      "evidenceSnippets": [
+        "Tools: FastAPI, PostgreSQL, pytest, React fundamentals, Git, Docker fundamentals",
+        "Added pytest cases for input validation and discussed code-review feedback with a mentor.",
+        "Built PostgreSQL queries and documented the API"
+      ],
+      "missingCriteria": [
+        "AWS account and cost management",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipelines and GitOps",
+        "Production observability, on-call, and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Platform runbooks, postmortems, or design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-252d828428269b18",
+      "matchScore": 1,
+      "matchReason": "The resume shows software coursework, API work, tests, and basic Docker familiarity, but it gives no evidence for the core production cloud platform requirements.",
+      "evidenceSnippets": [
+        "Tools: FastAPI, PostgreSQL, pytest, React fundamentals, Git, Docker fundamentals",
+        "Added pytest cases for input validation and discussed code-review feedback with a mentor.",
+        "Built PostgreSQL queries and documented the API"
+      ],
+      "missingCriteria": [
+        "AWS account and cost management",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipelines and GitOps",
+        "Production observability, on-call, and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Platform runbooks, postmortems, or design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-f0d2493ae0382b1a",
+      "matchScore": 1,
+      "matchReason": "The resume shows software coursework, API work, tests, and basic Docker familiarity, but it gives no evidence for the core production cloud platform requirements.",
+      "evidenceSnippets": [
+        "Tools: FastAPI, PostgreSQL, pytest, React fundamentals, Git, Docker fundamentals",
+        "Added pytest cases for input validation and discussed code-review feedback with a mentor.",
+        "Built PostgreSQL queries and documented the API"
+      ],
+      "missingCriteria": [
+        "AWS account and cost management",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipelines and GitOps",
+        "Production observability, on-call, and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Platform runbooks, postmortems, or design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-dc6d17fb739d8879",
+      "matchScore": 2,
+      "matchReason": "The resume has a software internship, a small API and React project, and Python/React experience, but the listed May 2026 graduation date is outside the stated window and there is no evidence of scale or LLM work.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface.",
+        "Languages: Java, Python, JavaScript, SQL"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration and shipping at scale",
+        "Systems that process large volumes of data",
+        "TypeScript or MongoDB experience",
+        "Hands-on LLM, evaluation, or agentic systems work",
+        "Open-source contributions or shipped side-project portfolio"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ce6305a01cc0034f",
+      "matchScore": 1,
+      "matchReason": "The resume shows software coursework, API work, tests, and basic Docker familiarity, but it gives no evidence for the core production cloud platform requirements.",
+      "evidenceSnippets": [
+        "Tools: FastAPI, PostgreSQL, pytest, React fundamentals, Git, Docker fundamentals",
+        "Added pytest cases for input validation and discussed code-review feedback with a mentor.",
+        "Built PostgreSQL queries and documented the API"
+      ],
+      "missingCriteria": [
+        "AWS account and cost management",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipelines and GitOps",
+        "Production observability, on-call, and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Platform runbooks, postmortems, or design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-898f7a1c738f802f",
+      "matchScore": 2,
+      "matchReason": "The resume has a software internship, a small API and React project, and Python/React experience, but the listed May 2026 graduation date is outside the stated window and there is no evidence of scale or LLM work.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface.",
+        "Languages: Java, Python, JavaScript, SQL"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration and shipping at scale",
+        "Systems that process large volumes of data",
+        "TypeScript or MongoDB experience",
+        "Hands-on LLM, evaluation, or agentic systems work",
+        "Open-source contributions or shipped side-project portfolio"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-74fc2e6e4e780ba8",
+      "matchScore": 2,
+      "matchReason": "The resume has a software internship, a small API and React project, and Python/React experience, but the listed May 2026 graduation date is outside the stated window and there is no evidence of scale or LLM work.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface.",
+        "Languages: Java, Python, JavaScript, SQL"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration and shipping at scale",
+        "Systems that process large volumes of data",
+        "TypeScript or MongoDB experience",
+        "Hands-on LLM, evaluation, or agentic systems work",
+        "Open-source contributions or shipped side-project portfolio"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-1d188569d7aa4415",
+      "matchScore": 3,
+      "matchReason": "The resume provides relevant computer science and machine-learning coursework, Python API experience, and SQL query work, but it does not show Excel use or handling large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Built PostgreSQL queries and documented the API",
+        "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-7624a58f7f15145d",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science background, data structures and database coursework, several programming languages, API and database work, and collaboration with staff and classmates; ownership and end-to-end delivery evidence is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Languages: Java, Python, JavaScript, SQL",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Joined staff interviews to understand search problems; recorded requirements for the team."
+      ],
+      "missingCriteria": [
+        "End-to-end product ownership and shipped release evidence",
+        "Cloud infrastructure beyond Docker fundamentals",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of independent decision-making and delivery under obstacles"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-54fed3335468dfdf",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science background, data structures and database coursework, several programming languages, API and database work, and collaboration with staff and classmates; ownership and end-to-end delivery evidence is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Languages: Java, Python, JavaScript, SQL",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Joined staff interviews to understand search problems; recorded requirements for the team."
+      ],
+      "missingCriteria": [
+        "End-to-end product ownership and shipped release evidence",
+        "Cloud infrastructure beyond Docker fundamentals",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of independent decision-making and delivery under obstacles"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-562de23a4807b44a",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science degree, data structures coursework, internship and project software work, and Java, JavaScript, and React fundamentals; it lacks evidence for several preferred technologies and deeper systems experience.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface."
+      ],
+      "missingCriteria": [
+        "Algorithms and system design evidence",
+        "TypeScript and Node.js experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platform or prompt engineering experience",
+        "Startup or open-source experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ea1723a64548318c",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science background, data structures and database coursework, several programming languages, API and database work, and collaboration with staff and classmates; ownership and end-to-end delivery evidence is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Languages: Java, Python, JavaScript, SQL",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Joined staff interviews to understand search problems; recorded requirements for the team."
+      ],
+      "missingCriteria": [
+        "End-to-end product ownership and shipped release evidence",
+        "Cloud infrastructure beyond Docker fundamentals",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of independent decision-making and delivery under obstacles"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-6c0ae95f2ae3f6ca",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science degree, data structures coursework, internship and project software work, and Java, JavaScript, and React fundamentals; it lacks evidence for several preferred technologies and deeper systems experience.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface."
+      ],
+      "missingCriteria": [
+        "Algorithms and system design evidence",
+        "TypeScript and Node.js experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platform or prompt engineering experience",
+        "Startup or open-source experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-75ea4f81ec4f395e",
+      "matchScore": 3,
+      "matchReason": "The resume provides relevant computer science and machine-learning coursework, Python API experience, and SQL query work, but it does not show Excel use or handling large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Built PostgreSQL queries and documented the API",
+        "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-2bb44c313918c6cc",
+      "matchScore": 2,
+      "matchReason": "The resume has a software internship, a small API and React project, and Python/React experience, but the listed May 2026 graduation date is outside the stated window and there is no evidence of scale or LLM work.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface.",
+        "Languages: Java, Python, JavaScript, SQL"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration and shipping at scale",
+        "Systems that process large volumes of data",
+        "TypeScript or MongoDB experience",
+        "Hands-on LLM, evaluation, or agentic systems work",
+        "Open-source contributions or shipped side-project portfolio"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-31ab0c6364abad2c",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science degree, data structures coursework, internship and project software work, and Java, JavaScript, and React fundamentals; it lacks evidence for several preferred technologies and deeper systems experience.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Worked with three classmates on a small search application with a Python API and React interface."
+      ],
+      "missingCriteria": [
+        "Algorithms and system design evidence",
+        "TypeScript and Node.js experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platform or prompt engineering experience",
+        "Startup or open-source experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-0196320283ba2364",
+      "matchScore": 3,
+      "matchReason": "The resume provides relevant computer science and machine-learning coursework, Python API experience, and SQL query work, but it does not show Excel use or handling large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Built PostgreSQL queries and documented the API",
+        "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fc54d82bad3aac45",
+      "matchScore": 3,
+      "matchReason": "The resume provides relevant computer science and machine-learning coursework, Python API experience, and SQL query work, but it does not show Excel use or handling large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Built PostgreSQL queries and documented the API",
+        "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-48b6b441450abd5f",
+      "matchScore": 3,
+      "matchReason": "The resume shows a computer science background, data structures and database coursework, several programming languages, API and database work, and collaboration with staff and classmates; ownership and end-to-end delivery evidence is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science, Peninsula Valley University (fictional) | May 2026",
+        "Coursework: Data Structures, Software Engineering, Databases, Applied Machine Learning",
+        "Languages: Java, Python, JavaScript, SQL",
+        "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+        "Joined staff interviews to understand search problems; recorded requirements for the team."
+      ],
+      "missingCriteria": [
+        "End-to-end product ownership and shipped release evidence",
+        "Cloud infrastructure beyond Docker fundamentals",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of independent decision-making and delivery under obstacles"
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

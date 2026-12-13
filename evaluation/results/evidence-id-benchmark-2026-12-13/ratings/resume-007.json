@@ -1,0 +1,392 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-e5822f9adf1bdc2c",
+      "matchScore": 2,
+      "matchReason": "The resume shows a relevant computer science degree, database coursework, and Python, SQL, and SQLite, but it does not show Excel use or Python work on large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Excel data work",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit SQL queries or database work",
+        "Stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-5e4f243ab5c6c707",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree and experience criteria and names the requested TypeScript, React, and Node.js stack. Its project includes a database-backed web app and API endpoints; evidence for system design depth, high ownership, and the preferred extras is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Explicit algorithms and system design experience",
+        "Evidence of high ownership in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-c45c12a518d78bc5",
+      "matchScore": 3,
+      "matchReason": "The resume has a computer science degree, data structures and database coursework, relevant programming languages, and evidence of collaborative web development and internship work. It does not show cloud infrastructure, storage systems beyond SQLite, security clearance eligibility, or ownership through product delivery.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+      ],
+      "missingCriteria": [
+        "Cloud infrastructure experience",
+        "Broader storage systems experience",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of owning work through shipping and delivery"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-565c4fc24bff3987",
+      "matchScore": 1,
+      "matchReason": "The resume has general software coursework and a small web internship, with no evidence for production cloud operations, Kubernetes, infrastructure as code, CI/CD ownership, on-call, or security audit work.",
+      "evidenceSnippets": [
+        "Web Development Intern | North Harbor Arts Collective | Jun–Aug 2025",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma",
+        "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+      ],
+      "missingCriteria": [
+        "Production platform, releases, incidents, and on-call",
+        "AWS or equivalent cloud operations and cost work",
+        "Kubernetes production upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipeline ownership",
+        "Observability, incident postmortems, and runbooks",
+        "SOC 2, ISO 27001, or equivalent security controls and audit evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-249f4494fd0fd909",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant software internship, React form work, and a full-stack class project with API endpoints and SQLite, plus Python and TypeScript. The May 2026 graduation date misses the stated window, and scale, large-data processing, and LLM work are not shown.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science | May 2026",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Experience processing large volumes of data",
+        "Evidence of product features shipped at scale",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-dcfe7411b3bc3c3b",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree and experience criteria and names the requested TypeScript, React, and Node.js stack. Its project includes a database-backed web app and API endpoints; evidence for system design depth, high ownership, and the preferred extras is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Explicit algorithms and system design experience",
+        "Evidence of high ownership in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-4aaf711f6603e001",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant software internship, React form work, and a full-stack class project with API endpoints and SQLite, plus Python and TypeScript. The May 2026 graduation date misses the stated window, and scale, large-data processing, and LLM work are not shown.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science | May 2026",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Experience processing large volumes of data",
+        "Evidence of product features shipped at scale",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-16910375e17f7778",
+      "matchScore": 1,
+      "matchReason": "The resume has general software coursework and a small web internship, with no evidence for production cloud operations, Kubernetes, infrastructure as code, CI/CD ownership, on-call, or security audit work.",
+      "evidenceSnippets": [
+        "Web Development Intern | North Harbor Arts Collective | Jun–Aug 2025",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma",
+        "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+      ],
+      "missingCriteria": [
+        "Production platform, releases, incidents, and on-call",
+        "AWS or equivalent cloud operations and cost work",
+        "Kubernetes production upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipeline ownership",
+        "Observability, incident postmortems, and runbooks",
+        "SOC 2, ISO 27001, or equivalent security controls and audit evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-52ebcee09ee25ea3",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree and experience criteria and names the requested TypeScript, React, and Node.js stack. Its project includes a database-backed web app and API endpoints; evidence for system design depth, high ownership, and the preferred extras is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Explicit algorithms and system design experience",
+        "Evidence of high ownership in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a608a964e1eff14b",
+      "matchScore": 2,
+      "matchReason": "The resume shows a relevant computer science degree, database coursework, and Python, SQL, and SQLite, but it does not show Excel use or Python work on large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Excel data work",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit SQL queries or database work",
+        "Stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-373dc48daa55a768",
+      "matchScore": 1,
+      "matchReason": "The resume has general software coursework and a small web internship, with no evidence for production cloud operations, Kubernetes, infrastructure as code, CI/CD ownership, on-call, or security audit work.",
+      "evidenceSnippets": [
+        "Web Development Intern | North Harbor Arts Collective | Jun–Aug 2025",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma",
+        "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+      ],
+      "missingCriteria": [
+        "Production platform, releases, incidents, and on-call",
+        "AWS or equivalent cloud operations and cost work",
+        "Kubernetes production upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipeline ownership",
+        "Observability, incident postmortems, and runbooks",
+        "SOC 2, ISO 27001, or equivalent security controls and audit evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fe9fc409eef05342",
+      "matchScore": 3,
+      "matchReason": "The resume has a computer science degree, data structures and database coursework, relevant programming languages, and evidence of collaborative web development and internship work. It does not show cloud infrastructure, storage systems beyond SQLite, security clearance eligibility, or ownership through product delivery.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+      ],
+      "missingCriteria": [
+        "Cloud infrastructure experience",
+        "Broader storage systems experience",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of owning work through shipping and delivery"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-2eb222a9120709b5",
+      "matchScore": 3,
+      "matchReason": "The resume has a computer science degree, data structures and database coursework, relevant programming languages, and evidence of collaborative web development and internship work. It does not show cloud infrastructure, storage systems beyond SQLite, security clearance eligibility, or ownership through product delivery.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+      ],
+      "missingCriteria": [
+        "Cloud infrastructure experience",
+        "Broader storage systems experience",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of owning work through shipping and delivery"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-038e8af32d413d94",
+      "matchScore": 1,
+      "matchReason": "The resume has general software coursework and a small web internship, with no evidence for production cloud operations, Kubernetes, infrastructure as code, CI/CD ownership, on-call, or security audit work.",
+      "evidenceSnippets": [
+        "Web Development Intern | North Harbor Arts Collective | Jun–Aug 2025",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma",
+        "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+      ],
+      "missingCriteria": [
+        "Production platform, releases, incidents, and on-call",
+        "AWS or equivalent cloud operations and cost work",
+        "Kubernetes production upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipeline ownership",
+        "Observability, incident postmortems, and runbooks",
+        "SOC 2, ISO 27001, or equivalent security controls and audit evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-82b596b9dae843b7",
+      "matchScore": 4,
+      "matchReason": "The resume meets the degree and experience criteria and names the requested TypeScript, React, and Node.js stack. Its project includes a database-backed web app and API endpoints; evidence for system design depth, high ownership, and the preferred extras is limited.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Explicit algorithms and system design experience",
+        "Evidence of high ownership in a fast-moving environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-999313f1e0dbcf30",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant software internship, React form work, and a full-stack class project with API endpoints and SQLite, plus Python and TypeScript. The May 2026 graduation date misses the stated window, and scale, large-data processing, and LLM work are not shown.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science | May 2026",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Experience processing large volumes of data",
+        "Evidence of product features shipped at scale",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fd86bb917c41066d",
+      "matchScore": 2,
+      "matchReason": "The resume shows a relevant computer science degree, database coursework, and Python, SQL, and SQLite, but it does not show Excel use or Python work on large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Excel data work",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit SQL queries or database work",
+        "Stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a3959e1e4d3f2cd2",
+      "matchScore": 3,
+      "matchReason": "The resume shows a relevant software internship, React form work, and a full-stack class project with API endpoints and SQLite, plus Python and TypeScript. The May 2026 graduation date misses the stated window, and scale, large-data processing, and LLM work are not shown.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science | May 2026",
+        "Updated event registration screens in React with guidance from a staff developer.",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS"
+      ],
+      "missingCriteria": [
+        "Graduation in Fall 2026 or Spring 2027",
+        "Experience processing large volumes of data",
+        "Evidence of product features shipped at scale",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-1908a7513f2c571d",
+      "matchScore": 2,
+      "matchReason": "The resume shows a relevant computer science degree, database coursework, and Python, SQL, and SQLite, but it does not show Excel use or Python work on large data volumes.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL",
+        "Tools: React, Node.js, SQLite, Git, Jest, Figma"
+      ],
+      "missingCriteria": [
+        "Excel data work",
+        "Python scripting to manipulate large volumes of data",
+        "Explicit SQL queries or database work",
+        "Stated interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a262933a01fba012",
+      "matchScore": 3,
+      "matchReason": "The resume has a computer science degree, data structures and database coursework, relevant programming languages, and evidence of collaborative web development and internship work. It does not show cloud infrastructure, storage systems beyond SQLite, security clearance eligibility, or ownership through product delivery.",
+      "evidenceSnippets": [
+        "Bachelor of Arts in Computer Science",
+        "Coursework: Data Structures, Web Development, Database Systems, Human-Computer Interaction",
+        "Languages: JavaScript, TypeScript, Python, SQL, HTML, CSS",
+        "Built the mobile-friendly shift search page and two API endpoints.",
+        "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+      ],
+      "missingCriteria": [
+        "Cloud infrastructure experience",
+        "Broader storage systems experience",
+        "Active US security clearance or stated eligibility and willingness to obtain one",
+        "Evidence of owning work through shipping and delivery"
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-4da499794e755db9",
+      "matchScore": 3,
+      "matchReason": "The resume gives explicit computer science education, Python, SQL, and database query experience. It does not show Excel use or Python work manipulating large data volumes, and it does not state an interest in startups.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Optimized SQL queries and added indexes",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large data volumes",
+        "Stated interest in software engineering and technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-6ee5bc4058d3f7f9",
+      "matchScore": 3,
+      "matchReason": "The resume gives explicit computer science education, Python, SQL, and database query experience. It does not show Excel use or Python work manipulating large data volumes, and it does not state an interest in startups.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Optimized SQL queries and added indexes",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large data volumes",
+        "Stated interest in software engineering and technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-b59f228388d78f09",
+      "matchScore": 4,
+      "matchReason": "The resume shows a relevant computer science degree, software internship and project work, and direct experience with the requested TypeScript, React, and Node.js stack. It also shows real-time project updates, but gives limited evidence for algorithms, high ownership, LLMs, startups, or open source.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "Created a role-based study-group platform with real-time task updates"
+      ],
+      "missingCriteria": [
+        "Specific data structures and algorithms experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-e54f8ec320fa0713",
+      "matchScore": 4,
+      "matchReason": "The resume shows a computer science degree, multiple programming languages, cloud and database tools, and software work across backend and frontend projects. Internship collaboration and documented API contracts support teamwork, while direct customer work and clearance eligibility are not stated.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Frameworks: React, Node.js, Express, FastAPI, Django",
+        "Partnered with two engineers in code reviews and sprint planning",
+        "documented API contracts used by frontend and QA teams"
+      ],
+      "missingCriteria": [
+        "Data structures experience",
+        "Direct work with users or non-technical customers",
+        "Active US security clearance or stated eligibility and willingness to obtain one"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-060aa7f537ee9aa4",
+      "matchScore": 4,
+      "matchReason": "The resume shows a computer science degree, multiple programming languages, cloud and database tools, and software work across backend and frontend projects. Internship collaboration and documented API contracts support teamwork, while direct customer work and clearance eligibility are not stated.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Frameworks: React, Node.js, Express, FastAPI, Django",
+        "Partnered with two engineers in code reviews and sprint planning",
+        "documented API contracts used by frontend and QA teams"
+      ],
+      "missingCriteria": [
+        "Data structures experience",
+        "Direct work with users or non-technical customers",
+        "Active US security clearance or stated eligibility and willingness to obtain one"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-134521563b4cc30a",
+      "matchScore": 2,
+      "matchReason": "The resume lists AWS, Docker, and GitHub Actions, but does not describe operating cloud infrastructure or production platforms. Most of the role's required infrastructure, cluster, pipeline, incident, cost, and security work is absent.",
+      "evidenceSnippets": [
+        "Data and Cloud: PostgreSQL, Redis, Docker, AWS, GitHub Actions",
+        "cloud deployment through academic and independent projects",
+        "Added pytest coverage for authentication and enrollment services"
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipeline ownership and GitOps or ArgoCD",
+        "Cloud cost analysis and reduction",
+        "Security controls or audit evidence",
+        "Runbooks, postmortems, and design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-c157c90b68240fee",
+      "matchScore": 3,
+      "matchReason": "The resume shows relevant product engineering work, a software internship, full-stack web development, and Python and TypeScript. Its May 2026 master's completion does not match the specified Fall 2026 or Spring 2027 bachelor's graduation window, and the resume gives limited evidence for scale or large-volume data processing.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science  |  San Francisco State University  |  May 2026",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration based on customer conversations",
+        "Track record of shipping features at scale",
+        "Experience processing large volumes of data",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-93bcd9fa0de05a1d",
+      "matchScore": 3,
+      "matchReason": "The resume shows relevant product engineering work, a software internship, full-stack web development, and Python and TypeScript. Its May 2026 master's completion does not match the specified Fall 2026 or Spring 2027 bachelor's graduation window, and the resume gives limited evidence for scale or large-volume data processing.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science  |  San Francisco State University  |  May 2026",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration based on customer conversations",
+        "Track record of shipping features at scale",
+        "Experience processing large volumes of data",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fd65feaffe03b483",
+      "matchScore": 4,
+      "matchReason": "The resume shows a computer science degree, multiple programming languages, cloud and database tools, and software work across backend and frontend projects. Internship collaboration and documented API contracts support teamwork, while direct customer work and clearance eligibility are not stated.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Frameworks: React, Node.js, Express, FastAPI, Django",
+        "Partnered with two engineers in code reviews and sprint planning",
+        "documented API contracts used by frontend and QA teams"
+      ],
+      "missingCriteria": [
+        "Data structures experience",
+        "Direct work with users or non-technical customers",
+        "Active US security clearance or stated eligibility and willingness to obtain one"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-7d5593f9dbb4253c",
+      "matchScore": 3,
+      "matchReason": "The resume gives explicit computer science education, Python, SQL, and database query experience. It does not show Excel use or Python work manipulating large data volumes, and it does not state an interest in startups.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Optimized SQL queries and added indexes",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large data volumes",
+        "Stated interest in software engineering and technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-50cb41a44568e904",
+      "matchScore": 4,
+      "matchReason": "The resume shows a computer science degree, multiple programming languages, cloud and database tools, and software work across backend and frontend projects. Internship collaboration and documented API contracts support teamwork, while direct customer work and clearance eligibility are not stated.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Frameworks: React, Node.js, Express, FastAPI, Django",
+        "Partnered with two engineers in code reviews and sprint planning",
+        "documented API contracts used by frontend and QA teams"
+      ],
+      "missingCriteria": [
+        "Data structures experience",
+        "Direct work with users or non-technical customers",
+        "Active US security clearance or stated eligibility and willingness to obtain one"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fc3e244b6987d9f5",
+      "matchScore": 3,
+      "matchReason": "The resume shows relevant product engineering work, a software internship, full-stack web development, and Python and TypeScript. Its May 2026 master's completion does not match the specified Fall 2026 or Spring 2027 bachelor's graduation window, and the resume gives limited evidence for scale or large-volume data processing.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science  |  San Francisco State University  |  May 2026",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration based on customer conversations",
+        "Track record of shipping features at scale",
+        "Experience processing large volumes of data",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ee3184cb5749db7b",
+      "matchScore": 4,
+      "matchReason": "The resume shows a relevant computer science degree, software internship and project work, and direct experience with the requested TypeScript, React, and Node.js stack. It also shows real-time project updates, but gives limited evidence for algorithms, high ownership, LLMs, startups, or open source.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "Created a role-based study-group platform with real-time task updates"
+      ],
+      "missingCriteria": [
+        "Specific data structures and algorithms experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-cf8dae23160a6ee5",
+      "matchScore": 2,
+      "matchReason": "The resume lists AWS, Docker, and GitHub Actions, but does not describe operating cloud infrastructure or production platforms. Most of the role's required infrastructure, cluster, pipeline, incident, cost, and security work is absent.",
+      "evidenceSnippets": [
+        "Data and Cloud: PostgreSQL, Redis, Docker, AWS, GitHub Actions",
+        "cloud deployment through academic and independent projects",
+        "Added pytest coverage for authentication and enrollment services"
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipeline ownership and GitOps or ArgoCD",
+        "Cloud cost analysis and reduction",
+        "Security controls or audit evidence",
+        "Runbooks, postmortems, and design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-f6fc4ebdeebcaab4",
+      "matchScore": 4,
+      "matchReason": "The resume shows a relevant computer science degree, software internship and project work, and direct experience with the requested TypeScript, React, and Node.js stack. It also shows real-time project updates, but gives limited evidence for algorithms, high ownership, LLMs, startups, or open source.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "Created a role-based study-group platform with real-time task updates"
+      ],
+      "missingCriteria": [
+        "Specific data structures and algorithms experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-5b762fe92e53a34f",
+      "matchScore": 2,
+      "matchReason": "The resume lists AWS, Docker, and GitHub Actions, but does not describe operating cloud infrastructure or production platforms. Most of the role's required infrastructure, cluster, pipeline, incident, cost, and security work is absent.",
+      "evidenceSnippets": [
+        "Data and Cloud: PostgreSQL, Redis, Docker, AWS, GitHub Actions",
+        "cloud deployment through academic and independent projects",
+        "Added pytest coverage for authentication and enrollment services"
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipeline ownership and GitOps or ArgoCD",
+        "Cloud cost analysis and reduction",
+        "Security controls or audit evidence",
+        "Runbooks, postmortems, and design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-cec3ef2889915b2b",
+      "matchScore": 4,
+      "matchReason": "The resume shows a relevant computer science degree, software internship and project work, and direct experience with the requested TypeScript, React, and Node.js stack. It also shows real-time project updates, but gives limited evidence for algorithms, high ownership, LLMs, startups, or open source.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "React, TypeScript, Node.js, PostgreSQL",
+        "Created a role-based study-group platform with real-time task updates"
+      ],
+      "missingCriteria": [
+        "Specific data structures and algorithms experience",
+        "Evidence of high-ownership work in a fast-moving environment",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-c3f81b8f77df4cb5",
+      "matchScore": 3,
+      "matchReason": "The resume shows relevant product engineering work, a software internship, full-stack web development, and Python and TypeScript. Its May 2026 master's completion does not match the specified Fall 2026 or Spring 2027 bachelor's graduation window, and the resume gives limited evidence for scale or large-volume data processing.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science  |  San Francisco State University  |  May 2026",
+        "Software Engineering Intern",
+        "Built a responsive React and Node.js scheduling portal",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree graduation in Fall 2026 or Spring 2027",
+        "Evidence of product iteration based on customer conversations",
+        "Track record of shipping features at scale",
+        "Experience processing large volumes of data",
+        "LLM, evaluation, or agentic systems experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-b6a353a67ab7d390",
+      "matchScore": 2,
+      "matchReason": "The resume lists AWS, Docker, and GitHub Actions, but does not describe operating cloud infrastructure or production platforms. Most of the role's required infrastructure, cluster, pipeline, incident, cost, and security work is absent.",
+      "evidenceSnippets": [
+        "Data and Cloud: PostgreSQL, Redis, Docker, AWS, GitHub Actions",
+        "cloud deployment through academic and independent projects",
+        "Added pytest coverage for authentication and enrollment services"
+      ],
+      "missingCriteria": [
+        "Production platform ownership, releases, incidents, and on-call",
+        "Production Kubernetes or EKS operations and upgrades",
+        "Terraform infrastructure as code",
+        "CI/CD pipeline ownership and GitOps or ArgoCD",
+        "Cloud cost analysis and reduction",
+        "Security controls or audit evidence",
+        "Runbooks, postmortems, and design notes"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-e6c5f2a8109e8c88",
+      "matchScore": 3,
+      "matchReason": "The resume gives explicit computer science education, Python, SQL, and database query experience. It does not show Excel use or Python work manipulating large data volumes, and it does not state an interest in startups.",
+      "evidenceSnippets": [
+        "Computer science graduate",
+        "Languages: Python, TypeScript, Java, SQL, Bash",
+        "Optimized SQL queries and added indexes",
+        "Designed a cached public-transit API that aggregates schedule data"
+      ],
+      "missingCriteria": [
+        "Excel familiarity",
+        "Python scripting to manipulate large data volumes",
+        "Stated interest in software engineering and technology startups"
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

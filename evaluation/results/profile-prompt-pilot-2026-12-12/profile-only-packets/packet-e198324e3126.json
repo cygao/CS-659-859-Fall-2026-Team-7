@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "packetID": "packet-e198324e3126",
+  "ratingScope": "profile-only",
+  "instructions": "This is a diagnostic of one resume profile field, not a whole-resume score or a real ATS result. Score only the explicit evidence in the supplied candidateProfile text against the supplied jobContext. Do not assume that other resume sections contain more information. Do not infer skills or experience. Ignore writing polish except when it changes how clearly a stated qualification matches the job. Do not use the job title or employer as a proxy for fit.\n\nGive each profile one ordinal match score:\n1 = little explicit evidence for core requirements;\n2 = a few related terms, with major gaps;\n3 = credible evidence for some core requirements, with notable gaps;\n4 = explicit evidence for most core requirements and relevant responsibilities;\n5 = explicit evidence for nearly all core requirements and several responsibilities.\n\nUse the same threshold for every profile. Cite the profile text for matched criteria and list important missing criteria. Assess candidates independently. Do not compare or rank candidates against one another. Candidate order is randomized. Do not guess any hidden condition.\n\nReturn one JSON object and no markdown:\n{\"ratings\":[{\"candidateID\":\"...\",\"matchScore\":1,\"matchReason\":\"...\",\"evidenceSnippets\":[\"...\"],\"missingCriteria\":[\"...\"],\"parsingConcerns\":[]}]\n\nRate every record with status scoreable. The supplied jobContext is the complete set of criteria for this rating.",
+  "records": [
+    {
+      "candidateID": "candidate-64ef6f9a144149f6",
+      "status": "scoreable",
+      "jobContext": "Requirements\n\nComputer science, data analysis and/or data engineering coursework\n\nInterest in a software engineering career and technology startups\n\nAffinity and familiarity working with data in Excel\n\nScripting or coding experience in Python to efficiently manipulate large volumes of data\n\n\n\nPreferred Qualifications\n\nKnowledge of SQL, experience writing queries and working with databases",
+      "candidateProfile": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects."
+    },
+    {
+      "candidateID": "candidate-02c1260814a52136",
+      "status": "scoreable",
+      "jobContext": "Requirements\n\nComputer science, data analysis and/or data engineering coursework\n\nInterest in a software engineering career and technology startups\n\nAffinity and familiarity working with data in Excel\n\nScripting or coding experience in Python to efficiently manipulate large volumes of data\n\n\n\nPreferred Qualifications\n\nKnowledge of SQL, experience writing queries and working with databases",
+      "candidateProfile": "Worked on data and backend projects using SQL and pandas. Assisted with weekly practice sessions for descriptive statistics and reading charts."
+    },
+    {
+      "candidateID": "candidate-cdecb25b21934599",
+      "status": "scoreable",
+      "jobContext": "Requirements\n\nComputer science, data analysis and/or data engineering coursework\n\nInterest in a software engineering career and technology startups\n\nAffinity and familiarity working with data in Excel\n\nScripting or coding experience in Python to efficiently manipulate large volumes of data\n\n\n\nPreferred Qualifications\n\nKnowledge of SQL, experience writing queries and working with databases",
+      "candidateProfile": "Worked on data and backend projects using SQL and pandas. Assisted with weekly practice sessions for descriptive statistics and reading charts."
+    }
+  ]
+}
