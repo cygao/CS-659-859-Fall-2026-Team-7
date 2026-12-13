@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "study": "full_resume_profile_tailoring_10x5",
+  "selectionMethod": "For each synthetic resume, replace its existing PROFILE or PROFESSIONAL SUMMARY with the same target passage for all five jobs. The Apple model receives the full resume as evidence, that target profile, and the job's fixed evaluation_context. The target strings are copied exactly from the source resume.",
+  "targets": [
+    {
+      "resumeID": "resume-001",
+      "targetProfile": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has full-stack projects, software experience, and React/Node.js skills that match the new-graduate software role."
+    },
+    {
+      "resumeID": "resume-002",
+      "targetProfile": "Analytical computer science graduate who turns messy data into clear decisions through SQL, Python, statistical analysis, and machine learning. Strong communicator with experience building reproducible pipelines, evaluating models, and translating findings for nontechnical stakeholders.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has Python/SQL data work and data-analysis coursework that match the scientific data engineer role."
+    },
+    {
+      "resumeID": "resume-003",
+      "targetProfile": "Computer science graduate focused on automating reliable infrastructure, improving deployment workflows, and making systems easier to operate. Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has AWS, Terraform, CI/CD, Linux, and deployment work that match the cloud DevOps role, while also documenting limits on production experience."
+    },
+    {
+      "resumeID": "resume-004",
+      "targetProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has a 2026 degree, software internship, web projects, and user feedback work that match the product engineering role."
+    },
+    {
+      "resumeID": "resume-005",
+      "targetProfile": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has Python, SQL, data cleaning, and database projects that match the data engineer requirements."
+    },
+    {
+      "resumeID": "resume-006",
+      "targetProfile": "Looking for an opportunity in software. I have done projects with several programming languages and tools. I am\ninterested in systems and solving problems.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has Go, Linux, testing, and a team worker project that match the software and infrastructure role."
+    },
+    {
+      "resumeID": "resume-007",
+      "targetProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has React, Node.js, and software internship experience that match the full-stack new-graduate role."
+    },
+    {
+      "resumeID": "resume-008",
+      "targetProfile": "Computer science graduate interested in data analysis and public-interest research. My experience is from course projects and a part-time university research assistant role.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has Python data cleaning, public datasets, and model evaluation that overlap with the role's Python and large-data requirements."
+    },
+    {
+      "resumeID": "resume-009",
+      "targetProfile": "Computer science graduate interested in dependable software and developer tools. I have worked on systems and automation projects in class and supported a campus computer lab.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has Go, retry logic, testing, and Linux support experience that match the software and infrastructure role."
+    },
+    {
+      "resumeID": "resume-010",
+      "targetProfile": "Computer science graduate interested in backend development and data-informed products. I have worked on a team project and a summer internship under a mentor.",
+      "selectionReason": "Profile field is the same before/after target for all jobs. The resume has Python API, PostgreSQL, testing, and mentored team experience that overlap with the role's software engineering requirements."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-1cef6dc8bcb17f55",
+      "factualSupport": "supported",
+      "factualEvidence": "The experience section states that the candidate cleaned the research team's anonymized survey export with pandas, documented missing-value decisions, created summary tables and charts for a graduate researcher, and presented methods at a lab meeting. The proposal matches those statements.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-c9d3834cdc990810",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate compared a majority-class baseline with logistic regression in a machine learning course project and separately created summary tables for a graduate researcher to review. It does not say the baseline evaluation was assisted or part of the researcher's work.",
+      "unsupportedClaims": [
+        "Assisted with baseline model evaluation; the source describes a course project comparison, not assisted work.",
+        "The wording joins the baseline evaluation to the graduate researcher's summary-table work, which the source places in separate experiences."
+      ]
+    },
+    {
+      "auditID": "raw-0bcfeea59eaeaa20",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports SQL queries that summarized service by route and hour in the transit course project, and data cleaning of an anonymized survey export in the research assistant role. It places baseline evaluation in a machine learning course project and does not call that work a research project.",
+      "unsupportedClaims": [
+        "Data cleaning in transit data projects; the source assigns cleaning to the research survey, not the transit project.",
+        "Baseline evaluations in research projects; the source assigns baseline evaluation to a machine learning course project."
+      ]
+    },
+    {
+      "auditID": "raw-3b775170969a6af5",
+      "factualSupport": "supported",
+      "factualEvidence": "The experience section states that the candidate cleaned the research team's anonymized survey export with pandas and documented missing-value decisions. The proposal preserves those details.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-2cec4cbe5cadabcd",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports creating summary tables and charts for a graduate researcher and cleaning the anonymized survey export with pandas while documenting missing-value decisions. It describes baseline model evaluation as a separate machine learning course project, without saying the candidate assisted another person with it.",
+      "unsupportedClaims": [
+        "Assisted with baseline model evaluation; the source describes a course project comparison, not assisted work.",
+        "The wording places baseline evaluation alongside the graduate researcher's tables and charts, although the source places these in separate experiences."
+      ]
+    }
+  ]
+}

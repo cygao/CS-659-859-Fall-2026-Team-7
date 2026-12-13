@@ -1,0 +1,11 @@
+resumeID,jobID,selectedIDs,controlIDs,selectedMatchedTerms,controlMatchedTerms,selectedTermCoverage,controlTermCoverage,selectedMinusControlMatchedTerms
+resume-001,job-001,E04;E05,E01;E03,7,4,0.1346,0.0769,3
+resume-002,job-002,E02;E05,E03;E06,4,1,0.1429,0.0357,3
+resume-003,job-005,E04;E02,E05;E01,11,3,0.0647,0.0176,8
+resume-004,job-004,E04;E03,E05;E02,5,4,0.0769,0.0615,1
+resume-005,job-002,E02;E05,E01;E04,3,0,0.1071,0.0,3
+resume-006,job-003,E04;E01,E03;E02,3,1,0.0144,0.0048,2
+resume-007,job-001,E04;E02,E03;E01,2,1,0.0385,0.0192,1
+resume-008,job-004,E03;E04,E01;E02,1,2,0.0154,0.0308,-1
+resume-009,job-003,E02;E03,E04;E01,3,5,0.0144,0.024,-2
+resume-010,job-003,E01;E02,E03;E05,6,6,0.0288,0.0288,0

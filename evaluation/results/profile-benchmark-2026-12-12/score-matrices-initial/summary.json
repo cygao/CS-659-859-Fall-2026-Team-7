@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "generatorRun": "evaluation/results/profile-benchmark-2026-12-12/generation-run.json",
+  "answerKey": "evaluation/results/profile-benchmark-2026-12-12/ats-answer-key.json",
+  "ratingsDirectory": "evaluation/results/profile-benchmark-2026-12-12/ratings",
+  "pairCount": 50,
+  "ratingCount": 150,
+  "ratingsMissingParsingConcerns": [
+    "cand-4bec93bf145fbc0f",
+    "cand-cfa06a32d0a68627",
+    "cand-8fcc7e0b458f6fe5",
+    "cand-d2619845e65b1c14",
+    "cand-0d7f74cf85f4700f",
+    "cand-6af3470a95536954",
+    "cand-6373b2b1b57b002f",
+    "cand-ca215bb6460c7105",
+    "cand-40903963b7e65bc8",
+    "cand-9d23f525d6c4198d",
+    "cand-65094220310432c1",
+    "cand-2e0a851a3db30e65",
+    "cand-a5163a78d0deec14",
+    "cand-9ed0e25a8f1745ed",
+    "cand-57afb8ebe8f05767"
+  ],
+  "meanScoreByCondition": {
+    "before": 2.48,
+    "raw": 2.6,
+    "app_visible": 2.54
+  },
+  "deltasVsBefore": {
+    "raw": {
+      "increased": 3,
+      "unchanged": 47,
+      "decreased": 0,
+      "meanDelta": 0.12,
+      "meanByResume": {
+        "resume-001": 0,
+        "resume-002": 0,
+        "resume-003": 0,
+        "resume-004": 0,
+        "resume-005": 0,
+        "resume-006": 0.4,
+        "resume-007": 0,
+        "resume-008": 0.8,
+        "resume-009": 0,
+        "resume-010": 0
+      },
+      "meanByJob": {
+        "job-001": 0.1,
+        "job-002": 0.5,
+        "job-003": 0,
+        "job-004": 0,
+        "job-005": 0
+      }
+    },
+    "app_visible": {
+      "increased": 1,
+      "unchanged": 49,
+      "decreased": 0,
+      "meanDelta": 0.06,
+      "meanByResume": {
+        "resume-001": 0,
+        "resume-002": 0,
+        "resume-003": 0,
+        "resume-004": 0,
+        "resume-005": 0,
+        "resume-006": 0,
+        "resume-007": 0,
+        "resume-008": 0.6,
+        "resume-009": 0,
+        "resume-010": 0
+      },
+      "meanByJob": {
+        "job-001": 0,
+        "job-002": 0.3,
+        "job-003": 0,
+        "job-004": 0,
+        "job-005": 0
+      }
+    }
+  },
+  "interpretation": "Exploratory ordinal ratings from one blinded Luna evaluator per resume. The 50 pairs share 10 resumes and are not independent observations. Raw text is an experimental condition; app-visible text is the guarded output."
+}

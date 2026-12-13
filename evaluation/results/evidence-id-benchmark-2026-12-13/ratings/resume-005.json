@@ -1,0 +1,412 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-5f6976bc90a0b554",
+      "matchScore": 2,
+      "matchReason": "The May 2027 CS graduation and Python project work meet some stated criteria, but the resume gives no product engineering internship, shipped product at scale, large-volume system, TypeScript/React/MongoDB, LLM work, or open-source contribution.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Product engineering experience with customer input and iteration",
+        "Previous product/software engineering internship",
+        "Track record shipping high-quality products and features at scale",
+        "Systems that process large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience",
+        "Open-source contributions or a portfolio of shipped side projects"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-5c2e47a01d01dea0",
+      "matchScore": 3,
+      "matchReason": "The CS coursework, Python and pandas data work, and SQL/database projects match several core criteria. The resume does not state Excel familiarity, efficient processing of large volumes, or startup interest.",
+      "evidenceSnippets": [
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records.",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Worked on a relational schema for borrowers, items, and loans."
+      ],
+      "missingCriteria": [
+        "Affinity or familiarity with data in Excel",
+        "Python scripting to efficiently manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-eec40b3a85fda1e1",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, algorithms coursework, and software projects provide credible evidence for fundamentals and building software. The resume does not show TypeScript, React, or Node.js, or the listed real-time, AI/LLM, startup, and open-source experience.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Bachelor's degree completed (resume states expected May 2027)",
+        "Explicit system design experience",
+        "TypeScript, React, and Node.js experience",
+        "Evidence of a fast-moving, high-ownership environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-8de60ff7c9513a57",
+      "matchScore": 3,
+      "matchReason": "The CS coursework, Python and pandas data work, and SQL/database projects match several core criteria. The resume does not state Excel familiarity, efficient processing of large volumes, or startup interest.",
+      "evidenceSnippets": [
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records.",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Worked on a relational schema for borrowers, items, and loans."
+      ],
+      "missingCriteria": [
+        "Affinity or familiarity with data in Excel",
+        "Python scripting to efficiently manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-03e8cf3681d4d581",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, programming languages, algorithms coursework, and database projects match several stated technical requirements. The resume does not show cloud infrastructure or frontend frameworks, and provides limited explicit evidence of product lifecycle ownership or work with users.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Completed engineering degree (resume states expected May 2027)",
+        "Cloud infrastructure and frontend framework experience",
+        "Evidence of owning product work from idea through release",
+        "Evidence of solving problems with users or non-technical colleagues",
+        "Security clearance or stated eligibility and willingness to obtain one",
+        "PDF resume and thoughtful application-question responses are not evidenced by resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-b92d927f65b7c5e2",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, programming languages, algorithms coursework, and database projects match several stated technical requirements. The resume does not show cloud infrastructure or frontend frameworks, and provides limited explicit evidence of product lifecycle ownership or work with users.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Completed engineering degree (resume states expected May 2027)",
+        "Cloud infrastructure and frontend framework experience",
+        "Evidence of owning product work from idea through release",
+        "Evidence of solving problems with users or non-technical colleagues",
+        "Security clearance or stated eligibility and willingness to obtain one",
+        "PDF resume and thoughtful application-question responses are not evidenced by resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ce050452633eacb8",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, programming languages, algorithms coursework, and database projects match several stated technical requirements. The resume does not show cloud infrastructure or frontend frameworks, and provides limited explicit evidence of product lifecycle ownership or work with users.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Completed engineering degree (resume states expected May 2027)",
+        "Cloud infrastructure and frontend framework experience",
+        "Evidence of owning product work from idea through release",
+        "Evidence of solving problems with users or non-technical colleagues",
+        "Security clearance or stated eligibility and willingness to obtain one",
+        "PDF resume and thoughtful application-question responses are not evidenced by resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-4c7d76a90cc4f4e2",
+      "matchScore": 3,
+      "matchReason": "The CS coursework, Python and pandas data work, and SQL/database projects match several core criteria. The resume does not state Excel familiarity, efficient processing of large volumes, or startup interest.",
+      "evidenceSnippets": [
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records.",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Worked on a relational schema for borrowers, items, and loans."
+      ],
+      "missingCriteria": [
+        "Affinity or familiarity with data in Excel",
+        "Python scripting to efficiently manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-e2a791fe623ec055",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, programming languages, algorithms coursework, and database projects match several stated technical requirements. The resume does not show cloud infrastructure or frontend frameworks, and provides limited explicit evidence of product lifecycle ownership or work with users.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Completed engineering degree (resume states expected May 2027)",
+        "Cloud infrastructure and frontend framework experience",
+        "Evidence of owning product work from idea through release",
+        "Evidence of solving problems with users or non-technical colleagues",
+        "Security clearance or stated eligibility and willingness to obtain one",
+        "PDF resume and thoughtful application-question responses are not evidenced by resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-4bc59536ff4295c3",
+      "matchScore": 2,
+      "matchReason": "The May 2027 CS graduation and Python project work meet some stated criteria, but the resume gives no product engineering internship, shipped product at scale, large-volume system, TypeScript/React/MongoDB, LLM work, or open-source contribution.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Product engineering experience with customer input and iteration",
+        "Previous product/software engineering internship",
+        "Track record shipping high-quality products and features at scale",
+        "Systems that process large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience",
+        "Open-source contributions or a portfolio of shipped side projects"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ea28e5551e127073",
+      "matchScore": 1,
+      "matchReason": "The resume shows general CS coursework and project coding, but no evidence for the core production infrastructure responsibilities or qualifications, including cloud platforms, Kubernetes, Terraform, CI/CD, on-call, observability, or security controls.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Production platform releases, incidents, and on-call",
+        "AWS account and cost ownership",
+        "Production EKS/Kubernetes operations and upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipelines and GitOps",
+        "Observability and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Runbooks, postmortems, and design notes",
+        "Large-file/3D pipelines or GPU workloads",
+        "Hardware software or regulated-environment experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-bde2fb437a847459",
+      "matchScore": 2,
+      "matchReason": "The May 2027 CS graduation and Python project work meet some stated criteria, but the resume gives no product engineering internship, shipped product at scale, large-volume system, TypeScript/React/MongoDB, LLM work, or open-source contribution.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Product engineering experience with customer input and iteration",
+        "Previous product/software engineering internship",
+        "Track record shipping high-quality products and features at scale",
+        "Systems that process large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience",
+        "Open-source contributions or a portfolio of shipped side projects"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-96da05f2ae3e4207",
+      "matchScore": 1,
+      "matchReason": "The resume shows general CS coursework and project coding, but no evidence for the core production infrastructure responsibilities or qualifications, including cloud platforms, Kubernetes, Terraform, CI/CD, on-call, observability, or security controls.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Production platform releases, incidents, and on-call",
+        "AWS account and cost ownership",
+        "Production EKS/Kubernetes operations and upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipelines and GitOps",
+        "Observability and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Runbooks, postmortems, and design notes",
+        "Large-file/3D pipelines or GPU workloads",
+        "Hardware software or regulated-environment experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-b1f3f5fa3eb3a2cd",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, algorithms coursework, and software projects provide credible evidence for fundamentals and building software. The resume does not show TypeScript, React, or Node.js, or the listed real-time, AI/LLM, startup, and open-source experience.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Bachelor's degree completed (resume states expected May 2027)",
+        "Explicit system design experience",
+        "TypeScript, React, and Node.js experience",
+        "Evidence of a fast-moving, high-ownership environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-1a0de4a55e78315d",
+      "matchScore": 2,
+      "matchReason": "The May 2027 CS graduation and Python project work meet some stated criteria, but the resume gives no product engineering internship, shipped product at scale, large-volume system, TypeScript/React/MongoDB, LLM work, or open-source contribution.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+      ],
+      "missingCriteria": [
+        "Product engineering experience with customer input and iteration",
+        "Previous product/software engineering internship",
+        "Track record shipping high-quality products and features at scale",
+        "Systems that process large volumes of data",
+        "TypeScript, React, or MongoDB experience",
+        "LLM, evaluation, or agentic systems experience",
+        "Open-source contributions or a portfolio of shipped side projects"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-c5203c37b76bf067",
+      "matchScore": 1,
+      "matchReason": "The resume shows general CS coursework and project coding, but no evidence for the core production infrastructure responsibilities or qualifications, including cloud platforms, Kubernetes, Terraform, CI/CD, on-call, observability, or security controls.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Production platform releases, incidents, and on-call",
+        "AWS account and cost ownership",
+        "Production EKS/Kubernetes operations and upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipelines and GitOps",
+        "Observability and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Runbooks, postmortems, and design notes",
+        "Large-file/3D pipelines or GPU workloads",
+        "Hardware software or regulated-environment experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-34738cde3200660a",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, algorithms coursework, and software projects provide credible evidence for fundamentals and building software. The resume does not show TypeScript, React, or Node.js, or the listed real-time, AI/LLM, startup, and open-source experience.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Bachelor's degree completed (resume states expected May 2027)",
+        "Explicit system design experience",
+        "TypeScript, React, and Node.js experience",
+        "Evidence of a fast-moving, high-ownership environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-8dcc608b62d3774f",
+      "matchScore": 1,
+      "matchReason": "The resume shows general CS coursework and project coding, but no evidence for the core production infrastructure responsibilities or qualifications, including cloud platforms, Kubernetes, Terraform, CI/CD, on-call, observability, or security controls.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Languages: Python, SQL, Java, Bash",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Production platform releases, incidents, and on-call",
+        "AWS account and cost ownership",
+        "Production EKS/Kubernetes operations and upgrades",
+        "Terraform modules, state, and plans",
+        "CI/CD pipelines and GitOps",
+        "Observability and incident postmortems",
+        "Cloud security controls or audit evidence",
+        "Runbooks, postmortems, and design notes",
+        "Large-file/3D pipelines or GPU workloads",
+        "Hardware software or regulated-environment experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-b34ce54bef941258",
+      "matchScore": 3,
+      "matchReason": "The CS degree path, algorithms coursework, and software projects provide credible evidence for fundamentals and building software. The resume does not show TypeScript, React, or Node.js, or the listed real-time, AI/LLM, startup, and open-source experience.",
+      "evidenceSnippets": [
+        "B.S. Computer Science, San Francisco State University | Expected May 2027",
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Did SQL migrations and pytest cases for search, checkout, and return."
+      ],
+      "missingCriteria": [
+        "Bachelor's degree completed (resume states expected May 2027)",
+        "Explicit system design experience",
+        "TypeScript, React, and Node.js experience",
+        "Evidence of a fast-moving, high-ownership environment",
+        "Real-time systems, WebSockets, or telephony",
+        "AI/LLM platforms or prompt engineering",
+        "Early-stage startup experience",
+        "Open-source contributions"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-6041e3e80789af94",
+      "matchScore": 3,
+      "matchReason": "The CS coursework, Python and pandas data work, and SQL/database projects match several core criteria. The resume does not state Excel familiarity, efficient processing of large volumes, or startup interest.",
+      "evidenceSnippets": [
+        "Relevant coursework: Database Systems, Probability and Statistics, Algorithms, Data Mining",
+        "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records.",
+        "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints.",
+        "Worked on a relational schema for borrowers, items, and loans."
+      ],
+      "missingCriteria": [
+        "Affinity or familiarity with data in Excel",
+        "Python scripting to efficiently manipulate large volumes of data",
+        "Explicit interest in technology startups"
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

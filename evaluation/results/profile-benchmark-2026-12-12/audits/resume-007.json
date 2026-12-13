@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-efe2e7f4becd491c",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate updated event registration screens in React with staff-developer guidance, added client-side checks, recorded staff bug reports, and discussed fixes during weekly check-ins. The proposal summarizes these tasks without adding scope or ownership.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-db327bbdb518a94c",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate updated event registration screens in React with staff-developer guidance, added client-side checks, recorded staff bug reports, and discussed fixes during weekly check-ins. The proposal summarizes these tasks without adding scope or ownership.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-5b5b54b1cef6d422",
+      "factualSupport": "supported",
+      "factualEvidence": "The source supports both statements: the candidate updated event registration screens in React with staff-developer guidance, and worked with three classmates on a React and Node.js scheduling application backed by SQLite.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a0947bb293dffda0",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate added client-side checks for missing form fields and wrote Jest tests for those checks. The proposal preserves that scope and wording.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-45ec7d40f74a8ffc",
+      "factualSupport": "supported",
+      "factualEvidence": "The profile states that the candidate's experience comes from coursework and a small internship. The source also describes software work in the internship and the senior course project, supporting the proposal's summary of building software through coursework and the internship.",
+      "unsupportedClaims": []
+    }
+  ]
+}

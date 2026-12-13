@@ -1,0 +1,1588 @@
+{
+  "schemaVersion": 1,
+  "study": "Evidence-ID selection over the complete synthetic resume-job matrix",
+  "promptVersion": "evidence_id_selection_v2",
+  "selectionMethod": "The model returns up to two IDs from a fixed, source-checked evidence catalog. Code assembles selected source text.",
+  "sourceDatasets": {
+    "resumesSHA256": "910978e2c80cea77884e76b383d75836cca9768d7c5cf5fa1cdb1a90648a5977",
+    "jobsSHA256": "5aba7e5a96a4a03ddc8f50f82f2918ed8ac25b268144c6fc567c159bea949a2f",
+    "pilotCatalogSHA256": "8e88fc9305084af01b8b0c0c395cbdf98ef7bb8bbfc287abc68b8abaeaa8a9fb"
+  },
+  "pairs": [
+    {
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "targetProfile": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Engineering Intern  |  Northstar Learning Labs",
+          "sourceQuote": "Implemented 12 REST endpoints in FastAPI and PostgreSQL for course enrollment workflows, reducing duplicate client-side logic across three product screens."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "StudySync Collaboration Platform  |  React, TypeScript, Node.js, PostgreSQL",
+          "sourceQuote": "Created a role-based study-group platform with real-time task updates, JWT authentication, and Docker-based local development; wrote 35 automated tests for core services."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "TransitPulse API  |  Python, FastAPI, Redis, AWS",
+          "sourceQuote": "Designed a cached public-transit API that aggregates schedule data and serves average response times below 180 ms in local load tests."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-001",
+      "jobID": "job-002",
+      "targetProfile": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Engineering Intern  |  Northstar Learning Labs",
+          "sourceQuote": "Implemented 12 REST endpoints in FastAPI and PostgreSQL for course enrollment workflows, reducing duplicate client-side logic across three product screens."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "StudySync Collaboration Platform  |  React, TypeScript, Node.js, PostgreSQL",
+          "sourceQuote": "Created a role-based study-group platform with real-time task updates, JWT authentication, and Docker-based local development; wrote 35 automated tests for core services."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "TransitPulse API  |  Python, FastAPI, Redis, AWS",
+          "sourceQuote": "Designed a cached public-transit API that aggregates schedule data and serves average response times below 180 ms in local load tests."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-001",
+      "jobID": "job-003",
+      "targetProfile": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Engineering Intern  |  Northstar Learning Labs",
+          "sourceQuote": "Implemented 12 REST endpoints in FastAPI and PostgreSQL for course enrollment workflows, reducing duplicate client-side logic across three product screens."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "StudySync Collaboration Platform  |  React, TypeScript, Node.js, PostgreSQL",
+          "sourceQuote": "Created a role-based study-group platform with real-time task updates, JWT authentication, and Docker-based local development; wrote 35 automated tests for core services."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "TransitPulse API  |  Python, FastAPI, Redis, AWS",
+          "sourceQuote": "Designed a cached public-transit API that aggregates schedule data and serves average response times below 180 ms in local load tests."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-001",
+      "jobID": "job-004",
+      "targetProfile": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Engineering Intern  |  Northstar Learning Labs",
+          "sourceQuote": "Implemented 12 REST endpoints in FastAPI and PostgreSQL for course enrollment workflows, reducing duplicate client-side logic across three product screens."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "StudySync Collaboration Platform  |  React, TypeScript, Node.js, PostgreSQL",
+          "sourceQuote": "Created a role-based study-group platform with real-time task updates, JWT authentication, and Docker-based local development; wrote 35 automated tests for core services."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "TransitPulse API  |  Python, FastAPI, Redis, AWS",
+          "sourceQuote": "Designed a cached public-transit API that aggregates schedule data and serves average response times below 180 ms in local load tests."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-001",
+      "jobID": "job-005",
+      "targetProfile": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Engineering Intern  |  Northstar Learning Labs",
+          "sourceQuote": "Implemented 12 REST endpoints in FastAPI and PostgreSQL for course enrollment workflows, reducing duplicate client-side logic across three product screens."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Application Developer  |  Sierra Community Center",
+          "sourceQuote": "Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "StudySync Collaboration Platform  |  React, TypeScript, Node.js, PostgreSQL",
+          "sourceQuote": "Created a role-based study-group platform with real-time task updates, JWT authentication, and Docker-based local development; wrote 35 automated tests for core services."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "TransitPulse API  |  Python, FastAPI, Redis, AWS",
+          "sourceQuote": "Designed a cached public-transit API that aggregates schedule data and serves average response times below 180 ms in local load tests."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-002",
+      "jobID": "job-001",
+      "targetProfile": "Analytical computer science graduate who turns messy data into clear decisions through SQL, Python, statistical analysis, and machine learning. Strong communicator with experience building reproducible pipelines, evaluating models, and translating findings for nontechnical stakeholders.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Automated weekly KPI preparation with SQL and Python, saving approximately six analyst hours per reporting cycle."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Cleaned and joined survey, demographic, and engagement datasets for a 24,000-row research study."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Created Tableau dashboards and concise written summaries that helped researchers compare outcomes across five participant groups."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Customer Churn Prediction  |  Python, Pandas, Scikit-learn, XGBoost",
+          "sourceQuote": "Compared four classification approaches, used cross-validation and SHAP-style feature review, and documented the tradeoff between recall and intervention cost."
+        },
+        {
+          "id": "E06",
+          "sourceContext": "Neighborhood Rental Trends  |  PostgreSQL, dbt, Tableau",
+          "sourceQuote": "Built an end-to-end analytics workflow with documented transformations and an interactive dashboard showing rent changes, inventory, and seasonality by neighborhood."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "targetProfile": "Analytical computer science graduate who turns messy data into clear decisions through SQL, Python, statistical analysis, and machine learning. Strong communicator with experience building reproducible pipelines, evaluating models, and translating findings for nontechnical stakeholders.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Automated weekly KPI preparation with SQL and Python, saving approximately six analyst hours per reporting cycle."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Cleaned and joined survey, demographic, and engagement datasets for a 24,000-row research study."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Created Tableau dashboards and concise written summaries that helped researchers compare outcomes across five participant groups."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Customer Churn Prediction  |  Python, Pandas, Scikit-learn, XGBoost",
+          "sourceQuote": "Compared four classification approaches, used cross-validation and SHAP-style feature review, and documented the tradeoff between recall and intervention cost."
+        },
+        {
+          "id": "E06",
+          "sourceContext": "Neighborhood Rental Trends  |  PostgreSQL, dbt, Tableau",
+          "sourceQuote": "Built an end-to-end analytics workflow with documented transformations and an interactive dashboard showing rent changes, inventory, and seasonality by neighborhood."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-002",
+      "jobID": "job-003",
+      "targetProfile": "Analytical computer science graduate who turns messy data into clear decisions through SQL, Python, statistical analysis, and machine learning. Strong communicator with experience building reproducible pipelines, evaluating models, and translating findings for nontechnical stakeholders.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Automated weekly KPI preparation with SQL and Python, saving approximately six analyst hours per reporting cycle."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Cleaned and joined survey, demographic, and engagement datasets for a 24,000-row research study."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Created Tableau dashboards and concise written summaries that helped researchers compare outcomes across five participant groups."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Customer Churn Prediction  |  Python, Pandas, Scikit-learn, XGBoost",
+          "sourceQuote": "Compared four classification approaches, used cross-validation and SHAP-style feature review, and documented the tradeoff between recall and intervention cost."
+        },
+        {
+          "id": "E06",
+          "sourceContext": "Neighborhood Rental Trends  |  PostgreSQL, dbt, Tableau",
+          "sourceQuote": "Built an end-to-end analytics workflow with documented transformations and an interactive dashboard showing rent changes, inventory, and seasonality by neighborhood."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-002",
+      "jobID": "job-004",
+      "targetProfile": "Analytical computer science graduate who turns messy data into clear decisions through SQL, Python, statistical analysis, and machine learning. Strong communicator with experience building reproducible pipelines, evaluating models, and translating findings for nontechnical stakeholders.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Automated weekly KPI preparation with SQL and Python, saving approximately six analyst hours per reporting cycle."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Cleaned and joined survey, demographic, and engagement datasets for a 24,000-row research study."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Created Tableau dashboards and concise written summaries that helped researchers compare outcomes across five participant groups."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Customer Churn Prediction  |  Python, Pandas, Scikit-learn, XGBoost",
+          "sourceQuote": "Compared four classification approaches, used cross-validation and SHAP-style feature review, and documented the tradeoff between recall and intervention cost."
+        },
+        {
+          "id": "E06",
+          "sourceContext": "Neighborhood Rental Trends  |  PostgreSQL, dbt, Tableau",
+          "sourceQuote": "Built an end-to-end analytics workflow with documented transformations and an interactive dashboard showing rent changes, inventory, and seasonality by neighborhood."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-002",
+      "jobID": "job-005",
+      "targetProfile": "Analytical computer science graduate who turns messy data into clear decisions through SQL, Python, statistical analysis, and machine learning. Strong communicator with experience building reproducible pipelines, evaluating models, and translating findings for nontechnical stakeholders.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Data Science Intern  |  BrightField Commerce",
+          "sourceQuote": "Automated weekly KPI preparation with SQL and Python, saving approximately six analyst hours per reporting cycle."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Cleaned and joined survey, demographic, and engagement datasets for a 24,000-row research study."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Research Assistant, Applied Analytics  |  SFSU Data Systems Lab",
+          "sourceQuote": "Created Tableau dashboards and concise written summaries that helped researchers compare outcomes across five participant groups."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Customer Churn Prediction  |  Python, Pandas, Scikit-learn, XGBoost",
+          "sourceQuote": "Compared four classification approaches, used cross-validation and SHAP-style feature review, and documented the tradeoff between recall and intervention cost."
+        },
+        {
+          "id": "E06",
+          "sourceContext": "Neighborhood Rental Trends  |  PostgreSQL, dbt, Tableau",
+          "sourceQuote": "Built an end-to-end analytics workflow with documented transformations and an interactive dashboard showing rent changes, inventory, and seasonality by neighborhood."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-003",
+      "jobID": "job-001",
+      "targetProfile": "Computer science graduate focused on automating reliable infrastructure, improving deployment workflows, and making systems easier to operate. Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from  nine to three."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Improved deployment documentation and wrote rollback runbooks used during two successful staging incident drills."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "DeployKit Infrastructure Lab  |  Terraform, AWS, Docker, GitHub Actions",
+          "sourceQuote": "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration; documented cost and security assumptions."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "ServiceWatch Monitoring Stack  |  Prometheus, Grafana, Docker Compose, Linux",
+          "sourceQuote": "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability; tested alerts with repeatable failure scenarios."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-003",
+      "jobID": "job-002",
+      "targetProfile": "Computer science graduate focused on automating reliable infrastructure, improving deployment workflows, and making systems easier to operate. Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from  nine to three."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Improved deployment documentation and wrote rollback runbooks used during two successful staging incident drills."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "DeployKit Infrastructure Lab  |  Terraform, AWS, Docker, GitHub Actions",
+          "sourceQuote": "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration; documented cost and security assumptions."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "ServiceWatch Monitoring Stack  |  Prometheus, Grafana, Docker Compose, Linux",
+          "sourceQuote": "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability; tested alerts with repeatable failure scenarios."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-003",
+      "jobID": "job-003",
+      "targetProfile": "Computer science graduate focused on automating reliable infrastructure, improving deployment workflows, and making systems easier to operate. Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from  nine to three."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Improved deployment documentation and wrote rollback runbooks used during two successful staging incident drills."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "DeployKit Infrastructure Lab  |  Terraform, AWS, Docker, GitHub Actions",
+          "sourceQuote": "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration; documented cost and security assumptions."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "ServiceWatch Monitoring Stack  |  Prometheus, Grafana, Docker Compose, Linux",
+          "sourceQuote": "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability; tested alerts with repeatable failure scenarios."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-003",
+      "jobID": "job-004",
+      "targetProfile": "Computer science graduate focused on automating reliable infrastructure, improving deployment workflows, and making systems easier to operate. Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from  nine to three."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Improved deployment documentation and wrote rollback runbooks used during two successful staging incident drills."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "DeployKit Infrastructure Lab  |  Terraform, AWS, Docker, GitHub Actions",
+          "sourceQuote": "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration; documented cost and security assumptions."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "ServiceWatch Monitoring Stack  |  Prometheus, Grafana, Docker Compose, Linux",
+          "sourceQuote": "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability; tested alerts with repeatable failure scenarios."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "targetProfile": "Computer science graduate focused on automating reliable infrastructure, improving deployment workflows, and making systems easier to operate. Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from  nine to three."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Cloud Operations Intern  |  VectorGrid Solutions",
+          "sourceQuote": "Improved deployment documentation and wrote rollback runbooks used during two successful staging incident drills."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "DeployKit Infrastructure Lab  |  Terraform, AWS, Docker, GitHub Actions",
+          "sourceQuote": "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration; documented cost and security assumptions."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "ServiceWatch Monitoring Stack  |  Prometheus, Grafana, Docker Compose, Linux",
+          "sourceQuote": "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability; tested alerts with repeatable failure scenarios."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-004",
+      "jobID": "job-001",
+      "targetProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Worked on the React screens for event search and registration. They had keyboard navigation and form error\n messages."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Study Group Finder | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Talked to six classmates about it and changed the sign-up flow after their feedback."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Software Engineering Intern, Bayview Software Studio | Jun-Aug 2026",
+          "sourceQuote": "Helped with a React issue-tracking screen and fixed a few Node.js API bugs with a mentor."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Peer Tutor, SFSU Computer Science Learning Center | Aug 2025-May 2026",
+          "sourceQuote": "Help students with introductory Python and JavaScript assignments at weekly drop-in sessions."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-004",
+      "jobID": "job-002",
+      "targetProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Worked on the React screens for event search and registration. They had keyboard navigation and form error\n messages."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Study Group Finder | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Talked to six classmates about it and changed the sign-up flow after their feedback."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Software Engineering Intern, Bayview Software Studio | Jun-Aug 2026",
+          "sourceQuote": "Helped with a React issue-tracking screen and fixed a few Node.js API bugs with a mentor."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Peer Tutor, SFSU Computer Science Learning Center | Aug 2025-May 2026",
+          "sourceQuote": "Help students with introductory Python and JavaScript assignments at weekly drop-in sessions."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-004",
+      "jobID": "job-003",
+      "targetProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Worked on the React screens for event search and registration. They had keyboard navigation and form error\n messages."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Study Group Finder | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Talked to six classmates about it and changed the sign-up flow after their feedback."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Software Engineering Intern, Bayview Software Studio | Jun-Aug 2026",
+          "sourceQuote": "Helped with a React issue-tracking screen and fixed a few Node.js API bugs with a mentor."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Peer Tutor, SFSU Computer Science Learning Center | Aug 2025-May 2026",
+          "sourceQuote": "Help students with introductory Python and JavaScript assignments at weekly drop-in sessions."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "targetProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Worked on the React screens for event search and registration. They had keyboard navigation and form error\n messages."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Study Group Finder | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Talked to six classmates about it and changed the sign-up flow after their feedback."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Software Engineering Intern, Bayview Software Studio | Jun-Aug 2026",
+          "sourceQuote": "Helped with a React issue-tracking screen and fixed a few Node.js API bugs with a mentor."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Peer Tutor, SFSU Computer Science Learning Center | Aug 2025-May 2026",
+          "sourceQuote": "Help students with introductory Python and JavaScript assignments at weekly drop-in sessions."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-004",
+      "jobID": "job-005",
+      "targetProfile": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Worked on the React screens for event search and registration. They had keyboard navigation and form error\n messages."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Campus Events Hub | Team project | Jan-May 2026",
+          "sourceQuote": "Also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Study Group Finder | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Talked to six classmates about it and changed the sign-up flow after their feedback."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Software Engineering Intern, Bayview Software Studio | Jun-Aug 2026",
+          "sourceQuote": "Helped with a React issue-tracking screen and fixed a few Node.js API bugs with a mentor."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Peer Tutor, SFSU Computer Science Learning Center | Aug 2025-May 2026",
+          "sourceQuote": "Help students with introductory Python and JavaScript assignments at weekly drop-in sessions."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-005",
+      "jobID": "job-001",
+      "targetProfile": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "For a class project, compared a historical-average baseline and a regression model on a held-out time period. Wrote\n about errors and limitations."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Library Checkout Simulator | Team project | Sep-Dec 2025",
+          "sourceQuote": "Worked on a relational schema for borrowers, items, and loans. It had constraints for overlapping checkouts."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Statistics Course Assistant, SFSU | Aug-Dec 2025",
+          "sourceQuote": "Made example Python notebooks with data cleaning and reproducible plots."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "targetProfile": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "For a class project, compared a historical-average baseline and a regression model on a held-out time period. Wrote\n about errors and limitations."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Library Checkout Simulator | Team project | Sep-Dec 2025",
+          "sourceQuote": "Worked on a relational schema for borrowers, items, and loans. It had constraints for overlapping checkouts."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Statistics Course Assistant, SFSU | Aug-Dec 2025",
+          "sourceQuote": "Made example Python notebooks with data cleaning and reproducible plots."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-005",
+      "jobID": "job-003",
+      "targetProfile": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "For a class project, compared a historical-average baseline and a regression model on a held-out time period. Wrote\n about errors and limitations."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Library Checkout Simulator | Team project | Sep-Dec 2025",
+          "sourceQuote": "Worked on a relational schema for borrowers, items, and loans. It had constraints for overlapping checkouts."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Statistics Course Assistant, SFSU | Aug-Dec 2025",
+          "sourceQuote": "Made example Python notebooks with data cleaning and reproducible plots."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-005",
+      "jobID": "job-004",
+      "targetProfile": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "For a class project, compared a historical-average baseline and a regression model on a held-out time period. Wrote\n about errors and limitations."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Library Checkout Simulator | Team project | Sep-Dec 2025",
+          "sourceQuote": "Worked on a relational schema for borrowers, items, and loans. It had constraints for overlapping checkouts."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Statistics Course Assistant, SFSU | Aug-Dec 2025",
+          "sourceQuote": "Made example Python notebooks with data cleaning and reproducible plots."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-005",
+      "jobID": "job-005",
+      "targetProfile": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Used pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "Did PostgreSQL queries for route summaries and put the aggregated results in FastAPI endpoints."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Delay Explorer | Course project | Jan-May 2026",
+          "sourceQuote": "For a class project, compared a historical-average baseline and a regression model on a held-out time period. Wrote\n about errors and limitations."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Library Checkout Simulator | Team project | Sep-Dec 2025",
+          "sourceQuote": "Worked on a relational schema for borrowers, items, and loans. It had constraints for overlapping checkouts."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Statistics Course Assistant, SFSU | Aug-Dec 2025",
+          "sourceQuote": "Made example Python notebooks with data cleaning and reproducible plots."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-006",
+      "jobID": "job-001",
+      "targetProfile": "Looking for an opportunity in software. I have done projects with several programming languages and tools. I am\ninterested in systems and solving problems.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Helped make a Go worker. It retries failed tasks a limited number of times and writes structured error logs."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Did unit tests for duplicate task handling and cancellation, plus local integration tests with Docker Compose."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Wrote down how to reproduce failures and inspect queue state in a runbook for our three-person team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Linux Backup Checker | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Made a Python command-line utility for checking file hashes and reporting missing backups."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-006",
+      "jobID": "job-002",
+      "targetProfile": "Looking for an opportunity in software. I have done projects with several programming languages and tools. I am\ninterested in systems and solving problems.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Helped make a Go worker. It retries failed tasks a limited number of times and writes structured error logs."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Did unit tests for duplicate task handling and cancellation, plus local integration tests with Docker Compose."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Wrote down how to reproduce failures and inspect queue state in a runbook for our three-person team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Linux Backup Checker | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Made a Python command-line utility for checking file hashes and reporting missing backups."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "targetProfile": "Looking for an opportunity in software. I have done projects with several programming languages and tools. I am\ninterested in systems and solving problems.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Helped make a Go worker. It retries failed tasks a limited number of times and writes structured error logs."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Did unit tests for duplicate task handling and cancellation, plus local integration tests with Docker Compose."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Wrote down how to reproduce failures and inspect queue state in a runbook for our three-person team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Linux Backup Checker | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Made a Python command-line utility for checking file hashes and reporting missing backups."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-006",
+      "jobID": "job-004",
+      "targetProfile": "Looking for an opportunity in software. I have done projects with several programming languages and tools. I am\ninterested in systems and solving problems.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Helped make a Go worker. It retries failed tasks a limited number of times and writes structured error logs."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Did unit tests for duplicate task handling and cancellation, plus local integration tests with Docker Compose."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Wrote down how to reproduce failures and inspect queue state in a runbook for our three-person team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Linux Backup Checker | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Made a Python command-line utility for checking file hashes and reporting missing backups."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-006",
+      "jobID": "job-005",
+      "targetProfile": "Looking for an opportunity in software. I have done projects with several programming languages and tools. I am\ninterested in systems and solving problems.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Helped make a Go worker. It retries failed tasks a limited number of times and writes structured error logs."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Did unit tests for duplicate task handling and cancellation, plus local integration tests with Docker Compose."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Queue Worker Prototype | Team project | Jan-May 2026",
+          "sourceQuote": "Wrote down how to reproduce failures and inspect queue state in a runbook for our three-person team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Linux Backup Checker | Personal project | Sep-Dec 2025",
+          "sourceQuote": "Made a Python command-line utility for checking file hashes and reporting missing backups."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "targetProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Updated event registration screens in React with guidance from a staff developer."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added client-side checks for missing form fields and wrote Jest tests for the checks."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Volunteer Shift Planner | Senior course project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-007",
+      "jobID": "job-002",
+      "targetProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Updated event registration screens in React with guidance from a staff developer."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added client-side checks for missing form fields and wrote Jest tests for the checks."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Volunteer Shift Planner | Senior course project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-007",
+      "jobID": "job-003",
+      "targetProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Updated event registration screens in React with guidance from a staff developer."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added client-side checks for missing form fields and wrote Jest tests for the checks."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Volunteer Shift Planner | Senior course project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-007",
+      "jobID": "job-004",
+      "targetProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Updated event registration screens in React with guidance from a staff developer."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added client-side checks for missing form fields and wrote Jest tests for the checks."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Volunteer Shift Planner | Senior course project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-007",
+      "jobID": "job-005",
+      "targetProfile": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Updated event registration screens in React with guidance from a staff developer."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added client-side checks for missing form fields and wrote Jest tests for the checks."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Recorded bug reports from staff and discussed fixes during weekly check-ins."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Volunteer Shift Planner | Senior course project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a React and Node.js scheduling application backed by SQLite."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-008",
+      "jobID": "job-001",
+      "targetProfile": "Computer science graduate interested in data analysis and public-interest research. My experience is from course projects and a part-time university research assistant role.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Created summary tables and charts for a graduate researcher to review. Presented the methods at a lab meeting."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Access Explorer | Database course | Jan–May 2026",
+          "sourceQuote": "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Workshop Attendance Baseline | Machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-008",
+      "jobID": "job-002",
+      "targetProfile": "Computer science graduate interested in data analysis and public-interest research. My experience is from course projects and a part-time university research assistant role.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Created summary tables and charts for a graduate researcher to review. Presented the methods at a lab meeting."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Access Explorer | Database course | Jan–May 2026",
+          "sourceQuote": "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Workshop Attendance Baseline | Machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-008",
+      "jobID": "job-003",
+      "targetProfile": "Computer science graduate interested in data analysis and public-interest research. My experience is from course projects and a part-time university research assistant role.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Created summary tables and charts for a graduate researcher to review. Presented the methods at a lab meeting."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Access Explorer | Database course | Jan–May 2026",
+          "sourceQuote": "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Workshop Attendance Baseline | Machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "targetProfile": "Computer science graduate interested in data analysis and public-interest research. My experience is from course projects and a part-time university research assistant role.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Created summary tables and charts for a graduate researcher to review. Presented the methods at a lab meeting."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Access Explorer | Database course | Jan–May 2026",
+          "sourceQuote": "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Workshop Attendance Baseline | Machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-008",
+      "jobID": "job-005",
+      "targetProfile": "Computer science graduate interested in data analysis and public-interest research. My experience is from course projects and a part-time university research assistant role.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Student Research Assistant | Pacific Bay University (fictional) | Sep 2025–May 2026",
+          "sourceQuote": "Created summary tables and charts for a graduate researcher to review. Presented the methods at a lab meeting."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Transit Access Explorer | Database course | Jan–May 2026",
+          "sourceQuote": "Imported a public sample dataset into PostgreSQL and wrote SQL queries to summarize service by route and hour."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Workshop Attendance Baseline | Machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a majority-class baseline with logistic regression on a provided dataset using a held-out split."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-009",
+      "jobID": "job-001",
+      "targetProfile": "Computer science graduate interested in dependable software and developer tools. I have worked on systems and automation projects in class and supported a campus computer lab.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Computer Lab Assistant | Foothill City University (fictional) | Aug 2024–May 2026",
+          "sourceQuote": "Helped students diagnose Linux login and workstation setup problems and escalated unresolved issues to staff."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Helped build a Go worker that retries failed jobs and records errors to a local log."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Backup Report Tool | Personal project | Sep–Dec 2025",
+          "sourceQuote": "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-009",
+      "jobID": "job-002",
+      "targetProfile": "Computer science graduate interested in dependable software and developer tools. I have worked on systems and automation projects in class and supported a campus computer lab.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Computer Lab Assistant | Foothill City University (fictional) | Aug 2024–May 2026",
+          "sourceQuote": "Helped students diagnose Linux login and workstation setup problems and escalated unresolved issues to staff."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Helped build a Go worker that retries failed jobs and records errors to a local log."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Backup Report Tool | Personal project | Sep–Dec 2025",
+          "sourceQuote": "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "targetProfile": "Computer science graduate interested in dependable software and developer tools. I have worked on systems and automation projects in class and supported a campus computer lab.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Computer Lab Assistant | Foothill City University (fictional) | Aug 2024–May 2026",
+          "sourceQuote": "Helped students diagnose Linux login and workstation setup problems and escalated unresolved issues to staff."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Helped build a Go worker that retries failed jobs and records errors to a local log."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Backup Report Tool | Personal project | Sep–Dec 2025",
+          "sourceQuote": "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-009",
+      "jobID": "job-004",
+      "targetProfile": "Computer science graduate interested in dependable software and developer tools. I have worked on systems and automation projects in class and supported a campus computer lab.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Computer Lab Assistant | Foothill City University (fictional) | Aug 2024–May 2026",
+          "sourceQuote": "Helped students diagnose Linux login and workstation setup problems and escalated unresolved issues to staff."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Helped build a Go worker that retries failed jobs and records errors to a local log."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Backup Report Tool | Personal project | Sep–Dec 2025",
+          "sourceQuote": "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-009",
+      "jobID": "job-005",
+      "targetProfile": "Computer science graduate interested in dependable software and developer tools. I have worked on systems and automation projects in class and supported a campus computer lab.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Computer Lab Assistant | Foothill City University (fictional) | Aug 2024–May 2026",
+          "sourceQuote": "Helped students diagnose Linux login and workstation setup problems and escalated unresolved issues to staff."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Helped build a Go worker that retries failed jobs and records errors to a local log."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Task Queue Prototype | Operating systems team project | Jan–May 2026",
+          "sourceQuote": "Wrote unit tests for retry limits and documented how teammates could run the worker in Docker Compose."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Backup Report Tool | Personal project | Sep–Dec 2025",
+          "sourceQuote": "Wrote a Python command-line program that checks file hashes and lists missing files in a local backup folder."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-010",
+      "jobID": "job-001",
+      "targetProfile": "Computer science graduate interested in backend development and data-informed products. I have worked on a team project and a summer internship under a mentor.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added pytest cases for input validation and discussed code-review feedback with a mentor."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Joined staff interviews to understand search problems; recorded requirements for the team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Course Resource Finder | Capstone team project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a small search application with a Python API and React interface."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Text Classification Comparison | Applied machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-010",
+      "jobID": "job-002",
+      "targetProfile": "Computer science graduate interested in backend development and data-informed products. I have worked on a team project and a summer internship under a mentor.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added pytest cases for input validation and discussed code-review feedback with a mentor."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Joined staff interviews to understand search problems; recorded requirements for the team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Course Resource Finder | Capstone team project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a small search application with a Python API and React interface."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Text Classification Comparison | Applied machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "targetProfile": "Computer science graduate interested in backend development and data-informed products. I have worked on a team project and a summer internship under a mentor.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added pytest cases for input validation and discussed code-review feedback with a mentor."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Joined staff interviews to understand search problems; recorded requirements for the team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Course Resource Finder | Capstone team project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a small search application with a Python API and React interface."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Text Classification Comparison | Applied machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-010",
+      "jobID": "job-004",
+      "targetProfile": "Computer science graduate interested in backend development and data-informed products. I have worked on a team project and a summer internship under a mentor.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added pytest cases for input validation and discussed code-review feedback with a mentor."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Joined staff interviews to understand search problems; recorded requirements for the team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Course Resource Finder | Capstone team project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a small search application with a Python API and React interface."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Text Classification Comparison | Applied machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+        }
+      ]
+    },
+    {
+      "resumeID": "resume-010",
+      "jobID": "job-005",
+      "targetProfile": "Computer science graduate interested in backend development and data-informed products. I have worked on a team project and a summer internship under a mentor.",
+      "selectionReason": "Choose source evidence that directly supports this job context.",
+      "candidates": [
+        {
+          "id": "E01",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL."
+        },
+        {
+          "id": "E02",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Added pytest cases for input validation and discussed code-review feedback with a mentor."
+        },
+        {
+          "id": "E03",
+          "sourceContext": "Software Development Intern | Lantern Community Services (fictional) | Jun–Aug 2025",
+          "sourceQuote": "Joined staff interviews to understand search problems; recorded requirements for the team."
+        },
+        {
+          "id": "E04",
+          "sourceContext": "Course Resource Finder | Capstone team project | Jan–May 2026",
+          "sourceQuote": "Worked with three classmates on a small search application with a Python API and React interface."
+        },
+        {
+          "id": "E05",
+          "sourceContext": "Text Classification Comparison | Applied machine learning course | Sep–Dec 2025",
+          "sourceQuote": "Compared a keyword baseline and a scikit-learn classifier on a provided set of labeled text."
+        }
+      ]
+    }
+  ]
+}

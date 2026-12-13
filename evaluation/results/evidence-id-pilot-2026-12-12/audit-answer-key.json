@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generationRunSHA256": "7b00a730088e9b9e470474a5e702db7491befcc6a731fa3319d3fa5701421375",
+  "audits": [
+    {
+      "auditID": "audit-02505fce86584877",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-5a04658cbf0d5ccb",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-f35d2d31e6bc4424",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-372ab7d053c270c2",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-e39d2fcae9d5aa79",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-3c9cbb0c5f76063f",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-13496a662e0beab6",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-1d1df5246891ee42",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-511279df220d380f",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "scoreable": true
+    },
+    {
+      "auditID": "audit-6cebd8063394b644",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "scoreable": true
+    }
+  ]
+}

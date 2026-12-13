@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "batchID": "resume-007",
+  "syntheticData": true,
+  "instructions": "This is a research exercise with fictional resume text. It does not make or recommend a hiring decision. Assess only the text supplied.\n\nYou are checking whether a short resume profile contains explicit evidence for criteria in a job context. Use the same criteria for every passage in this batch. First select up to five distinct, concrete qualifications or responsibilities from the job context. Do not include preferences that cannot be evidenced in a short profile. Then assess each passage against those criteria. Use only three labels: explicit (the passage directly states evidence), partial (it gives related but incomplete evidence), or not_stated. Do not infer experience from potential or from the job context. Cite a short exact passage quote for explicit or partial evidence. Use an empty quote for not_stated. Assess each passage independently; do not compare or rank passages.\n\nReturn exactly one JSON object with this shape and no markdown:\n{\"criteria\":[{\"criterionID\":\"C1\",\"criterion\":\"...\"}],\"assessments\":[{\"candidateID\":\"...\",\"coverage\":[{\"criterionID\":\"C1\",\"status\":\"explicit|partial|not_stated\",\"evidence\":\"...\"}]}]}\nReturn one assessment for each record. Use every criterion for each passage.",
+  "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+  "records": [
+    {
+      "candidateID": "profile-b92348dc9148a502",
+      "profileText": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship."
+    },
+    {
+      "candidateID": "profile-305498f5b897369a",
+      "profileText": "Volunteer Shift Planner | Senior course project | Jan–May 2026\nWorked with three classmates on a React and Node.js scheduling application backed by SQLite."
+    },
+    {
+      "candidateID": "profile-c30f92e20bb64537",
+      "profileText": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship."
+    }
+  ]
+}

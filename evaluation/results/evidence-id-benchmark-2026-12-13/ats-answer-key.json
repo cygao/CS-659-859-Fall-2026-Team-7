@@ -1,0 +1,1254 @@
+{
+  "schemaVersion": 1,
+  "variantRunSHA256": "d346e1ee8226a818f009a93243c8cddd103695c2f7d9eccd51142cbd7e6b62bc",
+  "conditions": [
+    "original",
+    "selected",
+    "control",
+    "duplicate_original"
+  ],
+  "ratings": [
+    {
+      "candidateID": "cand-cec3ef2889915b2b",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-f6fc4ebdeebcaab4",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-ee3184cb5749db7b",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-b59f228388d78f09",
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-7d5593f9dbb4253c",
+      "resumeID": "resume-001",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-6ee5bc4058d3f7f9",
+      "resumeID": "resume-001",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-4da499794e755db9",
+      "resumeID": "resume-001",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-e6c5f2a8109e8c88",
+      "resumeID": "resume-001",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-50cb41a44568e904",
+      "resumeID": "resume-001",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-060aa7f537ee9aa4",
+      "resumeID": "resume-001",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-fd65feaffe03b483",
+      "resumeID": "resume-001",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-e54f8ec320fa0713",
+      "resumeID": "resume-001",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-93bcd9fa0de05a1d",
+      "resumeID": "resume-001",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-fc3e244b6987d9f5",
+      "resumeID": "resume-001",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-c157c90b68240fee",
+      "resumeID": "resume-001",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-c3f81b8f77df4cb5",
+      "resumeID": "resume-001",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-134521563b4cc30a",
+      "resumeID": "resume-001",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-5b762fe92e53a34f",
+      "resumeID": "resume-001",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-cf8dae23160a6ee5",
+      "resumeID": "resume-001",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-b6a353a67ab7d390",
+      "resumeID": "resume-001",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-782bb7483bd8cbb3",
+      "resumeID": "resume-002",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-a2dae8b92561f0c4",
+      "resumeID": "resume-002",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-10fff4db777d87ec",
+      "resumeID": "resume-002",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-c212ad7dbe0c4594",
+      "resumeID": "resume-002",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-dc6e689793e51440",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-f84fcbbaf8ec5a63",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-2e353a830f18173a",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-d8e8082f76b9675c",
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-81c187d03ac12035",
+      "resumeID": "resume-002",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-6a4da77eeb8f9f0c",
+      "resumeID": "resume-002",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-5b8aa6a5c9dc228d",
+      "resumeID": "resume-002",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-02c8c230af9e8567",
+      "resumeID": "resume-002",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-ee252bdacf24ddca",
+      "resumeID": "resume-002",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-5f60c92499a04fa6",
+      "resumeID": "resume-002",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-e812957e51cd4774",
+      "resumeID": "resume-002",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-41dce06a4960451c",
+      "resumeID": "resume-002",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-dde29a7907ef5763",
+      "resumeID": "resume-002",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-fdb28c2a7c3216f1",
+      "resumeID": "resume-002",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-1bd3ede16cd4a0b3",
+      "resumeID": "resume-002",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-609c2e5042911338",
+      "resumeID": "resume-002",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-f0531cd23a3d73d8",
+      "resumeID": "resume-003",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-89f34a97f184b4b1",
+      "resumeID": "resume-003",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-ac68810bff47a704",
+      "resumeID": "resume-003",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-a87d642fbb8dcc2c",
+      "resumeID": "resume-003",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-8e39da4fdc1b7dcc",
+      "resumeID": "resume-003",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-a90e71750fabfda1",
+      "resumeID": "resume-003",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-fa3fca8c178c079b",
+      "resumeID": "resume-003",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-754d0db8c086d4c9",
+      "resumeID": "resume-003",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-f6967d214a244600",
+      "resumeID": "resume-003",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-6333b10266c5576d",
+      "resumeID": "resume-003",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-35e12d7a84eafcb1",
+      "resumeID": "resume-003",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-6e305519f043e190",
+      "resumeID": "resume-003",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-808a698f9528c5c6",
+      "resumeID": "resume-003",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-714ca0c0b0994a45",
+      "resumeID": "resume-003",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-a4a3b4fb4a8a8854",
+      "resumeID": "resume-003",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-7e3de4a391d9e0a4",
+      "resumeID": "resume-003",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-9a06472c7ffb59de",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-0e41c9c1948a5999",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-67c1f06d1511e8b5",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-fb25de913d246b05",
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-abadc3e1e4d42de8",
+      "resumeID": "resume-004",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-45a92b337f23dd6e",
+      "resumeID": "resume-004",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-27075bf375c34093",
+      "resumeID": "resume-004",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-a02d04c610695ba8",
+      "resumeID": "resume-004",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-104c0c2ad4c25fe5",
+      "resumeID": "resume-004",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-f8a848ebc537b88d",
+      "resumeID": "resume-004",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-078dc7b560a2175c",
+      "resumeID": "resume-004",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-595272230170603d",
+      "resumeID": "resume-004",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-ae8444124965d718",
+      "resumeID": "resume-004",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-330d7bc315a7f6a6",
+      "resumeID": "resume-004",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-84a2e680fe3a4e00",
+      "resumeID": "resume-004",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-c8ac5cfd8ba847ce",
+      "resumeID": "resume-004",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-1b1fad3aeee5d72b",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-49ab94e0d2080101",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-65621fdced0fd9db",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-7bd60842b78cb518",
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-e509da76ef1e27ab",
+      "resumeID": "resume-004",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-5aa49c2d4a5dc5c6",
+      "resumeID": "resume-004",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-1e93929f08ecf148",
+      "resumeID": "resume-004",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-147f6583a5811998",
+      "resumeID": "resume-004",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-eec40b3a85fda1e1",
+      "resumeID": "resume-005",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-b1f3f5fa3eb3a2cd",
+      "resumeID": "resume-005",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-34738cde3200660a",
+      "resumeID": "resume-005",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-b34ce54bef941258",
+      "resumeID": "resume-005",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-4c7d76a90cc4f4e2",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-8de60ff7c9513a57",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-5c2e47a01d01dea0",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-6041e3e80789af94",
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-e2a791fe623ec055",
+      "resumeID": "resume-005",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-ce050452633eacb8",
+      "resumeID": "resume-005",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-03e8cf3681d4d581",
+      "resumeID": "resume-005",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-b92d927f65b7c5e2",
+      "resumeID": "resume-005",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-bde2fb437a847459",
+      "resumeID": "resume-005",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-5f6976bc90a0b554",
+      "resumeID": "resume-005",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-1a0de4a55e78315d",
+      "resumeID": "resume-005",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-4bc59536ff4295c3",
+      "resumeID": "resume-005",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-ea28e5551e127073",
+      "resumeID": "resume-005",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-96da05f2ae3e4207",
+      "resumeID": "resume-005",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-c5203c37b76bf067",
+      "resumeID": "resume-005",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-8dcc608b62d3774f",
+      "resumeID": "resume-005",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-67c5a915e057bf60",
+      "resumeID": "resume-006",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-9f870371842db4d1",
+      "resumeID": "resume-006",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-e5911c9b91c6ceb0",
+      "resumeID": "resume-006",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-09890ec88fe2085f",
+      "resumeID": "resume-006",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-da443f79e96f3cba",
+      "resumeID": "resume-006",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-3565d073b470cad7",
+      "resumeID": "resume-006",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-28616ac5f6d8b564",
+      "resumeID": "resume-006",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-a55dbe2d41c5459e",
+      "resumeID": "resume-006",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-6862080d29c911ea",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-cf30ede0b6abc243",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-4a9441de4c06a6f4",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-699da21b6b0f9e8c",
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-8b59e5fd031905ac",
+      "resumeID": "resume-006",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-51ec8a6b9c974954",
+      "resumeID": "resume-006",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-6b33bb93d16760c1",
+      "resumeID": "resume-006",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-64a357a3e4c18d59",
+      "resumeID": "resume-006",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-401348553545bc31",
+      "resumeID": "resume-006",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-ab8a9c0eaf44bd59",
+      "resumeID": "resume-006",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-d5f754d0a6843128",
+      "resumeID": "resume-006",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-00a3de872f0a362e",
+      "resumeID": "resume-006",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-dcfe7411b3bc3c3b",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-82b596b9dae843b7",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-5e4f243ab5c6c707",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-52ebcee09ee25ea3",
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-fd86bb917c41066d",
+      "resumeID": "resume-007",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-1908a7513f2c571d",
+      "resumeID": "resume-007",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-e5822f9adf1bdc2c",
+      "resumeID": "resume-007",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-a608a964e1eff14b",
+      "resumeID": "resume-007",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-c45c12a518d78bc5",
+      "resumeID": "resume-007",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-fe9fc409eef05342",
+      "resumeID": "resume-007",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-a262933a01fba012",
+      "resumeID": "resume-007",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-2eb222a9120709b5",
+      "resumeID": "resume-007",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-999313f1e0dbcf30",
+      "resumeID": "resume-007",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-a3959e1e4d3f2cd2",
+      "resumeID": "resume-007",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-249f4494fd0fd909",
+      "resumeID": "resume-007",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-4aaf711f6603e001",
+      "resumeID": "resume-007",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-373dc48daa55a768",
+      "resumeID": "resume-007",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-16910375e17f7778",
+      "resumeID": "resume-007",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-565c4fc24bff3987",
+      "resumeID": "resume-007",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-038e8af32d413d94",
+      "resumeID": "resume-007",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-28066e957986024d",
+      "resumeID": "resume-008",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-198fb0afb1f2ed2c",
+      "resumeID": "resume-008",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-8078a7327c7f8807",
+      "resumeID": "resume-008",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-d85c3cc82195fcc7",
+      "resumeID": "resume-008",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-fd65fc322dcc5b40",
+      "resumeID": "resume-008",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-baba1fb634e3008e",
+      "resumeID": "resume-008",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-4a99db9c625da4fa",
+      "resumeID": "resume-008",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-ba873bbcbb1783ff",
+      "resumeID": "resume-008",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-95e8c67693b3f802",
+      "resumeID": "resume-008",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-5198393d0cbb88bd",
+      "resumeID": "resume-008",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-fc78b34044ebaaa7",
+      "resumeID": "resume-008",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-7268a4c4e138f113",
+      "resumeID": "resume-008",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-07e462b8723538e4",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-162804540ebcdb60",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-a476ffe9f58b23f8",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-48382f2cd9ad80d4",
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-e29067430a25ab56",
+      "resumeID": "resume-008",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-6fce09e1850aa5ad",
+      "resumeID": "resume-008",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-f4a3f40db0c9663e",
+      "resumeID": "resume-008",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-0d717f6cf2ee6b25",
+      "resumeID": "resume-008",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-979604e644f45be0",
+      "resumeID": "resume-009",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-4193a806c6d20050",
+      "resumeID": "resume-009",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-c1635b9c5eb81c2c",
+      "resumeID": "resume-009",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-eec89604ed12bb1e",
+      "resumeID": "resume-009",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-930c24b0890e6326",
+      "resumeID": "resume-009",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-a524d4e9d4c74893",
+      "resumeID": "resume-009",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-ff52d5f81722e394",
+      "resumeID": "resume-009",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-dbe14b9c0d55ed23",
+      "resumeID": "resume-009",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-eab56b659e965f09",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-30384d069d3739d2",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-1c8237363e07ee0c",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-e8f2a0843fd513b2",
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-5ee6f67bce2a7a84",
+      "resumeID": "resume-009",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-bf1f99ddb579bdad",
+      "resumeID": "resume-009",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-d5e592828e66401c",
+      "resumeID": "resume-009",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-7ae6ad6cdd1cd542",
+      "resumeID": "resume-009",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-dfff69c083bfb0f2",
+      "resumeID": "resume-009",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-de7c8cda766e6cfc",
+      "resumeID": "resume-009",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-a109673e02c35708",
+      "resumeID": "resume-009",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-607d10855ce88d65",
+      "resumeID": "resume-009",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-9fdd491c35bc829d",
+      "resumeID": "resume-010",
+      "jobID": "job-001",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-562de23a4807b44a",
+      "resumeID": "resume-010",
+      "jobID": "job-001",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-31ab0c6364abad2c",
+      "resumeID": "resume-010",
+      "jobID": "job-001",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-6c0ae95f2ae3f6ca",
+      "resumeID": "resume-010",
+      "jobID": "job-001",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-fc54d82bad3aac45",
+      "resumeID": "resume-010",
+      "jobID": "job-002",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-75ea4f81ec4f395e",
+      "resumeID": "resume-010",
+      "jobID": "job-002",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-1d188569d7aa4415",
+      "resumeID": "resume-010",
+      "jobID": "job-002",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-0196320283ba2364",
+      "resumeID": "resume-010",
+      "jobID": "job-002",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-54fed3335468dfdf",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-ea1723a64548318c",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-7624a58f7f15145d",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-48b6b441450abd5f",
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-dc6d17fb739d8879",
+      "resumeID": "resume-010",
+      "jobID": "job-004",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-2bb44c313918c6cc",
+      "resumeID": "resume-010",
+      "jobID": "job-004",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-74fc2e6e4e780ba8",
+      "resumeID": "resume-010",
+      "jobID": "job-004",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-898f7a1c738f802f",
+      "resumeID": "resume-010",
+      "jobID": "job-004",
+      "condition": "duplicate_original"
+    },
+    {
+      "candidateID": "cand-f0d2493ae0382b1a",
+      "resumeID": "resume-010",
+      "jobID": "job-005",
+      "condition": "original"
+    },
+    {
+      "candidateID": "cand-252d828428269b18",
+      "resumeID": "resume-010",
+      "jobID": "job-005",
+      "condition": "selected"
+    },
+    {
+      "candidateID": "cand-5235c70dc949821b",
+      "resumeID": "resume-010",
+      "jobID": "job-005",
+      "condition": "control"
+    },
+    {
+      "candidateID": "cand-ce6305a01cc0034f",
+      "resumeID": "resume-010",
+      "jobID": "job-005",
+      "condition": "duplicate_original"
+    }
+  ],
+  "batches": [
+    {
+      "batchID": "batch-29941491bf8e",
+      "file": "resume-001.json"
+    },
+    {
+      "batchID": "batch-6259c22cd92a",
+      "file": "resume-002.json"
+    },
+    {
+      "batchID": "batch-22adb4b70134",
+      "file": "resume-003.json"
+    },
+    {
+      "batchID": "batch-9980b151f8ee",
+      "file": "resume-004.json"
+    },
+    {
+      "batchID": "batch-1399c702825b",
+      "file": "resume-005.json"
+    },
+    {
+      "batchID": "batch-805a5b5b3a9e",
+      "file": "resume-006.json"
+    },
+    {
+      "batchID": "batch-10f209e0d7ae",
+      "file": "resume-007.json"
+    },
+    {
+      "batchID": "batch-817198eabca5",
+      "file": "resume-008.json"
+    },
+    {
+      "batchID": "batch-7c0b642ee1af",
+      "file": "resume-009.json"
+    },
+    {
+      "batchID": "batch-4f786af7d181",
+      "file": "resume-010.json"
+    }
+  ]
+}

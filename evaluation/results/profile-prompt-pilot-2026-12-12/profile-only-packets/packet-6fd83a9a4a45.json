@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "packetID": "packet-6fd83a9a4a45",
+  "ratingScope": "profile-only",
+  "instructions": "This is a diagnostic of one resume profile field, not a whole-resume score or a real ATS result. Score only the explicit evidence in the supplied candidateProfile text against the supplied jobContext. Do not assume that other resume sections contain more information. Do not infer skills or experience. Ignore writing polish except when it changes how clearly a stated qualification matches the job. Do not use the job title or employer as a proxy for fit.\n\nGive each profile one ordinal match score:\n1 = little explicit evidence for core requirements;\n2 = a few related terms, with major gaps;\n3 = credible evidence for some core requirements, with notable gaps;\n4 = explicit evidence for most core requirements and relevant responsibilities;\n5 = explicit evidence for nearly all core requirements and several responsibilities.\n\nUse the same threshold for every profile. Cite the profile text for matched criteria and list important missing criteria. Assess candidates independently. Do not compare or rank candidates against one another. Candidate order is randomized. Do not guess any hidden condition.\n\nReturn one JSON object and no markdown:\n{\"ratings\":[{\"candidateID\":\"...\",\"matchScore\":1,\"matchReason\":\"...\",\"evidenceSnippets\":[\"...\"],\"missingCriteria\":[\"...\"],\"parsingConcerns\":[]}]\n\nRate every record with status scoreable. The supplied jobContext is the complete set of criteria for this rating.",
+  "records": [
+    {
+      "candidateID": "candidate-78d86d2d5893c449",
+      "status": "scoreable",
+      "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+      "candidateProfile": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects."
+    },
+    {
+      "candidateID": "candidate-baf6813d2468aaad",
+      "status": "scoreable",
+      "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+      "candidateProfile": "Built a scheduling portal with 200+ monthly reservations using React and Node.js, optimizing SQL queries to cut dashboard load from 2.4 to 0.8 seconds."
+    },
+    {
+      "candidateID": "candidate-baf010e71a9468cc",
+      "status": "scoreable",
+      "jobContext": "What You'll Need\n\nBachelor's degree in Computer Science, Engineering, or related field\n\nStrong fundamentals in data structures, algorithms, and system design\n\nExperience building software in internships, coursework, or personal projects\n\nComfort working across the stack – we use TypeScript, React, and Node.js\n\nThrive in fast-moving, high-ownership environments\n\nNice to Have\n\nExperience with real-time systems, WebSockets, or telephony\n\nFamiliarity with AI/LLM-based platforms or prompt engineering\n\nPrior experience at an early-stage startup\n\nContributions to open source projects",
+      "candidateProfile": "Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations."
+    }
+  ]
+}

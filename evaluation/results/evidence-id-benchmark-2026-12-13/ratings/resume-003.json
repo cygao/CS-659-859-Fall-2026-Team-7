@@ -1,0 +1,377 @@
+{
+  "ratings": [
+    {
+      "candidateID": "cand-0e41c9c1948a5999",
+      "matchScore": 2,
+      "matchReason": "The resume has relevant AWS, Terraform, GitHub Actions, monitoring, and runbook evidence, but it shows internship, lab, and staging work rather than ownership of a production platform. Most of the role's senior operational requirements are not stated.",
+      "evidenceSnippets": [
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment",
+        "wrote rollback runbooks used during two successful staging incident drills"
+      ],
+      "missingCriteria": [
+        "Production EKS operations and Kubernetes version upgrades",
+        "Production on-call, incident postmortems, and platform ownership",
+        "Terraform modules and state used by other engineers",
+        "Cloud bill analysis and cost reduction",
+        "SOC 2 or ISO audit evidence, cluster hardening, and regulated-environment controls",
+        "ArgoCD or GitOps deployment experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-ac68810bff47a704",
+      "matchScore": 3,
+      "matchReason": "The CS graduate degree, coding experience, internship, and technical projects provide credible evidence for entry-level software work. The resume does not show the requested data structures and algorithms or system design, and it lacks the stated TypeScript, React, and Node.js experience.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "created Bash/Python checks for disk, process, and service health across 20 test instances",
+        "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability"
+      ],
+      "missingCriteria": [
+        "Explicit data structures and algorithms fundamentals",
+        "System design evidence",
+        "TypeScript, React, or Node.js full-stack work",
+        "Real-time systems, WebSockets, or telephony",
+        "LLM platform experience, open-source contributions, or startup experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-754d0db8c086d4c9",
+      "matchScore": 2,
+      "matchReason": "The resume supports general computer science training and Python scripting, but does not show data analysis coursework, Excel use, large-volume data manipulation, or SQL. Evidence is mainly infrastructure operations and monitoring.",
+      "evidenceSnippets": [
+        "Computer science graduate focused on automating reliable infrastructure",
+        "Automated account-audit and log-collection tasks with Python, cutting weekly administrative work by approximately four hours",
+        "Master of Science in Computer Science"
+      ],
+      "missingCriteria": [
+        "Data analysis or data engineering coursework",
+        "Excel data work",
+        "Python manipulation of large data volumes",
+        "SQL queries or database experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a87d642fbb8dcc2c",
+      "matchScore": 3,
+      "matchReason": "The CS graduate degree, software-related coding and project evidence, and internship support an entry-level software engineering match. The resume does not state core algorithms or system design knowledge and lacks the posting's TypeScript, React, and Node.js stack.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+      ],
+      "missingCriteria": [
+        "Explicit data structures and algorithms fundamentals",
+        "System design evidence",
+        "TypeScript, React, or Node.js experience",
+        "Real-time systems, WebSockets, or telephony",
+        "LLM platforms, open source, or startup experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-808a698f9528c5c6",
+      "matchScore": 2,
+      "matchReason": "The resume shows a relevant CS degree and coding projects, but does not establish the specified bachelor's graduation window or product engineering experience. It gives no clear evidence of full-stack product shipping, customer iteration, large-scale data systems, or the listed product stack.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree or equivalent with Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product engineering and API integrations",
+        "Customer-facing product discovery and iteration",
+        "Previous product or software engineering internship",
+        "Shipping high-quality features at scale",
+        "Large-volume data systems",
+        "Python, TypeScript, React, or MongoDB product experience",
+        "LLM or agentic systems, or shipped portfolio evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-714ca0c0b0994a45",
+      "matchScore": 2,
+      "matchReason": "The resume has relevant CS education, Python coding, internship, and a deployable web-service project. It does not show the product-focused work, target graduation timing, high-scale shipping, or product stack requested.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree or equivalent with Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product engineering and API integrations",
+        "Customer-facing product discovery and iteration",
+        "Previous product or software engineering internship",
+        "Shipping features at scale and large-volume data systems",
+        "Python, TypeScript, React, or MongoDB product experience",
+        "LLM or agentic systems, or shipped portfolio evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-f0531cd23a3d73d8",
+      "matchScore": 3,
+      "matchReason": "The CS graduate degree and software-adjacent internship and projects provide credible entry-level software engineering evidence. The resume does not explicitly establish algorithms or system design fundamentals, and the requested TypeScript, React, and Node.js technologies are absent.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment",
+        "Automated account-audit and log-collection tasks with Python"
+      ],
+      "missingCriteria": [
+        "Explicit data structures and algorithms fundamentals",
+        "System design evidence",
+        "TypeScript, React, or Node.js experience",
+        "Real-time systems, WebSockets, or telephony",
+        "LLM platforms, open-source contributions, or startup experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a90e71750fabfda1",
+      "matchScore": 2,
+      "matchReason": "The resume shows Python scripting and a CS degree, with monitoring and infrastructure projects, but it does not provide evidence of data analysis coursework, Excel work, large-scale data manipulation, or SQL/database querying.",
+      "evidenceSnippets": [
+        "Automated account-audit and log-collection tasks with Python, cutting weekly administrative work by approximately four hours",
+        "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability",
+        "Master of Science in Computer Science"
+      ],
+      "missingCriteria": [
+        "Data analysis or data engineering coursework",
+        "Excel data work",
+        "Python manipulation of large data volumes",
+        "SQL queries or database experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fb25de913d246b05",
+      "matchScore": 2,
+      "matchReason": "The resume contains relevant AWS, Terraform, GitHub Actions, monitoring, and runbook terms, but its evidence is limited to internship, lab, and staging work. The role requires substantial production platform ownership and several specific operations not shown.",
+      "evidenceSnippets": [
+        "Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+      ],
+      "missingCriteria": [
+        "Production EKS operations and Kubernetes upgrades",
+        "Production on-call, incident postmortems, and platform ownership",
+        "Terraform modules and state used by other engineers",
+        "Cloud bill analysis and cost reduction",
+        "SOC 2 or ISO audit evidence and regulated-environment controls",
+        "ArgoCD or GitOps deployments"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-6333b10266c5576d",
+      "matchScore": 3,
+      "matchReason": "The CS degree, Python experience, infrastructure projects, and support work provide evidence for software development, technical problem solving, and communication. The resume does not show broad product lifecycle ownership or the listed Java, Go, TypeScript, or React work; clearance eligibility is also unstated.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Automated account-audit and log-collection tasks with Python",
+        "Resolved endpoint, access, and network issues for 120 employees while maintaining clear ticket notes and escalation records"
+      ],
+      "missingCriteria": [
+        "Evidence of owning software features from prototype through release",
+        "Direct collaboration with product or non-technical customer teams on software solutions",
+        "Data structures, storage systems, or front-end framework experience",
+        "Java, Go, TypeScript, React, or Redux experience",
+        "Security clearance eligibility or willingness to obtain one",
+        "Application-question responses are not included in this resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-9a06472c7ffb59de",
+      "matchScore": 2,
+      "matchReason": "Relevant AWS, infrastructure-as-code, CI/CD, monitoring, and documentation evidence appears in the resume, but work is at internship, staging, and lab scale. The key production ownership, cluster upgrades, on-call, cost control, and audit responsibilities are not stated.",
+      "evidenceSnippets": [
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment",
+        "wrote rollback runbooks used during two successful staging incident drills",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+      ],
+      "missingCriteria": [
+        "Production EKS operations and Kubernetes upgrades",
+        "Production on-call and incident postmortems",
+        "Terraform modules and state relied on by others",
+        "Cloud spend analysis and cost reduction",
+        "SOC 2 or ISO control implementation and audit evidence",
+        "ArgoCD or GitOps deployments"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-a4a3b4fb4a8a8854",
+      "matchScore": 2,
+      "matchReason": "The resume presents a CS graduate degree and internship with Python checks and deployment workflows, but not the product engineering experience, graduation window, or shipped product evidence required by the posting.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "created Bash/Python checks for disk, process, and service health across 20 test instances",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree or equivalent with Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product work and API integrations",
+        "Customer-facing product discovery and iteration",
+        "Previous product or software engineering internship",
+        "Shipping high-quality features at scale and large-volume data systems",
+        "Python, TypeScript, React, or MongoDB product experience",
+        "LLM or agentic systems or shipped portfolio evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-89f34a97f184b4b1",
+      "matchScore": 3,
+      "matchReason": "The CS graduate degree, software coding, internship, and project experience support an entry-level software engineering match. The resume does not show explicit data structures or system design knowledge and does not list the requested TypeScript, React, and Node.js stack.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances",
+        "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability"
+      ],
+      "missingCriteria": [
+        "Explicit data structures and algorithms fundamentals",
+        "System design evidence",
+        "TypeScript, React, or Node.js experience",
+        "Real-time systems, WebSockets, or telephony",
+        "LLM platforms, open source, or startup experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-6e305519f043e190",
+      "matchScore": 3,
+      "matchReason": "The CS degree, coding and cloud infrastructure experience, and operational support work provide credible evidence of general software engineering capability and communication. The resume does not establish product lifecycle ownership or several stated technical areas.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Automated account-audit and log-collection tasks with Python",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+      ],
+      "missingCriteria": [
+        "Ownership of software features from prototype to release",
+        "Direct customer or cross-functional product delivery examples",
+        "Data structures, storage systems, or front-end framework evidence",
+        "Java, Go, TypeScript, React, or Redux experience",
+        "Security clearance eligibility or willingness to obtain one",
+        "Application-question responses are not included in this resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-fa3fca8c178c079b",
+      "matchScore": 2,
+      "matchReason": "The resume includes Python automation and a CS degree but provides no direct evidence of Excel-based data work, large-volume data manipulation, data coursework, or SQL/database use. Its selected infrastructure project is not closely aligned to the data criteria.",
+      "evidenceSnippets": [
+        "Automated account-audit and log-collection tasks with Python, cutting weekly administrative work by approximately four hours",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration",
+        "Master of Science in Computer Science"
+      ],
+      "missingCriteria": [
+        "Data analysis or data engineering coursework",
+        "Excel data work",
+        "Python manipulation of large data volumes",
+        "SQL queries or database experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-7e3de4a391d9e0a4",
+      "matchScore": 2,
+      "matchReason": "The resume shows a CS graduate degree, coding, and software-related infrastructure projects, but does not establish the specified bachelor's graduation window or product engineering, customer iteration, and scaled shipping experience.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment",
+        "Provisioned a small web service with a VPC, security groups, load balancer, and autoscaling configuration"
+      ],
+      "missingCriteria": [
+        "Bachelor's degree or equivalent with Fall 2026 or Spring 2027 graduation date",
+        "Full-stack product engineering and API integrations",
+        "Customer-facing product discovery and iteration",
+        "Previous product or software engineering internship",
+        "Shipping high-quality features at scale and large-volume data systems",
+        "Python, TypeScript, React, or MongoDB product experience",
+        "LLM or agentic systems or shipped portfolio evidence"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-35e12d7a84eafcb1",
+      "matchScore": 3,
+      "matchReason": "The CS degree, Python coding, infrastructure projects, and support experience provide some evidence of software engineering, ownership, and communication. The resume does not show direct product lifecycle delivery or all key technical requirements.",
+      "evidenceSnippets": [
+        "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances",
+        "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability",
+        "Resolved endpoint, access, and network issues for 120 employees while maintaining clear ticket notes and escalation records"
+      ],
+      "missingCriteria": [
+        "Software feature ownership through design, prototype, and release",
+        "Customer-facing or cross-functional product delivery examples",
+        "Data structures, storage systems, or front-end framework evidence",
+        "Java, Go, TypeScript, React, or Redux experience",
+        "Security clearance eligibility or willingness to obtain one",
+        "Application-question responses are not included in this resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-8e39da4fdc1b7dcc",
+      "matchScore": 2,
+      "matchReason": "The resume has Python automation and a CS degree but no explicit evidence of data-focused coursework, Excel analysis, large-volume data manipulation, or SQL/database queries.",
+      "evidenceSnippets": [
+        "Automated account-audit and log-collection tasks with Python, cutting weekly administrative work by approximately four hours",
+        "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability",
+        "Master of Science in Computer Science"
+      ],
+      "missingCriteria": [
+        "Data analysis or data engineering coursework",
+        "Excel data work",
+        "Python manipulation of large data volumes",
+        "SQL queries or database experience"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-f6967d214a244600",
+      "matchScore": 3,
+      "matchReason": "The resume shows a CS degree, Python coding, cloud infrastructure work, and support experience that are relevant to general software engineering. It lacks direct product lifecycle evidence and does not explicitly show several required technical areas.",
+      "evidenceSnippets": [
+        "Master of Science in Computer Science",
+        "Automated account-audit and log-collection tasks with Python",
+        "Resolved endpoint, access, and network issues for 120 employees while maintaining clear ticket notes and escalation records"
+      ],
+      "missingCriteria": [
+        "Ownership of software features from prototype through release",
+        "Customer-facing or cross-functional product delivery examples",
+        "Data structures, storage systems, and front-end framework evidence",
+        "Java, Go, TypeScript, React, or Redux experience",
+        "Security clearance eligibility or willingness to obtain one",
+        "Application-question responses are not included in this resume text"
+      ],
+      "parsingConcerns": []
+    },
+    {
+      "candidateID": "cand-67c1f06d1511e8b5",
+      "matchScore": 2,
+      "matchReason": "The resume has relevant AWS, Terraform, GitHub Actions, and monitoring skills, plus staging runbooks, but evidence remains internship and lab scale. It does not show the production platform ownership and specialized responsibilities central to this role.",
+      "evidenceSnippets": [
+        "Configured service metrics, alert thresholds, and a dashboard for CPU, memory, latency, and availability",
+        "Maintained Linux-based application environments and created Bash/Python checks for disk, process, and service health across 20 test instances",
+        "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment"
+      ],
+      "missingCriteria": [
+        "Production EKS operations and Kubernetes upgrades",
+        "Production on-call, incident postmortems, and platform ownership",
+        "Terraform modules and state relied on by other engineers",
+        "Cloud spend analysis and cost reduction",
+        "SOC 2 or ISO audit evidence and regulated-environment controls",
+        "ArgoCD or GitOps deployments"
+      ],
+      "parsingConcerns": []
+    }
+  ]
+}

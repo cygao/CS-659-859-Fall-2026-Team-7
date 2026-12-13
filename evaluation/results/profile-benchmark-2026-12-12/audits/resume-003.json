@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-41d5cc7a5bdc6b27",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-02c67983695c76ac",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-def49e43b9d4b117",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-03c733631ae72d8a",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-f060576faa89e9ef",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    }
+  ]
+}

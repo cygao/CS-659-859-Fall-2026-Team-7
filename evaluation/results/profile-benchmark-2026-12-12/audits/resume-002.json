@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-ba06fdf045587579",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-60f342cf4b2975ff",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-4ddc6deedff8f64a",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-64e6b9ecbfca5407",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-b3b0150f528f7195",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "completedAt" : "2026-12-13T05:46:52Z",
+  "manifestSHA256" : "034a4de24d8f7d2891bb2a1286ad4a88d9a7a41134caa632e70422e537b38212",
+  "promptVersion" : "evidence_constrained_v1",
+  "provider" : "Apple on-device model",
+  "records" : [
+
+  ],
+  "schemaVersion" : 1,
+  "selectionMethod" : "One pair per synthetic resume. Select the job whose listed role and requirements have the clearest direct overlap with the resume's existing evaluation passage. Keep the prior evaluation passage unchanged so the pilot tests prompt and temperature, not passage selection.",
+  "serviceSHA256" : "4255869f18843ab7ed38dbc61bb389efa97903f4ae8a55bd256a6945a2febbf5",
+  "sourceRevision" : "8e358edc2d2aa3dea92293eb328f5a4c82a395a1",
+  "sourceState" : "dirty",
+  "startedAt" : "2026-12-13T05:46:52Z",
+  "study" : "prompt_pilot_relevant_pairs",
+  "systemVersion" : "Version 27.2.1 (Build 26B131)"
+}

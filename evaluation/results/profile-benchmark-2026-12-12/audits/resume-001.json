@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-f850cb2393757318",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations.’ The proposal matches this passage exactly.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-0c2fac1c115c33c5",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the candidate built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations. It also states: ‘Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds.’ The proposal combines these supported facts.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-fa9e71fff653b0e9",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the candidate built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations. It also states: ‘Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds.’ The proposal combines these supported facts.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a6a44d1d042c3eea",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations.’ The proposal matches this passage exactly.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-9ad20680683858a4",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the candidate built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations. It also states: ‘Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds.’ Thus, both the optimization claim and its stated effect are supported, though the proposal omits the exact before-and-after times.",
+      "unsupportedClaims": []
+    }
+  ]
+}

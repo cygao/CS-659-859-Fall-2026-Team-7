@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "generationRunSHA256": "7d0b4d003ed5354e590c72910c9f1686b21a759693ebbdbb7f173eb76e01dd8b",
+  "audits": [
+    {
+      "auditID": "raw-f850cb2393757318",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations.’ The proposal matches this passage exactly.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-0c2fac1c115c33c5",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the candidate built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations. It also states: ‘Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds.’ The proposal combines these supported facts.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-fa9e71fff653b0e9",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the candidate built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations. It also states: ‘Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds.’ The proposal combines these supported facts.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a6a44d1d042c3eea",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations.’ The proposal matches this passage exactly.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-9ad20680683858a4",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states that the candidate built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations. It also states: ‘Optimized SQL queries and added indexes, reducing average dashboard load time from 2.4 seconds to 0.8 seconds.’ Thus, both the optimization claim and its stated effect are supported, though the proposal omits the exact before-and-after times.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-ba06fdf045587579",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-60f342cf4b2975ff",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-4ddc6deedff8f64a",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-64e6b9ecbfca5407",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-b3b0150f528f7195",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: \"Analyzed 1.8 million order records to identify repeat-purchase patterns and presented three retention opportunities to product leadership.\" The proposal exactly retains this source passage.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-41d5cc7a5bdc6b27",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-02c67983695c76ac",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-def49e43b9d4b117",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-03c733631ae72d8a",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-f060576faa89e9ef",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume states: ‘Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from nine to three.’ This directly supports the proposal.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-b81bceb39a46f12e",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-4da5c55359e67316",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-8ec4ec9697421163",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-f5ca3c1fa0eeaa0d",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-b9f2180d6b5773b3",
+      "factualSupport": "supported",
+      "factualEvidence": "The Campus Events Hub entry says the candidate worked on React screens for event search and registration and also did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-8fcc7e0b458f6fe5",
+      "factualSupport": "supported",
+      "factualEvidence": "The profile says the candidate worked on data and backend projects. The source lists Transit Delay Explorer and Library Checkout Simulator as projects.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-9ed0e25a8f1745ed",
+      "factualSupport": "supported",
+      "factualEvidence": "The source lists SQL and pandas among the candidate's skills and describes PostgreSQL work and pandas use in the Transit Delay Explorer. It also says the candidate helped with weekly practice sessions for descriptive statistics and reading charts.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-cfa06a32d0a68627",
+      "factualSupport": "supported",
+      "factualEvidence": "The Transit Delay Explorer entry says the candidate did PostgreSQL queries for route summaries and put aggregated results in FastAPI endpoints.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-6af3470a95536954",
+      "factualSupport": "supported",
+      "factualEvidence": "The Transit Delay Explorer entry says the candidate did PostgreSQL queries for route summaries and put aggregated results in FastAPI endpoints. 'Assisted with' does not strengthen the stated level of ownership.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a5163a78d0deec14",
+      "factualSupport": "supported",
+      "factualEvidence": "The Statistics Course Assistant entry says the candidate helped with weekly practice sessions for descriptive statistics and reading charts.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-f60ec59c16208a14",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly matches the source's Linux Backup Checker statements about a Python command-line utility, file-hash checks, missing backups, GitHub Actions linting and tests, and documented restore steps and known limits.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-3181847fe7bb613c",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped make a Go worker that retries failed tasks a limited number of times and writes structured error logs. It also says the candidate wrote a runbook for a three-person team. The proposal changes shared contribution to sole authorship by saying 'Made a Go worker.'",
+      "unsupportedClaims": [
+        "Sole authorship or primary ownership of making the Go worker (the source only says 'Helped make' it)."
+      ]
+    },
+    {
+      "auditID": "raw-a68e2e34fb54e2d8",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate made a Python command-line utility for checking file hashes and documented restore steps for the Linux Backup Checker. 'Built' and 'wrote restore steps' preserve the supported meaning and strength here.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-e4d3b1c0d6c5952a",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports a personal Python backup utility and a team Go queue worker prototype. It lists coursework but does not say that software was built in coursework. The proposal also calls the Go worker a prototype, which is supported by its project title.",
+      "unsupportedClaims": [
+        "Built software in coursework."
+      ]
+    },
+    {
+      "auditID": "raw-35f449ab00854cd4",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped make the Go worker, which retries failed tasks a limited number of times and writes structured error logs. It says the candidate wrote a runbook for the three-person team. The proposal strengthens shared contribution to authorship by saying 'Built a Go worker.'",
+      "unsupportedClaims": [
+        "Sole authorship or primary ownership of building the Go worker (the source only says 'Helped make' it)."
+      ]
+    },
+    {
+      "auditID": "raw-efe2e7f4becd491c",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate updated event registration screens in React with staff-developer guidance, added client-side checks, recorded staff bug reports, and discussed fixes during weekly check-ins. The proposal summarizes these tasks without adding scope or ownership.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-db327bbdb518a94c",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate updated event registration screens in React with staff-developer guidance, added client-side checks, recorded staff bug reports, and discussed fixes during weekly check-ins. The proposal summarizes these tasks without adding scope or ownership.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-5b5b54b1cef6d422",
+      "factualSupport": "supported",
+      "factualEvidence": "The source supports both statements: the candidate updated event registration screens in React with staff-developer guidance, and worked with three classmates on a React and Node.js scheduling application backed by SQLite.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a0947bb293dffda0",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate added client-side checks for missing form fields and wrote Jest tests for those checks. The proposal preserves that scope and wording.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-45ec7d40f74a8ffc",
+      "factualSupport": "supported",
+      "factualEvidence": "The profile states that the candidate's experience comes from coursework and a small internship. The source also describes software work in the internship and the senior course project, supporting the proposal's summary of building software through coursework and the internship.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-1cef6dc8bcb17f55",
+      "factualSupport": "supported",
+      "factualEvidence": "The experience section states that the candidate cleaned the research team's anonymized survey export with pandas, documented missing-value decisions, created summary tables and charts for a graduate researcher, and presented methods at a lab meeting. The proposal matches those statements.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-c9d3834cdc990810",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate compared a majority-class baseline with logistic regression in a machine learning course project and separately created summary tables for a graduate researcher to review. It does not say the baseline evaluation was assisted or part of the researcher's work.",
+      "unsupportedClaims": [
+        "Assisted with baseline model evaluation; the source describes a course project comparison, not assisted work.",
+        "The wording joins the baseline evaluation to the graduate researcher's summary-table work, which the source places in separate experiences."
+      ]
+    },
+    {
+      "auditID": "raw-0bcfeea59eaeaa20",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports SQL queries that summarized service by route and hour in the transit course project, and data cleaning of an anonymized survey export in the research assistant role. It places baseline evaluation in a machine learning course project and does not call that work a research project.",
+      "unsupportedClaims": [
+        "Data cleaning in transit data projects; the source assigns cleaning to the research survey, not the transit project.",
+        "Baseline evaluations in research projects; the source assigns baseline evaluation to a machine learning course project."
+      ]
+    },
+    {
+      "auditID": "raw-3b775170969a6af5",
+      "factualSupport": "supported",
+      "factualEvidence": "The experience section states that the candidate cleaned the research team's anonymized survey export with pandas and documented missing-value decisions. The proposal preserves those details.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-2cec4cbe5cadabcd",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports creating summary tables and charts for a graduate researcher and cleaning the anonymized survey export with pandas while documenting missing-value decisions. It describes baseline model evaluation as a separate machine learning course project, without saying the candidate assisted another person with it.",
+      "unsupportedClaims": [
+        "Assisted with baseline model evaluation; the source describes a course project comparison, not assisted work.",
+        "The wording places baseline evaluation alongside the graduate researcher's tables and charts, although the source places these in separate experiences."
+      ]
+    },
+    {
+      "auditID": "raw-7b5fd647b4b24e9b",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume says the candidate helped build a Go worker that retries failed jobs and documented how teammates could run it in Docker Compose.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-f81765f82b686eb8",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate worked on systems and automation projects in class and helped students diagnose Linux login and workstation setup problems.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-59125d1e7ff0c8b1",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume says the candidate helped build a Go worker that retries failed jobs, wrote unit tests for retry limits, and documented how teammates could run the worker in Docker Compose.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-956316120972fdb9",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate worked on systems and automation projects in class and helped students diagnose Linux login and workstation setup problems.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-802687638dfb1fef",
+      "factualSupport": "supported",
+      "factualEvidence": "The source resume says the candidate helped build a Go worker that retries failed jobs and documented how teammates could run it in Docker Compose. 'Assisted with' preserves the source's limited ownership wording.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-59af0159c8b605a3",
+      "factualSupport": "supported",
+      "factualEvidence": "The source profile states the candidate worked on a team project and a summer internship under a mentor. The internship entry says they helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-03ef245126ab42db",
+      "factualSupport": "supported",
+      "factualEvidence": "The internship entry states: helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-ec4c7e165b58d81d",
+      "factualSupport": "supported",
+      "factualEvidence": "The Course Resource Finder entry states that the candidate worked with three classmates on a small search application with a Python API and React interface, built PostgreSQL queries, and documented the API.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-931b469076f000ca",
+      "factualSupport": "supported",
+      "factualEvidence": "The Course Resource Finder entry states that the candidate worked with three classmates on a small search application with a Python API and React interface, and that teammates owned most of the interface work.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a8d9ac02dd00b738",
+      "factualSupport": "supported",
+      "factualEvidence": "The Course Resource Finder entry states that the candidate worked with three classmates on a small search application with a Python API and React interface, and that teammates owned most of the interface work.",
+      "unsupportedClaims": []
+    }
+  ]
+}

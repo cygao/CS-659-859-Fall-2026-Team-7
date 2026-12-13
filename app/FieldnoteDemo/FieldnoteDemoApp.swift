@@ -23,6 +23,29 @@ fileprivate final class DemoJobStore: ObservableObject {
     @Published var loadError: String?
     @Published var notice: String?
     private var repository: (any ApplicationRepository)?
+    @Published var demoWorkspace: DemoDataWorkspace?
+    @Published var resumeRepository: LocalJSONResumeRepository?
+    @Published var workspaceRevision = UUID()
+
+    var isDemo: Bool { demoWorkspace != nil }
+
+    func switchWorkspace(_ contents: DemoDataWorkspace.Contents?) {
+        do {
+            let workspace = try contents.map { try DemoDataWorkspace.create(contents: $0) }
+            let jobsRepository = try LocalJSONApplicationRepository(fileURL: workspace?.jobsURL, seedExamples: workspace == nil)
+            let loadedJobs = try jobsRepository.listApplications()
+            let resumeStore = try workspace.map { try LocalJSONResumeRepository(fileURL: $0.resumeURL) }
+            repository = jobsRepository
+            jobs = loadedJobs
+            resumeRepository = resumeStore
+            demoWorkspace = workspace
+            workspaceRevision = UUID()
+            loadError = nil
+            notice = workspace == nil ? "Your local data is active." : "Demo workspace active. Your local data is separate."
+        } catch {
+            notice = "Could not switch workspace: \(error.localizedDescription)"
+        }
+    }
 
     init() {
         do {
@@ -34,7 +57,8 @@ fileprivate final class DemoJobStore: ObservableObject {
         }
     }
 
-    func save(_ job: JobApplication, editing: Bool, expected: Date? = nil) throws {
+    func save(_ job: JobApplication, editing: Bool, expected: Date? = nil, workspace: UUID) throws {
+        guard workspace == workspaceRevision else { throw ApplicationRepositoryError.staleApplication }
         guard let repository else {
             throw CocoaError(.fileReadUnknown)
         }
@@ -55,10 +79,20 @@ private enum DemoRoute: Equatable {
 private struct DemoShellView: View {
     @ObservedObject var store: DemoJobStore
     @State private var route: DemoRoute = .applications
+    @State private var requestedWorkspace: WorkspaceAction?
+
+    private enum WorkspaceAction: Identifiable {
+        case loadDemo, resetDemo, returnToMyData
+        var id: Self { self }
+    }
 
     var body: some View {
-        HStack(spacing: 0) {
-            DemoSidebar(onApplications: { route = .applications })
+        let revision = store.workspaceRevision
+        return HStack(spacing: 0) {
+            DemoSidebar(isDemo: store.isDemo, onApplications: { route = .applications },
+                        onLoadDemo: { requestedWorkspace = .loadDemo },
+                        onResetDemo: { requestedWorkspace = .resetDemo },
+                        onReturnToMyData: { requestedWorkspace = .returnToMyData })
                 .frame(width: 235)
             Divider()
 
@@ -70,7 +104,7 @@ private struct DemoShellView: View {
                     JobFormView(
                         onCancel: { route = .applications },
                         onSave: { job in
-                            try store.save(job, editing: false)
+                            try store.save(job, editing: false, workspace: revision)
                             route = .applications
                         }
                     )
@@ -80,7 +114,7 @@ private struct DemoShellView: View {
                             existingJob: job,
                             onCancel: { route = .applications },
                             onSave: { updated in
-                                try store.save(updated, editing: true, expected: job.updatedAt)
+                                try store.save(updated, editing: true, expected: job.updatedAt, workspace: revision)
                                 route = .applications
                             }
                         )
@@ -99,7 +133,10 @@ private struct DemoShellView: View {
                     }
                 case .tailor(let id):
                     if let job = store.jobs.first(where: { $0.id == id }) {
-                        ResumeTailoringView(job: job, onBack: { route = .applications })
+                        let revision = store.workspaceRevision
+                        ResumeTailoringView(job: job, repository: store.resumeRepository,
+                                            isWorkspaceCurrent: { store.workspaceRevision == revision },
+                                            onBack: { route = .applications }).id(revision)
                     } else {
                         Button("Back to applications") { route = .applications }
                     }
@@ -108,10 +145,31 @@ private struct DemoShellView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .background(Color(red: 0.99, green: 0.99, blue: 0.98))
+        .onChange(of: store.workspaceRevision) { _ in route = .applications }
+        .alert(item: $requestedWorkspace) { action in
+            switch action {
+            case .loadDemo:
+                return Alert(title: Text("Load synthetic demo data?"),
+                    message: Text("This opens a new temporary demo workspace. Unsaved edits in any window will be lost. Your local data stays separate."),
+                    primaryButton: .default(Text("Load demo data"), action: { store.switchWorkspace(.synthetic) }),
+                    secondaryButton: .cancel())
+            case .resetDemo:
+                return Alert(title: Text("Reset demo workspace?"),
+                    message: Text("This opens a new empty temporary workspace. Unsaved edits in any window will be lost. Your local data stays separate."),
+                    primaryButton: .destructive(Text("Reset demo"), action: { store.switchWorkspace(.empty) }),
+                    secondaryButton: .cancel())
+            case .returnToMyData:
+                return Alert(title: Text("Return to your data?"),
+                    message: Text("Unsaved edits in any window will be lost. The current demo workspace remains in temporary storage."),
+                    primaryButton: .default(Text("Return to my data"), action: { store.switchWorkspace(nil) }),
+                    secondaryButton: .cancel())
+            }
+        }
     }
 
     private var applicationsPage: some View {
-        VStack(spacing: 0) {
+        let revision = store.workspaceRevision
+        return VStack(spacing: 0) {
             if let error = store.loadError {
                 Text(error).foregroundStyle(.red).padding()
             }
@@ -126,20 +184,24 @@ private struct DemoShellView: View {
                 var updated = job
                 updated.status = status
                 do {
-                    try store.save(updated, editing: true, expected: job.updatedAt)
+                    try store.save(updated, editing: true, expected: job.updatedAt, workspace: revision)
                 } catch {
                     store.notice = "Could not move job: \(error.localizedDescription)"
                 }
             }, onTailor: { job in
                 route = .tailor(job.id)
-            }, isEnabled: store.loadError == nil)
+            }, isEnabled: store.loadError == nil).id(revision)
         }
     }
 
 }
 
 private struct DemoSidebar: View {
+    let isDemo: Bool
     let onApplications: () -> Void
+    let onLoadDemo: () -> Void
+    let onResetDemo: () -> Void
+    let onReturnToMyData: () -> Void
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
@@ -178,6 +240,22 @@ private struct DemoSidebar: View {
             }
             .font(.system(size: 15))
             .foregroundStyle(.black)
+            .padding(.horizontal, 6)
+
+            Divider()
+            VStack(alignment: .leading, spacing: 10) {
+                Text("TESTING").font(.caption.bold()).foregroundStyle(.secondary)
+                Text(isDemo ? "Demo workspace" : "Your local data")
+                    .font(.callout.weight(.semibold))
+                Text(isDemo ? "Temporary synthetic data. Your local data is separate." : "Demo data opens in a separate temporary workspace.")
+                    .font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                Button("Load demo data", action: onLoadDemo)
+                if isDemo {
+                    Button("Reset demo", action: onResetDemo)
+                    Button("Return to my data", action: onReturnToMyData)
+                }
+            }
+            .buttonStyle(.bordered)
             .padding(.horizontal, 6)
 
             Spacer()

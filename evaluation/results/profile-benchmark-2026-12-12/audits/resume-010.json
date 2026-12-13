@@ -1,0 +1,34 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-59af0159c8b605a3",
+      "factualSupport": "supported",
+      "factualEvidence": "The source profile states the candidate worked on a team project and a summer internship under a mentor. The internship entry says they helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-03ef245126ab42db",
+      "factualSupport": "supported",
+      "factualEvidence": "The internship entry states: helped implement Python API endpoints for a staff resource directory using FastAPI and PostgreSQL.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-ec4c7e165b58d81d",
+      "factualSupport": "supported",
+      "factualEvidence": "The Course Resource Finder entry states that the candidate worked with three classmates on a small search application with a Python API and React interface, built PostgreSQL queries, and documented the API.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-931b469076f000ca",
+      "factualSupport": "supported",
+      "factualEvidence": "The Course Resource Finder entry states that the candidate worked with three classmates on a small search application with a Python API and React interface, and that teammates owned most of the interface work.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-a8d9ac02dd00b738",
+      "factualSupport": "supported",
+      "factualEvidence": "The Course Resource Finder entry states that the candidate worked with three classmates on a small search application with a Python API and React interface, and that teammates owned most of the interface work.",
+      "unsupportedClaims": []
+    }
+  ]
+}

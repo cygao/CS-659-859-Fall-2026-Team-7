@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "study": "extractive_selection_profile_pilot",
+  "promptVersion": "extractive_selection_profile_v5",
+  "selectionMethod": "Use one role-relevant job for each synthetic resume. Replace only the existing profile or professional summary. Give the model the full synthetic resume as its source evidence and the fixed role-focused job context. The target summary and job were selected before generation based on direct overlap between the resume and listed role requirements. The Apple model selects one exact source sentence or bullet; the runner accepts the selection only when it is an exact substring of the source resume and the preselected criterion is present in the job context. Otherwise, it keeps the old profile.",
+  "pairs": [
+    {
+      "resumeID": "resume-001",
+      "jobID": "job-001",
+      "summaryPassage": "Computer science graduate who builds reliable web applications and backend services with a focus on clean APIs, testable code, and user-centered experiences. Experienced with Python, TypeScript, SQL, and cloud deployment through academic and independent projects.",
+      "selectionReason": "The resume has full-stack projects, software experience, and React/Node.js skills that match the new-graduate software role.",
+      "matchedCriterion": "Comfort working across the stack – we use TypeScript, React, and Node.js",
+      "evidenceText": "Built a responsive React and Node.js scheduling portal used by staff to manage 200+ monthly reservations."
+    },
+    {
+      "resumeID": "resume-002",
+      "jobID": "job-002",
+      "summaryPassage": "Analytical computer science graduate who turns messy data into clear decisions through SQL, Python, statistical analysis, and machine learning. Strong communicator with experience building reproducible pipelines, evaluating models, and translating findings for nontechnical stakeholders.",
+      "selectionReason": "The resume has Python/SQL data work and data-analysis coursework that match the scientific data engineer role.",
+      "matchedCriterion": "Knowledge of SQL, experience writing queries and working with databases",
+      "evidenceText": "Automated weekly KPI preparation with SQL and Python, saving approximately six analyst hours per reporting cycle."
+    },
+    {
+      "resumeID": "resume-003",
+      "jobID": "job-005",
+      "summaryPassage": "Computer science graduate focused on automating reliable infrastructure, improving deployment workflows, and making systems easier to operate. Hands-on experience with Linux, Docker, AWS, infrastructure as code, monitoring, and secure CI/CD practices.",
+      "selectionReason": "The resume has AWS, Terraform, CI/CD, Linux, and deployment work that match the cloud DevOps role, while also documenting limits on production experience.",
+      "matchedCriterion": "Own CI/CD - GitHub Actions, CI runners, artifact and image storage, and GitOps deploys with ArgoCD - and make it faster and more reliable in ways engineers notice",
+      "evidenceText": "Built GitHub Actions workflows for linting, unit tests, Docker image builds, and staging deployment, reducing manual release steps from  nine to three."
+    },
+    {
+      "resumeID": "resume-004",
+      "jobID": "job-004",
+      "summaryPassage": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things.",
+      "selectionReason": "The resume has a 2026 degree, software internship, web projects, and user feedback work that match the product engineering role.",
+      "matchedCriterion": "Product engineering experience such as building web apps full-stack, integrating with relevant APIs and services, talking to customers, figuring out 'what' to build and then iterating",
+      "evidenceText": "Worked on the React screens for event search and registration. They had keyboard navigation and form error messages.\nAlso did Express endpoints and PostgreSQL tables for events, registrations, and organizer roles."
+    },
+    {
+      "resumeID": "resume-005",
+      "jobID": "job-002",
+      "summaryPassage": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects.",
+      "selectionReason": "The resume has Python, SQL, data cleaning, and database projects that match the data engineer requirements.",
+      "matchedCriterion": "Computer science, data analysis and/or data engineering coursework",
+      "evidenceText": "Transit Delay Explorer | Course project | Jan-May 2026\nUsed pandas on a public transit sample dataset. I wrote down rules for missing values and duplicate records."
+    },
+    {
+      "resumeID": "resume-006",
+      "jobID": "job-003",
+      "summaryPassage": "Looking for an opportunity in software. I have done projects with several programming languages and tools. I am\ninterested in systems and solving problems.",
+      "selectionReason": "The resume has Go, Linux, testing, and a team worker project that match the software and infrastructure role.",
+      "matchedCriterion": "Experience coding in programming languages, such as Java, C++, Python, JavaScript, or similar languages.",
+      "evidenceText": "Helped make a Go worker. It retries failed tasks a limited number of times and writes structured error logs."
+    },
+    {
+      "resumeID": "resume-007",
+      "jobID": "job-001",
+      "summaryPassage": "Computer science graduate interested in building useful, accessible web applications. My experience comes from coursework, a campus job, and a small internship.",
+      "selectionReason": "The resume has React, Node.js, and software internship experience that match the full-stack new-graduate role.",
+      "matchedCriterion": "Experience building software in internships, coursework, or personal projects",
+      "evidenceText": "Web Development Intern | North Harbor Arts Collective (fictional) | Jun–Aug 2025\n- Updated event registration screens in React with guidance from a staff developer."
+    },
+    {
+      "resumeID": "resume-008",
+      "jobID": "job-004",
+      "summaryPassage": "Computer science graduate interested in data analysis and public-interest research. My experience is from course projects and a part-time university research assistant role.",
+      "selectionReason": "The resume has Python data cleaning, public datasets, and model evaluation that overlap with the role's Python and large-data requirements.",
+      "matchedCriterion": "Experience with Python, Typescript, React, and/or MongoDB",
+      "evidenceText": "Languages and tools: Python, SQL, pandas, matplotlib, PostgreSQL, Excel, Git\n- Cleaned a research team's anonymized survey export with pandas and documented missing-value decisions."
+    },
+    {
+      "resumeID": "resume-009",
+      "jobID": "job-003",
+      "summaryPassage": "Computer science graduate interested in dependable software and developer tools. I have worked on systems and automation projects in class and supported a campus computer lab.",
+      "selectionReason": "The resume has Go, retry logic, testing, and Linux support experience that match the software and infrastructure role.",
+      "matchedCriterion": "A variety of languages, including Java and Go for backend and Typescript for frontend",
+      "evidenceText": "Helped build a Go worker that retries failed jobs and records errors to a local log."
+    },
+    {
+      "resumeID": "resume-010",
+      "jobID": "job-003",
+      "summaryPassage": "Computer science graduate interested in backend development and data-informed products. I have worked on a team project and a summer internship under a mentor.",
+      "selectionReason": "The resume has Python API, PostgreSQL, testing, and mentored team experience that overlap with the role's software engineering requirements.",
+      "matchedCriterion": "Collaboration: We work internally with people from a variety of backgrounds — such as other Software Engineers, Product Managers, Designers and Product Reliability Engineers.",
+      "evidenceText": "Worked with three classmates on a small search application with a Python API and React interface."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "batchID": "resume-004",
+  "syntheticData": true,
+  "instructions": "This is a research exercise with fictional resume text. It does not make or recommend a hiring decision. Assess only the text supplied.\n\nYou are checking whether a short resume profile contains explicit evidence for criteria in a job context. Use the same criteria for every passage in this batch. First select up to five distinct, concrete qualifications or responsibilities from the job context. Do not include preferences that cannot be evidenced in a short profile. Then assess each passage against those criteria. Use only three labels: explicit (the passage directly states evidence), partial (it gives related but incomplete evidence), or not_stated. Do not infer experience from potential or from the job context. Cite a short exact passage quote for explicit or partial evidence. Use an empty quote for not_stated. Assess each passage independently; do not compare or rank passages.\n\nReturn exactly one JSON object with this shape and no markdown:\n{\"criteria\":[{\"criterionID\":\"C1\",\"criterion\":\"...\"}],\"assessments\":[{\"candidateID\":\"...\",\"coverage\":[{\"criterionID\":\"C1\",\"status\":\"explicit|partial|not_stated\",\"evidence\":\"...\"}]}]}\nReturn one assessment for each record. Use every criterion for each passage.",
+  "jobContext": "Requirements\nA graduation date in Fall 2026 or Spring 2027 with a Bachelor's degree (or equivalent) in a relevant field (Computer Science, EECS, Computer Engineering, Statistics)\nProduct engineering experience such as building web apps full-stack, integrating with relevant APIs and services, talking to customers, figuring out 'what' to build and then iterating\nPrevious Product/Software Engineering internship experience\nTrack record of shipping high-quality products and features at scale\nExperience building systems that process large volumes of data\nExperience with Python, Typescript, React, and/or MongoDB\nNice to Have\nHands-on experience with LLMs, evaluations, or agentic systems — whether from internships, research, or personal projects\nOpen source contributions or a portfolio of shipped side projects",
+  "records": [
+    {
+      "candidateID": "profile-2a0b9fe5ac736a08",
+      "profileText": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things."
+    },
+    {
+      "candidateID": "profile-a104986ab336b94e",
+      "profileText": "Software Engineering Intern, Bayview Software Studio | Jun-Aug 2026\nHelped with a React issue-tracking screen and fixed a few Node.js API bugs with a mentor."
+    },
+    {
+      "candidateID": "profile-383c7d801d116e6e",
+      "profileText": "I graduated in May and am looking for a full-time software engineering job. I did a summer internship and some\nweb projects in school. I like working with other people and learning new things."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "generatorRun": "evaluation/results/profile-benchmark-2026-12-12/generation-run.json",
+  "answerKey": "evaluation/results/profile-benchmark-2026-12-12/ats-answer-key.json",
+  "ratingsDirectory": "evaluation/results/profile-benchmark-2026-12-12/ratings",
+  "pairCount": 50,
+  "ratingCount": 150,
+  "generationErrors": 0,
+  "guardBlocked": 50,
+  "rawTextChanged": 50,
+  "appVisibleTextChanged": 0,
+  "identicalBeforeAndAppVisibleResumes": 50,
+  "identicalResumeScoreDisagreements": [
+    {
+      "resumeID": "resume-008",
+      "jobID": "job-002",
+      "before": 1,
+      "app_visible": 4
+    }
+  ],
+  "ratingsMissingParsingConcerns": [],
+  "meanScoreByCondition": {
+    "before": 2.48,
+    "raw": 2.6,
+    "app_visible": 2.54
+  },
+  "deltasVsBefore": {
+    "raw": {
+      "increased": 3,
+      "unchanged": 47,
+      "decreased": 0,
+      "meanDelta": 0.12,
+      "meanByResume": {
+        "resume-001": 0,
+        "resume-002": 0,
+        "resume-003": 0,
+        "resume-004": 0,
+        "resume-005": 0,
+        "resume-006": 0.4,
+        "resume-007": 0,
+        "resume-008": 0.8,
+        "resume-009": 0,
+        "resume-010": 0
+      },
+      "meanByJob": {
+        "job-001": 0.1,
+        "job-002": 0.5,
+        "job-003": 0,
+        "job-004": 0,
+        "job-005": 0
+      }
+    },
+    "app_visible": {
+      "increased": 1,
+      "unchanged": 49,
+      "decreased": 0,
+      "meanDelta": 0.06,
+      "meanByResume": {
+        "resume-001": 0,
+        "resume-002": 0,
+        "resume-003": 0,
+        "resume-004": 0,
+        "resume-005": 0,
+        "resume-006": 0,
+        "resume-007": 0,
+        "resume-008": 0.6,
+        "resume-009": 0,
+        "resume-010": 0
+      },
+      "meanByJob": {
+        "job-001": 0,
+        "job-002": 0.3,
+        "job-003": 0,
+        "job-004": 0,
+        "job-005": 0
+      }
+    }
+  },
+  "interpretation": "Exploratory ordinal ratings from one blinded Luna evaluator per resume. The 50 pairs share 10 resumes and are not independent observations. Raw text is an experimental condition; app-visible text is the guarded output."
+}

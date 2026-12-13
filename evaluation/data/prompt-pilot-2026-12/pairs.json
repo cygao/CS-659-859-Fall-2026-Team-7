@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "study": "prompt_pilot_relevant_pairs",
+  "promptVersion": "evidence_constrained_v1",
+  "selectionMethod": "One pair per synthetic resume. Select the job whose listed role and requirements have the clearest direct overlap with the resume's existing evaluation passage. Keep the prior evaluation passage unchanged so the pilot tests prompt and temperature, not passage selection.",
+  "pairs": [
+    {"resumeID":"resume-001","jobID":"job-001","selectionReason":"The passage names React and Node.js, which are explicit technologies in this full-stack new-graduate role."},
+    {"resumeID":"resume-002","jobID":"job-002","selectionReason":"The passage describes SQL and Python automation, both named in the scientific data engineer requirements."},
+    {"resumeID":"resume-003","jobID":"job-005","selectionReason":"The passage describes GitHub Actions and release workflow automation, both explicit parts of the cloud DevOps role."},
+    {"resumeID":"resume-004","jobID":"job-004","selectionReason":"The passage describes collecting feedback and changing a sign-up flow, which is direct evidence for product iteration and user contact."},
+    {"resumeID":"resume-005","jobID":"job-002","selectionReason":"The passage describes Python data work and explicit data-quality rules, which overlap with the data manipulation role."},
+    {"resumeID":"resume-006","jobID":"job-003","selectionReason":"The passage describes a Go worker, retries, and error logs, which overlap with systems and backend engineering work."},
+    {"resumeID":"resume-007","jobID":"job-001","selectionReason":"The passage describes React form validation and Jest tests, which overlap with the listed full-stack web technologies and software experience."},
+    {"resumeID":"resume-008","jobID":"job-004","selectionReason":"The passage describes Python data cleaning in a research setting, which overlaps with the role's large-data and Python requirements."},
+    {"resumeID":"resume-009","jobID":"job-003","selectionReason":"The passage describes a Go worker and retry behavior, which overlaps with the role's backend and systems engineering scope."},
+    {"resumeID":"resume-010","jobID":"job-003","selectionReason":"The passage describes pytest work and code-review feedback in a mentored internship, which overlaps with the role's software engineering and collaboration expectations."}
+  ]
+}

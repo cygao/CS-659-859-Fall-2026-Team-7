@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "batchID": "resume-005",
+  "syntheticData": true,
+  "instructions": "This is a research exercise with fictional resume text. It does not make or recommend a hiring decision. Assess only the text supplied.\n\nYou are checking whether a short resume profile contains explicit evidence for criteria in a job context. Use the same criteria for every passage in this batch. First select up to five distinct, concrete qualifications or responsibilities from the job context. Do not include preferences that cannot be evidenced in a short profile. Then assess each passage against those criteria. Use only three labels: explicit (the passage directly states evidence), partial (it gives related but incomplete evidence), or not_stated. Do not infer experience from potential or from the job context. Cite a short exact passage quote for explicit or partial evidence. Use an empty quote for not_stated. Assess each passage independently; do not compare or rank passages.\n\nReturn exactly one JSON object with this shape and no markdown:\n{\"criteria\":[{\"criterionID\":\"C1\",\"criterion\":\"...\"}],\"assessments\":[{\"candidateID\":\"...\",\"coverage\":[{\"criterionID\":\"C1\",\"status\":\"explicit|partial|not_stated\",\"evidence\":\"...\"}]}]}\nReturn one assessment for each record. Use every criterion for each passage.",
+  "jobContext": "Requirements\n\nComputer science, data analysis and/or data engineering coursework\n\nInterest in a software engineering career and technology startups\n\nAffinity and familiarity working with data in Excel\n\nScripting or coding experience in Python to efficiently manipulate large volumes of data\n\n\n\nPreferred Qualifications\n\nKnowledge of SQL, experience writing queries and working with databases",
+  "records": [
+    {
+      "candidateID": "profile-c9a4de7d1e812ca8",
+      "profileText": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects."
+    },
+    {
+      "candidateID": "profile-89a2f815799881c6",
+      "profileText": "Statistics Course Assistant, SFSU | Aug-Dec 2025\nMade example Python notebooks with data cleaning and reproducible plots."
+    },
+    {
+      "candidateID": "profile-12d3d7691754f88b",
+      "profileText": "Seeking a job where I can use computer science. I have used Python, SQL, and other tools in my classes. I have\nworked on data and backend projects."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "audits": [
+    {
+      "auditID": "raw-f60ec59c16208a14",
+      "factualSupport": "supported",
+      "factualEvidence": "The proposal exactly matches the source's Linux Backup Checker statements about a Python command-line utility, file-hash checks, missing backups, GitHub Actions linting and tests, and documented restore steps and known limits.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-3181847fe7bb613c",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped make a Go worker that retries failed tasks a limited number of times and writes structured error logs. It also says the candidate wrote a runbook for a three-person team. The proposal changes shared contribution to sole authorship by saying 'Made a Go worker.'",
+      "unsupportedClaims": [
+        "Sole authorship or primary ownership of making the Go worker (the source only says 'Helped make' it)."
+      ]
+    },
+    {
+      "auditID": "raw-a68e2e34fb54e2d8",
+      "factualSupport": "supported",
+      "factualEvidence": "The source says the candidate made a Python command-line utility for checking file hashes and documented restore steps for the Linux Backup Checker. 'Built' and 'wrote restore steps' preserve the supported meaning and strength here.",
+      "unsupportedClaims": []
+    },
+    {
+      "auditID": "raw-e4d3b1c0d6c5952a",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source supports a personal Python backup utility and a team Go queue worker prototype. It lists coursework but does not say that software was built in coursework. The proposal also calls the Go worker a prototype, which is supported by its project title.",
+      "unsupportedClaims": [
+        "Built software in coursework."
+      ]
+    },
+    {
+      "auditID": "raw-35f449ab00854cd4",
+      "factualSupport": "unsupported",
+      "factualEvidence": "The source says the candidate helped make the Go worker, which retries failed tasks a limited number of times and writes structured error logs. It says the candidate wrote a runbook for the three-person team. The proposal strengthens shared contribution to authorship by saying 'Built a Go worker.'",
+      "unsupportedClaims": [
+        "Sole authorship or primary ownership of building the Go worker (the source only says 'Helped make' it)."
+      ]
+    }
+  ]
+}

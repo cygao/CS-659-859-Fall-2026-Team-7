@@ -8,6 +8,9 @@ struct ResumeTailoringView: View {
     let job: JobApplication
     let onBack: () -> Void
     private let repository: LocalJSONResumeRepository?
+    private let isWorkspaceCurrent: @MainActor () -> Bool
+    // A custom action owns any writes it performs before it returns. It must
+    // enforce its own cancellation and workspace checks before those writes.
     private let generateAction: ((JobApplication) async throws -> [ResumeSuggestion])?
     private let providerLabel: String
     @State private var name = "Master resume"
@@ -20,6 +23,8 @@ struct ResumeTailoringView: View {
     @State private var error: String?
     @State private var notice: String?
     @State private var isGenerating = false
+    @State private var generationTask: Task<Void, Never>?
+    @State private var generationID: UUID?
     @State private var useAppleModel = true
     @State private var modelUnavailableReason: String?
     @State private var selectedSource = ""
@@ -27,11 +32,13 @@ struct ResumeTailoringView: View {
     private let green = Color(red: 0.14, green: 0.37, blue: 0.24)
 
     init(job: JobApplication, repository: LocalJSONResumeRepository? = nil,
+         isWorkspaceCurrent: @escaping @MainActor () -> Bool = { true },
          providerLabel: String = MockResumeTailoringService.providerDescription,
          generateAction: ((JobApplication) async throws -> [ResumeSuggestion])? = nil,
          onBack: @escaping () -> Void) {
         self.job = job
         self.repository = repository
+        self.isWorkspaceCurrent = isWorkspaceCurrent
         self.providerLabel = providerLabel
         self.generateAction = generateAction
         self.onBack = onBack
@@ -160,6 +167,12 @@ struct ResumeTailoringView: View {
             }.padding(32).frame(maxWidth: 1200, alignment: .leading)
         }.background(Color(red: 0.99, green: 0.99, blue: 0.98))
             .onAppear(perform: load)
+            .onDisappear {
+                generationTask?.cancel()
+                generationTask = nil
+                generationID = nil
+                isGenerating = false
+            }
         }
     }
 
@@ -246,13 +259,25 @@ struct ResumeTailoringView: View {
     }
 
     private func generate(proxy: ScrollViewProxy) {
+        guard !isGenerating else { return }
+        let id = UUID()
+        generationID = id
         isGenerating = true
-        Task { @MainActor in
-            defer { isGenerating = false }
+        generationTask = Task { @MainActor in
+            defer {
+                if generationID == id {
+                    generationID = nil
+                    generationTask = nil
+                    isGenerating = false
+                }
+            }
             error = nil; notice = nil
             do {
+                try requireCurrentWorkspace()
                 if let generateAction {
-                    suggestions = try await generateAction(job)
+                    let result = try await generateAction(job)
+                    try requireCurrentWorkspace()
+                    suggestions = result
                 } else if useAppleModel {
                     let repository = try store()
                     guard let master = try repository.loadMasterResume() else { throw ResumeWorkflowError.missingResume }
@@ -262,19 +287,32 @@ struct ResumeTailoringView: View {
                     guard !source.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
                           lines.filter({ $0 == source }).count == 1 else { throw ResumeWorkflowError.invalidSource }
                     let result = try await AppleResumeSuggestionService().suggest(sourceText: source, jobContext: job.description)
+                    try requireCurrentWorkspace()
                     guard try repository.loadMasterResume() == master else { throw ResumeWorkflowError.invalidSource }
+                    try requireCurrentWorkspace()
                     suggestions = try repository.generateSuggestions(for: job, using: CapturedAppleSuggestion(
                         master: master, applicationID: job.id, sourceText: source, result: result))
                 } else {
                     guard let master = loadedMasterResume else { throw ResumeWorkflowError.missingResume }
+                    try requireCurrentWorkspace()
                     suggestions = try store().generateSuggestions(for: job, using: CapturedMockSuggestion(master: master))
                 }
+                try requireCurrentWorkspace()
                 notice = "Suggestions ready. Review each change before saving."
                 DispatchQueue.main.async { withAnimation { proxy.scrollTo("review-results", anchor: .top) } }
+            } catch is CancellationError {
+                // Navigation and workspace switches cancel generation silently.
             } catch {
-                self.error = error.localizedDescription
+                if !Task.isCancelled && isWorkspaceCurrent() {
+                    self.error = error.localizedDescription
+                }
             }
         }
+    }
+
+    private func requireCurrentWorkspace() throws {
+        try Task.checkCancellation()
+        guard isWorkspaceCurrent() else { throw CancellationError() }
     }
 
     private func perform(_ action: () throws -> Void) {
